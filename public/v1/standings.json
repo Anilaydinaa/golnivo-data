@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T14:50:25.627644Z",
+  "generatedAt": "2026-11-29T02:28:38.169035Z",
   "rows": [
     {
       "team": {
@@ -49,6 +49,29 @@
     },
     {
       "team": {
+        "id": "amedspor",
+        "name": "Amedspor"
+      },
+      "played": 13,
+      "won": 8,
+      "drawn": 2,
+      "lost": 3,
+      "goalsFor": 30,
+      "goalsAgainst": 18,
+      "goalDiff": 12,
+      "points": 26,
+      "pointAdjustment": 0,
+      "form": [
+        "W",
+        "L",
+        "L",
+        "W",
+        "W"
+      ],
+      "position": 3
+    },
+    {
+      "team": {
         "id": "besiktas",
         "name": "Beşiktaş"
       },
@@ -67,29 +90,6 @@
         "D",
         "W",
         "L"
-      ],
-      "position": 3
-    },
-    {
-      "team": {
-        "id": "amedspor",
-        "name": "Amedspor"
-      },
-      "played": 12,
-      "won": 7,
-      "drawn": 2,
-      "lost": 3,
-      "goalsFor": 28,
-      "goalsAgainst": 17,
-      "goalDiff": 11,
-      "points": 23,
-      "pointAdjustment": 0,
-      "form": [
-        "L",
-        "L",
-        "W",
-        "W",
-        "W"
       ],
       "position": 4
     },
@@ -233,29 +233,6 @@
     },
     {
       "team": {
-        "id": "genclerbirligi",
-        "name": "Gençlerbirliği"
-      },
-      "played": 12,
-      "won": 4,
-      "drawn": 2,
-      "lost": 6,
-      "goalsFor": 13,
-      "goalsAgainst": 21,
-      "goalDiff": -8,
-      "points": 14,
-      "pointAdjustment": 0,
-      "form": [
-        "W",
-        "L",
-        "W",
-        "L",
-        "L"
-      ],
-      "position": 11
-    },
-    {
-      "team": {
         "id": "erzurumspor-fk",
         "name": "Erzurumspor FK"
       },
@@ -274,6 +251,29 @@
         "L",
         "W",
         "W"
+      ],
+      "position": 11
+    },
+    {
+      "team": {
+        "id": "genclerbirligi",
+        "name": "Gençlerbirliği"
+      },
+      "played": 13,
+      "won": 4,
+      "drawn": 2,
+      "lost": 7,
+      "goalsFor": 14,
+      "goalsAgainst": 24,
+      "goalDiff": -10,
+      "points": 14,
+      "pointAdjustment": 0,
+      "form": [
+        "L",
+        "W",
+        "L",
+        "W",
+        "L"
       ],
       "position": 12
     },
@@ -348,22 +348,22 @@
     },
     {
       "team": {
-        "id": "gaziantep-fk",
-        "name": "Gaziantep FK"
+        "id": "samsunspor",
+        "name": "Samsunspor"
       },
-      "played": 12,
-      "won": 2,
-      "drawn": 2,
-      "lost": 8,
-      "goalsFor": 9,
-      "goalsAgainst": 20,
-      "goalDiff": -11,
-      "points": 8,
+      "played": 13,
+      "won": 3,
+      "drawn": 1,
+      "lost": 9,
+      "goalsFor": 15,
+      "goalsAgainst": 29,
+      "goalDiff": -14,
+      "points": 10,
       "pointAdjustment": 0,
       "form": [
+        "W",
         "L",
-        "L",
-        "L",
+        "W",
         "L",
         "L"
       ],
@@ -371,21 +371,21 @@
     },
     {
       "team": {
-        "id": "samsunspor",
-        "name": "Samsunspor"
+        "id": "gaziantep-fk",
+        "name": "Gaziantep FK"
       },
-      "played": 12,
+      "played": 13,
       "won": 2,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 9,
-      "goalsFor": 12,
-      "goalsAgainst": 28,
-      "goalDiff": -16,
-      "points": 7,
+      "goalsFor": 10,
+      "goalsAgainst": 22,
+      "goalDiff": -12,
+      "points": 8,
       "pointAdjustment": 0,
       "form": [
         "L",
-        "W",
+        "L",
         "L",
         "L",
         "L"

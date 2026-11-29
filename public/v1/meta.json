@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T14:50:25.627644Z",
+  "generatedAt": "2026-11-29T02:28:38.169035Z",
   "season": "2026-27",
   "competition": "Süper Lig",
   "modelVersion": "poisson-tw-1",
@@ -9,6 +9,8 @@
     "2024-25: 4 sonuç eksik; bu maçlar eğitim ve test değerlendirmesine alınmadı.",
     "kaynak tarihi gerçek tarihten geç olabilir: 2026-27-alanyaspor-konyaspor",
     "kaynak tarihi gerçek tarihten geç olabilir: 2026-27-caykur-rizespor-kasimpasa",
+    "kaynak tarihi gerçek tarihten geç olabilir: 2026-27-gaziantep-fk-amedspor",
+    "kaynak tarihi gerçek tarihten geç olabilir: 2026-27-samsunspor-genclerbirligi",
     "1 geçmiş tarihli maçın sonucu kaynaklarda yok; tarih/durum elle doğrulanmalı.",
     "openfootball 2021-22 ve 2022-23 eğitim sezonları veri setinde yok."
   ],
