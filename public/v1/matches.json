@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T06:41:14.164655Z",
+  "generatedAt": "2026-12-04T10:45:45.089045Z",
   "matches": [
     {
       "id": "2026-27-amedspor-caykur-rizespor",
@@ -8893,10 +8893,10 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-04T06:41:14.164655Z",
+        "publishedAt": "2026-12-04T10:45:45.089045Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.4168,
+          "home": 1.4169,
           "away": 1.244
         },
         "probabilities": {
@@ -9254,7 +9254,7 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-04T06:41:14.164655Z",
+        "publishedAt": "2026-12-04T10:45:45.089045Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 1.4973,
@@ -9615,16 +9615,16 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-04T06:41:14.164655Z",
+        "publishedAt": "2026-12-04T10:45:45.089045Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.8363,
-          "away": 2.4227
+          "home": 1.8362,
+          "away": 2.4225
         },
         "probabilities": {
-          "home": 0.2947,
+          "home": 0.2948,
           "draw": 0.1931,
-          "away": 0.5122
+          "away": 0.5121
         },
         "pick": "away",
         "topScores": [
@@ -9636,7 +9636,7 @@
           {
             "home": 2,
             "away": 2,
-            "p": 0.0699
+            "p": 0.07
           },
           {
             "home": 1,
@@ -9879,10 +9879,10 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-04T06:41:14.164655Z",
+        "publishedAt": "2026-12-04T10:45:45.089045Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 0.9544,
+          "home": 0.9545,
           "away": 1.282
         },
         "probabilities": {
@@ -10208,16 +10208,16 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-04T06:41:14.164655Z",
+        "publishedAt": "2026-12-04T10:45:45.089045Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 0.7876,
-          "away": 2.5793
+          "home": 0.7877,
+          "away": 2.5792
         },
         "probabilities": {
-          "home": 0.0914,
+          "home": 0.0915,
           "draw": 0.1493,
-          "away": 0.7593
+          "away": 0.7592
         },
         "pick": "away",
         "topScores": [
@@ -10537,7 +10537,7 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-04T06:41:14.164655Z",
+        "publishedAt": "2026-12-04T10:45:45.089045Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 1.917,
@@ -10898,10 +10898,10 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-04T06:41:14.164655Z",
+        "publishedAt": "2026-12-04T10:45:45.089045Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 0.9933,
+          "home": 0.9934,
           "away": 1.8134
         },
         "probabilities": {
@@ -11259,7 +11259,7 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-04T06:41:14.164655Z",
+        "publishedAt": "2026-12-04T10:45:45.089045Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 1.6086,
@@ -11620,7 +11620,7 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-04T06:41:14.164655Z",
+        "publishedAt": "2026-12-04T10:45:45.089045Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 1.2016,
@@ -11917,10 +11917,10 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-04T06:41:14.164655Z",
+        "publishedAt": "2026-12-04T10:45:45.089045Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 2.062,
+          "home": 2.0619,
           "away": 1.341
         },
         "probabilities": {
@@ -12181,7 +12181,7 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-04T06:41:14.164655Z",
+        "publishedAt": "2026-12-04T10:45:45.089045Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 2.1339,
@@ -12510,7 +12510,7 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-04T06:41:14.164655Z",
+        "publishedAt": "2026-12-04T10:45:45.089045Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 2.1188,
@@ -12871,11 +12871,11 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-04T06:41:14.164655Z",
+        "publishedAt": "2026-12-04T10:45:45.089045Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 2.5903,
-          "away": 0.7809
+          "away": 0.781
         },
         "probabilities": {
           "home": 0.7623,
@@ -13232,11 +13232,11 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-04T06:41:14.164655Z",
+        "publishedAt": "2026-12-04T10:45:45.089045Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.6877,
-          "away": 1.5291
+          "home": 1.6876,
+          "away": 1.529
         },
         "probabilities": {
           "home": 0.4174,
@@ -13496,7 +13496,7 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-04T06:41:14.164655Z",
+        "publishedAt": "2026-12-04T10:45:45.089045Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 1.2345,
@@ -13857,7 +13857,7 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-04T06:41:14.164655Z",
+        "publishedAt": "2026-12-04T10:45:45.089045Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 1.6252,
@@ -13873,7 +13873,7 @@
           {
             "home": 1,
             "away": 0,
-            "p": 0.1421
+            "p": 0.142
           },
           {
             "home": 2,
@@ -14186,7 +14186,7 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-04T06:41:14.164655Z",
+        "publishedAt": "2026-12-04T10:45:45.089045Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 1.6923,
@@ -14547,11 +14547,11 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-04T06:41:14.164655Z",
+        "publishedAt": "2026-12-04T10:45:45.089045Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.4425,
-          "away": 0.6727
+          "home": 1.4426,
+          "away": 0.6728
         },
         "probabilities": {
           "home": 0.5568,
