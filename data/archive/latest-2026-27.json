@@ -2,7 +2,7 @@
   "2026-27-alanyaspor-samsunspor": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2026-12-05T02:59:32.767194Z",
+    "publishedAt": "2026-12-05T14:58:41.242791Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
       "home": 1.4169,
@@ -31,7 +31,7 @@
         "p": 0.0873
       }
     ],
-    "goals3Plus": 0.4967,
+    "goals3Plus": 0.4968,
     "bothScore": 0.5392,
     "confidence": "low",
     "reasons": [
@@ -43,11 +43,11 @@
   "2026-27-caykur-rizespor-basaksehir": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2026-12-05T02:59:32.767194Z",
+    "publishedAt": "2026-12-05T14:58:41.242791Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
       "home": 1.4973,
-      "away": 1.7591
+      "away": 1.759
     },
     "probabilities": {
       "home": 0.3297,
@@ -84,11 +84,11 @@
   "2026-27-corum-fk-amedspor": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2026-12-05T02:59:32.767194Z",
+    "publishedAt": "2026-12-05T14:58:41.242791Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 1.8358,
-      "away": 2.4217
+      "home": 1.8356,
+      "away": 2.4211
     },
     "probabilities": {
       "home": 0.2948,
@@ -110,11 +110,11 @@
       {
         "home": 1,
         "away": 1,
-        "p": 0.0629
+        "p": 0.063
       }
     ],
-    "goals3Plus": 0.7972,
-    "bothScore": 0.7659,
+    "goals3Plus": 0.7971,
+    "bothScore": 0.7658,
     "confidence": "medium",
     "reasons": [
       "Sezon sıralaması: Çorum FK 13, Amedspor 3.",
@@ -125,10 +125,10 @@
   "2026-27-erzurumspor-fk-kasimpasa": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2026-12-05T02:59:32.767194Z",
+    "publishedAt": "2026-12-05T14:58:41.242791Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 0.9547,
+      "home": 0.9548,
       "away": 1.282
     },
     "probabilities": {
@@ -166,11 +166,11 @@
   "2026-27-eyupspor-galatasaray": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2026-12-05T02:59:32.767194Z",
+    "publishedAt": "2026-12-05T14:58:41.242791Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 0.7878,
-      "away": 2.5789
+      "home": 0.7879,
+      "away": 2.5787
     },
     "probabilities": {
       "home": 0.0915,
@@ -207,7 +207,7 @@
   "2026-27-fenerbahce-trabzonspor": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2026-12-05T02:59:32.767194Z",
+    "publishedAt": "2026-12-05T14:58:41.242791Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
       "home": 1.917,
@@ -248,11 +248,11 @@
   "2026-27-gaziantep-fk-besiktas": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2026-12-05T02:59:32.767194Z",
+    "publishedAt": "2026-12-05T14:58:41.242791Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 0.9935,
-      "away": 1.8133
+      "home": 0.9936,
+      "away": 1.8132
     },
     "probabilities": {
       "home": 0.2047,
@@ -289,7 +289,7 @@
   "2026-27-goztepe-konyaspor": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2026-12-05T02:59:32.767194Z",
+    "publishedAt": "2026-12-05T14:58:41.242791Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
       "home": 1.6086,
@@ -305,7 +305,7 @@
       {
         "home": 1,
         "away": 0,
-        "p": 0.1285
+        "p": 0.1284
       },
       {
         "home": 1,
@@ -330,11 +330,11 @@
   "2026-27-kocaelispor-genclerbirligi": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2026-12-05T02:59:32.767194Z",
+    "publishedAt": "2026-12-05T14:58:41.242791Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 1.2018,
-      "away": 0.7293
+      "home": 1.2019,
+      "away": 0.7294
     },
     "probabilities": {
       "home": 0.4727,
@@ -371,16 +371,16 @@
   "2026-27-amedspor-goztepe": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2026-12-05T02:59:32.767194Z",
+    "publishedAt": "2026-12-05T14:58:41.242791Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 2.0614,
-      "away": 1.341
+      "home": 2.0611,
+      "away": 1.3409
     },
     "probabilities": {
-      "home": 0.5409,
-      "draw": 0.2122,
-      "away": 0.2469
+      "home": 0.5407,
+      "draw": 0.2123,
+      "away": 0.247
     },
     "pick": "home",
     "topScores": [
@@ -412,16 +412,16 @@
   "2026-27-basaksehir-erzurumspor-fk": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2026-12-05T02:59:32.767194Z",
+    "publishedAt": "2026-12-05T14:58:41.242791Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
       "home": 2.1338,
-      "away": 0.7263
+      "away": 0.7264
     },
     "probabilities": {
-      "home": 0.6989,
+      "home": 0.6988,
       "draw": 0.1869,
-      "away": 0.1142
+      "away": 0.1143
     },
     "pick": "home",
     "topScores": [
@@ -441,7 +441,7 @@
         "p": 0.0947
       }
     ],
-    "goals3Plus": 0.5447,
+    "goals3Plus": 0.5448,
     "bothScore": 0.4552,
     "confidence": "medium",
     "reasons": [
@@ -453,15 +453,15 @@
   "2026-27-besiktas-caykur-rizespor": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2026-12-05T02:59:32.767194Z",
+    "publishedAt": "2026-12-05T14:58:41.242791Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 2.1187,
+      "home": 2.1186,
       "away": 1.0623
     },
     "probabilities": {
-      "home": 0.6157,
-      "draw": 0.2028,
+      "home": 0.6156,
+      "draw": 0.2029,
       "away": 0.1815
     },
     "pick": "home",
@@ -494,10 +494,10 @@
   "2026-27-galatasaray-alanyaspor": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2026-12-05T02:59:32.767194Z",
+    "publishedAt": "2026-12-05T14:58:41.242791Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 2.5901,
+      "home": 2.5899,
       "away": 0.7811
     },
     "probabilities": {
@@ -535,16 +535,16 @@
   "2026-27-genclerbirligi-corum-fk": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2026-12-05T02:59:32.767194Z",
+    "publishedAt": "2026-12-05T14:58:41.242791Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 1.6875,
-      "away": 1.5287
+      "home": 1.6874,
+      "away": 1.5285
     },
     "probabilities": {
       "home": 0.4174,
-      "draw": 0.2328,
-      "away": 0.3498
+      "draw": 0.2329,
+      "away": 0.3497
     },
     "pick": "home",
     "topScores": [
@@ -564,7 +564,7 @@
         "p": 0.0791
       }
     ],
-    "goals3Plus": 0.6235,
+    "goals3Plus": 0.6234,
     "bothScore": 0.6383,
     "confidence": "low",
     "reasons": [
@@ -576,11 +576,11 @@
   "2026-27-kasimpasa-fenerbahce": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2026-12-05T02:59:32.767194Z",
+    "publishedAt": "2026-12-05T14:58:41.242791Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
       "home": 1.2346,
-      "away": 2.0474
+      "away": 2.0473
     },
     "probabilities": {
       "home": 0.2263,
@@ -617,11 +617,11 @@
   "2026-27-konyaspor-eyupspor": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2026-12-05T02:59:32.767194Z",
+    "publishedAt": "2026-12-05T14:58:41.242791Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
       "home": 1.6253,
-      "away": 0.8121
+      "away": 0.8122
     },
     "probabilities": {
       "home": 0.5668,
@@ -646,7 +646,7 @@
         "p": 0.1153
       }
     ],
-    "goals3Plus": 0.44,
+    "goals3Plus": 0.4401,
     "bothScore": 0.4466,
     "confidence": "high",
     "reasons": [
@@ -658,7 +658,7 @@
   "2026-27-samsunspor-gaziantep-fk": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2026-12-05T02:59:32.767194Z",
+    "publishedAt": "2026-12-05T14:58:41.242791Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
       "home": 1.6923,
@@ -699,11 +699,11 @@
   "2026-27-trabzonspor-kocaelispor": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2026-12-05T02:59:32.767194Z",
+    "publishedAt": "2026-12-05T14:58:41.242791Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 1.4427,
-      "away": 0.6729
+      "home": 1.4428,
+      "away": 0.673
     },
     "probabilities": {
       "home": 0.5568,
@@ -725,11 +725,11 @@
       {
         "home": 0,
         "away": 0,
-        "p": 0.1206
+        "p": 0.1205
       }
     ],
     "goals3Plus": 0.3546,
-    "bothScore": 0.374,
+    "bothScore": 0.3741,
     "confidence": "high",
     "reasons": [
       "Trabzonspor: bu sezon 6 iç saha maçında 16 gol attı, 1 gol yedi.",
