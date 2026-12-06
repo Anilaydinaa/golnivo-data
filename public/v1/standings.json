@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:58:41.242791Z",
+  "generatedAt": "2026-12-06T02:34:46.998726Z",
   "rows": [
     {
       "team": {
@@ -52,20 +52,20 @@
         "id": "amedspor",
         "name": "Amedspor"
       },
-      "played": 13,
+      "played": 14,
       "won": 8,
-      "drawn": 2,
+      "drawn": 3,
       "lost": 3,
-      "goalsFor": 30,
-      "goalsAgainst": 18,
+      "goalsFor": 31,
+      "goalsAgainst": 19,
       "goalDiff": 12,
-      "points": 26,
+      "points": 27,
       "pointAdjustment": 0,
       "form": [
+        "D",
         "W",
         "L",
         "L",
-        "W",
         "W"
       ],
       "position": 3
@@ -95,22 +95,22 @@
     },
     {
       "team": {
-        "id": "basaksehir",
-        "name": "Başakşehir"
+        "id": "fenerbahce",
+        "name": "Fenerbahçe"
       },
-      "played": 13,
+      "played": 14,
       "won": 7,
-      "drawn": 2,
+      "drawn": 3,
       "lost": 4,
-      "goalsFor": 28,
-      "goalsAgainst": 20,
-      "goalDiff": 8,
-      "points": 23,
+      "goalsFor": 36,
+      "goalsAgainst": 14,
+      "goalDiff": 22,
+      "points": 24,
       "pointAdjustment": 0,
       "form": [
+        "D",
         "W",
-        "W",
-        "W",
+        "D",
         "W",
         "L"
       ],
@@ -118,24 +118,24 @@
     },
     {
       "team": {
-        "id": "fenerbahce",
-        "name": "Fenerbahçe"
+        "id": "basaksehir",
+        "name": "Başakşehir"
       },
-      "played": 13,
+      "played": 14,
       "won": 7,
-      "drawn": 2,
+      "drawn": 3,
       "lost": 4,
-      "goalsFor": 34,
-      "goalsAgainst": 12,
-      "goalDiff": 22,
-      "points": 23,
+      "goalsFor": 30,
+      "goalsAgainst": 22,
+      "goalDiff": 8,
+      "points": 24,
       "pointAdjustment": 0,
       "form": [
-        "W",
         "D",
         "W",
-        "L",
-        "L"
+        "W",
+        "W",
+        "W"
       ],
       "position": 6
     },
@@ -233,29 +233,6 @@
     },
     {
       "team": {
-        "id": "genclerbirligi",
-        "name": "Gençlerbirliği"
-      },
-      "played": 13,
-      "won": 4,
-      "drawn": 2,
-      "lost": 7,
-      "goalsFor": 14,
-      "goalsAgainst": 24,
-      "goalDiff": -10,
-      "points": 14,
-      "pointAdjustment": 0,
-      "form": [
-        "L",
-        "W",
-        "L",
-        "W",
-        "L"
-      ],
-      "position": 11
-    },
-    {
-      "team": {
         "id": "erzurumspor-fk",
         "name": "Erzurumspor FK"
       },
@@ -275,7 +252,76 @@
         "L",
         "W"
       ],
+      "position": 11
+    },
+    {
+      "team": {
+        "id": "konyaspor",
+        "name": "Konyaspor"
+      },
+      "played": 14,
+      "won": 4,
+      "drawn": 2,
+      "lost": 8,
+      "goalsFor": 12,
+      "goalsAgainst": 19,
+      "goalDiff": -7,
+      "points": 14,
+      "pointAdjustment": 0,
+      "form": [
+        "W",
+        "W",
+        "L",
+        "L",
+        "L"
+      ],
       "position": 12
+    },
+    {
+      "team": {
+        "id": "genclerbirligi",
+        "name": "Gençlerbirliği"
+      },
+      "played": 13,
+      "won": 4,
+      "drawn": 2,
+      "lost": 7,
+      "goalsFor": 14,
+      "goalsAgainst": 24,
+      "goalDiff": -10,
+      "points": 14,
+      "pointAdjustment": 0,
+      "form": [
+        "L",
+        "W",
+        "L",
+        "W",
+        "L"
+      ],
+      "position": 13
+    },
+    {
+      "team": {
+        "id": "alanyaspor",
+        "name": "Alanyaspor"
+      },
+      "played": 14,
+      "won": 3,
+      "drawn": 4,
+      "lost": 7,
+      "goalsFor": 12,
+      "goalsAgainst": 23,
+      "goalDiff": -11,
+      "points": 13,
+      "pointAdjustment": 0,
+      "form": [
+        "D",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "position": 14
     },
     {
       "team": {
@@ -297,52 +343,6 @@
         "L",
         "W",
         "L"
-      ],
-      "position": 13
-    },
-    {
-      "team": {
-        "id": "alanyaspor",
-        "name": "Alanyaspor"
-      },
-      "played": 13,
-      "won": 3,
-      "drawn": 3,
-      "lost": 7,
-      "goalsFor": 11,
-      "goalsAgainst": 22,
-      "goalDiff": -11,
-      "points": 12,
-      "pointAdjustment": 0,
-      "form": [
-        "L",
-        "L",
-        "L",
-        "L",
-        "L"
-      ],
-      "position": 14
-    },
-    {
-      "team": {
-        "id": "konyaspor",
-        "name": "Konyaspor"
-      },
-      "played": 13,
-      "won": 3,
-      "drawn": 2,
-      "lost": 8,
-      "goalsFor": 10,
-      "goalsAgainst": 19,
-      "goalDiff": -9,
-      "points": 11,
-      "pointAdjustment": 0,
-      "form": [
-        "W",
-        "L",
-        "L",
-        "L",
-        "W"
       ],
       "position": 15
     },
@@ -374,13 +374,13 @@
         "id": "gaziantep-fk",
         "name": "Gaziantep FK"
       },
-      "played": 13,
+      "played": 14,
       "won": 2,
       "drawn": 2,
-      "lost": 9,
+      "lost": 10,
       "goalsFor": 10,
-      "goalsAgainst": 22,
-      "goalDiff": -12,
+      "goalsAgainst": 24,
+      "goalDiff": -14,
       "points": 8,
       "pointAdjustment": 0,
       "form": [
