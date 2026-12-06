@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T02:34:46.998726Z",
+  "generatedAt": "2026-12-06T14:57:46.703825Z",
   "matches": [
     {
       "id": "2026-27-amedspor-caykur-rizespor",
@@ -8914,7 +8914,7 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T02:34:46.998726Z",
+        "publishedAt": "2026-12-06T14:57:46.703825Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 1.417,
@@ -9275,7 +9275,7 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T02:34:46.998726Z",
+        "publishedAt": "2026-12-06T14:57:46.703825Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 1.4973,
@@ -9636,11 +9636,11 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T02:34:46.998726Z",
+        "publishedAt": "2026-12-06T14:57:46.703825Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.8353,
-          "away": 2.4205
+          "home": 1.835,
+          "away": 2.4198
         },
         "probabilities": {
           "home": 0.2949,
@@ -9665,8 +9665,8 @@
             "p": 0.063
           }
         ],
-        "goals3Plus": 0.797,
-        "bothScore": 0.7657,
+        "goals3Plus": 0.7969,
+        "bothScore": 0.7656,
         "confidence": "medium",
         "reasons": [
           "Sezon sıralaması: Çorum FK 13, Amedspor 3.",
@@ -9900,10 +9900,10 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T02:34:46.998726Z",
+        "publishedAt": "2026-12-06T14:57:46.703825Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 0.955,
+          "home": 0.9551,
           "away": 1.282
         },
         "probabilities": {
@@ -9934,7 +9934,7 @@
         "confidence": "medium",
         "reasons": [
           "Son 5 maç: Erzurumspor FK 3 puan, Kasımpaşa 10 puan.",
-          "Beklenen gol: Erzurumspor FK 0,95, Kasımpaşa 1,28.",
+          "Beklenen gol: Erzurumspor FK 0,96, Kasımpaşa 1,28.",
           "Sezon sıralaması: Erzurumspor FK 12, Kasımpaşa 7."
         ]
       },
@@ -10229,11 +10229,11 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T02:34:46.998726Z",
+        "publishedAt": "2026-12-06T14:57:46.703825Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 0.7881,
-          "away": 2.5786
+          "home": 0.7882,
+          "away": 2.5784
         },
         "probabilities": {
           "home": 0.0916,
@@ -10558,7 +10558,7 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T02:34:46.998726Z",
+        "publishedAt": "2026-12-06T14:57:46.703825Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 1.9171,
@@ -10919,16 +10919,16 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T02:34:46.998726Z",
+        "publishedAt": "2026-12-06T14:57:46.703825Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 0.9937,
-          "away": 1.8131
+          "home": 0.9938,
+          "away": 1.813
         },
         "probabilities": {
-          "home": 0.2047,
+          "home": 0.2048,
           "draw": 0.2292,
-          "away": 0.5661
+          "away": 0.566
         },
         "pick": "away",
         "topScores": [
@@ -10949,7 +10949,7 @@
           }
         ],
         "goals3Plus": 0.5322,
-        "bothScore": 0.527,
+        "bothScore": 0.5271,
         "confidence": "high",
         "reasons": [
           "Son 5 maç: Gaziantep FK 0 puan, Beşiktaş 11 puan.",
@@ -11280,7 +11280,7 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T02:34:46.998726Z",
+        "publishedAt": "2026-12-06T14:57:46.703825Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 1.6086,
@@ -11641,11 +11641,11 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T02:34:46.998726Z",
+        "publishedAt": "2026-12-06T14:57:46.703825Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.2019,
-          "away": 0.7295
+          "home": 1.202,
+          "away": 0.7296
         },
         "probabilities": {
           "home": 0.4728,
@@ -11938,16 +11938,16 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T02:34:46.998726Z",
+        "publishedAt": "2026-12-06T14:57:46.703825Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 2.0608,
+          "home": 2.0605,
           "away": 1.3409
         },
         "probabilities": {
-          "home": 0.5407,
+          "home": 0.5406,
           "draw": 0.2123,
-          "away": 0.247
+          "away": 0.2471
         },
         "pick": "home",
         "topScores": [
@@ -11967,8 +11967,8 @@
             "p": 0.0707
           }
         ],
-        "goals3Plus": 0.6606,
-        "bothScore": 0.6444,
+        "goals3Plus": 0.6605,
+        "bothScore": 0.6443,
         "confidence": "medium",
         "reasons": [
           "Amedspor: bu sezon 7 iç saha maçında 19 gol attı, 6 gol yedi.",
@@ -12202,15 +12202,15 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T02:34:46.998726Z",
+        "publishedAt": "2026-12-06T14:57:46.703825Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 2.1337,
-          "away": 0.7265
+          "away": 0.7266
         },
         "probabilities": {
-          "home": 0.6988,
-          "draw": 0.1869,
+          "home": 0.6987,
+          "draw": 0.187,
           "away": 0.1143
         },
         "pick": "home",
@@ -12531,16 +12531,16 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T02:34:46.998726Z",
+        "publishedAt": "2026-12-06T14:57:46.703825Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 2.1185,
-          "away": 1.0623
+          "home": 2.1184,
+          "away": 1.0624
         },
         "probabilities": {
-          "home": 0.6156,
+          "home": 0.6155,
           "draw": 0.2029,
-          "away": 0.1815
+          "away": 0.1816
         },
         "pick": "home",
         "topScores": [
@@ -12892,11 +12892,11 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T02:34:46.998726Z",
+        "publishedAt": "2026-12-06T14:57:46.703825Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 2.5898,
-          "away": 0.7812
+          "home": 2.5896,
+          "away": 0.7813
         },
         "probabilities": {
           "home": 0.7622,
@@ -13253,11 +13253,11 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T02:34:46.998726Z",
+        "publishedAt": "2026-12-06T14:57:46.703825Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.6874,
-          "away": 1.5283
+          "home": 1.6873,
+          "away": 1.5281
         },
         "probabilities": {
           "home": 0.4174,
@@ -13282,7 +13282,7 @@
             "p": 0.0791
           }
         ],
-        "goals3Plus": 0.6234,
+        "goals3Plus": 0.6233,
         "bothScore": 0.6382,
         "confidence": "low",
         "reasons": [
@@ -13517,11 +13517,11 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T02:34:46.998726Z",
+        "publishedAt": "2026-12-06T14:57:46.703825Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 1.2347,
-          "away": 2.0472
+          "away": 2.0471
         },
         "probabilities": {
           "home": 0.2264,
@@ -13878,11 +13878,11 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T02:34:46.998726Z",
+        "publishedAt": "2026-12-06T14:57:46.703825Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 1.6253,
-          "away": 0.8123
+          "away": 0.8124
         },
         "probabilities": {
           "home": 0.5668,
@@ -14207,7 +14207,7 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T02:34:46.998726Z",
+        "publishedAt": "2026-12-06T14:57:46.703825Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 1.6923,
@@ -14228,7 +14228,7 @@
           {
             "home": 1,
             "away": 0,
-            "p": 0.1056
+            "p": 0.1055
           },
           {
             "home": 2,
@@ -14568,11 +14568,11 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T02:34:46.998726Z",
+        "publishedAt": "2026-12-06T14:57:46.703825Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.4429,
-          "away": 0.6731
+          "home": 1.443,
+          "away": 0.6732
         },
         "probabilities": {
           "home": 0.5569,
@@ -14589,7 +14589,7 @@
           {
             "home": 2,
             "away": 0,
-            "p": 0.1255
+            "p": 0.1254
           },
           {
             "home": 0,
@@ -14598,7 +14598,7 @@
           }
         ],
         "goals3Plus": 0.3547,
-        "bothScore": 0.3741,
+        "bothScore": 0.3742,
         "confidence": "high",
         "reasons": [
           "Trabzonspor: bu sezon 6 iç saha maçında 16 gol attı, 1 gol yedi.",
