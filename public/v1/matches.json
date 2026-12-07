@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:57:46.703825Z",
+  "generatedAt": "2026-12-07T02:46:46.634304Z",
   "matches": [
     {
       "id": "2026-27-amedspor-caykur-rizespor",
@@ -6625,7 +6625,7 @@
       "round": 14,
       "date": "2026-12-06",
       "kickoff": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "id": "besiktas",
         "name": "Beşiktaş"
@@ -6634,7 +6634,10 @@
         "id": "samsunspor",
         "name": "Samsunspor"
       },
-      "score": null,
+      "score": {
+        "home": 6,
+        "away": 2
+      },
       "prediction": {
         "frozen": true,
         "backfilled": false,
@@ -6676,7 +6679,11 @@
           "Beklenen gol: Beşiktaş 2,22, Samsunspor 0,98."
         ]
       },
-      "outcome": null,
+      "outcome": {
+        "pickHit": true,
+        "goals3PlusHit": true,
+        "bothScoreHit": true
+      },
       "analysis": {
         "home": {
           "team": {
@@ -6986,7 +6993,7 @@
       "round": 14,
       "date": "2026-12-06",
       "kickoff": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "id": "erzurumspor-fk",
         "name": "Erzurumspor FK"
@@ -6995,7 +7002,10 @@
         "id": "kocaelispor",
         "name": "Kocaelispor"
       },
-      "score": null,
+      "score": {
+        "home": 2,
+        "away": 2
+      },
       "prediction": {
         "frozen": true,
         "backfilled": false,
@@ -7037,7 +7047,11 @@
           "Sezon sıralaması: Erzurumspor FK 12, Kocaelispor 8."
         ]
       },
-      "outcome": null,
+      "outcome": {
+        "pickHit": false,
+        "goals3PlusHit": false,
+        "bothScoreHit": false
+      },
       "analysis": {
         "home": {
           "team": {
@@ -7250,7 +7264,7 @@
       "round": 14,
       "date": "2026-12-06",
       "kickoff": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "id": "galatasaray",
         "name": "Galatasaray"
@@ -7259,7 +7273,10 @@
         "id": "caykur-rizespor",
         "name": "Çaykur Rizespor"
       },
-      "score": null,
+      "score": {
+        "home": 3,
+        "away": 2
+      },
       "prediction": {
         "frozen": true,
         "backfilled": false,
@@ -7301,7 +7318,11 @@
           "Sezon sıralaması: Galatasaray 1, Çaykur Rizespor 9."
         ]
       },
-      "outcome": null,
+      "outcome": {
+        "pickHit": true,
+        "goals3PlusHit": true,
+        "bothScoreHit": true
+      },
       "analysis": {
         "home": {
           "team": {
@@ -7611,7 +7632,7 @@
       "round": 14,
       "date": "2026-12-06",
       "kickoff": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "id": "genclerbirligi",
         "name": "Gençlerbirliği"
@@ -7620,7 +7641,10 @@
         "id": "eyupspor",
         "name": "Eyüpspor"
       },
-      "score": null,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
       "prediction": {
         "frozen": true,
         "backfilled": false,
@@ -7662,7 +7686,11 @@
           "Son 5 maç: Gençlerbirliği 6 puan, Eyüpspor 0 puan."
         ]
       },
-      "outcome": null,
+      "outcome": {
+        "pickHit": false,
+        "goals3PlusHit": true,
+        "bothScoreHit": true
+      },
       "analysis": {
         "home": {
           "team": {
@@ -7908,7 +7936,7 @@
       "round": 14,
       "date": "2026-12-06",
       "kickoff": null,
-      "status": "scheduled",
+      "status": "postponed",
       "home": {
         "id": "kasimpasa",
         "name": "Kasımpaşa"
@@ -8637,7 +8665,7 @@
       "round": 14,
       "date": "2026-12-06",
       "kickoff": null,
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "id": "trabzonspor",
         "name": "Trabzonspor"
@@ -8646,7 +8674,10 @@
         "id": "corum-fk",
         "name": "Çorum FK"
       },
-      "score": null,
+      "score": {
+        "home": 3,
+        "away": 0
+      },
       "prediction": {
         "frozen": true,
         "backfilled": false,
@@ -8688,7 +8719,11 @@
           "Beklenen gol: Trabzonspor 2,68, Çorum FK 1,07."
         ]
       },
-      "outcome": null,
+      "outcome": {
+        "pickHit": true,
+        "goals3PlusHit": true,
+        "bothScoreHit": false
+      },
       "analysis": {
         "home": {
           "team": {
@@ -8914,42 +8949,42 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T14:57:46.703825Z",
+        "publishedAt": "2026-12-07T02:46:46.634304Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.417,
-          "away": 1.244
+          "home": 1.5096,
+          "away": 1.2343
         },
         "probabilities": {
-          "home": 0.4105,
-          "draw": 0.2592,
-          "away": 0.3303
+          "home": 0.4363,
+          "draw": 0.253,
+          "away": 0.3107
         },
         "pick": "home",
         "topScores": [
           {
             "home": 1,
             "away": 1,
-            "p": 0.1232
+            "p": 0.1198
           },
           {
             "home": 1,
             "away": 0,
-            "p": 0.099
+            "p": 0.0971
           },
           {
             "home": 2,
             "away": 1,
-            "p": 0.0873
+            "p": 0.0905
           }
         ],
-        "goals3Plus": 0.4968,
-        "bothScore": 0.5392,
-        "confidence": "low",
+        "goals3Plus": 0.5171,
+        "bothScore": 0.5523,
+        "confidence": "medium",
         "reasons": [
-          "Son 5 maç: Alanyaspor 0 puan, Samsunspor 6 puan.",
-          "Beklenen gol: Alanyaspor 1,42, Samsunspor 1,24.",
-          "Samsunspor: bu sezon 6 deplasman maçında 6 gol attı, 13 gol yedi."
+          "Samsunspor: bu sezon 7 deplasman maçında 8 gol attı, 19 gol yedi.",
+          "Beklenen gol: Alanyaspor 1,51, Samsunspor 1,23.",
+          "Son 5 maç: Alanyaspor 1 puan, Samsunspor 6 puan."
         ]
       },
       "outcome": null,
@@ -8961,20 +8996,20 @@
           },
           "position": 14,
           "form": [
-            "L",
+            "D",
             "L",
             "L",
             "L",
             "L"
           ],
           "season": {
-            "played": 13,
+            "played": 14,
             "won": 3,
-            "drawn": 3,
+            "drawn": 4,
             "lost": 7,
-            "goalsFor": 11,
-            "goalsAgainst": 22,
-            "points": 12
+            "goalsFor": 12,
+            "goalsAgainst": 23,
+            "points": 13
           },
           "venue": {
             "label": "home",
@@ -8985,13 +9020,24 @@
             "goalsFor": 5,
             "goalsAgainst": 8
           },
-          "avgGoalsFor": 0.8462,
-          "avgGoalsAgainst": 1.6923,
+          "avgGoalsFor": 0.8571,
+          "avgGoalsAgainst": 1.6429,
           "cleanSheets": 3,
           "failedToScore": 4,
-          "goals3PlusRate": 0.6154,
-          "bothScoreRate": 0.5385,
+          "goals3PlusRate": 0.5714,
+          "bothScoreRate": 0.5714,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "amedspor",
+                "name": "Amedspor"
+              },
+              "venue": "A",
+              "goalsFor": 1,
+              "goalsAgainst": 1,
+              "result": "D"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -9035,17 +9081,6 @@
               "goalsFor": 0,
               "goalsAgainst": 5,
               "result": "L"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "kocaelispor",
-                "name": "Kocaelispor"
-              },
-              "venue": "H",
-              "goalsFor": 1,
-              "goalsAgainst": 2,
-              "result": "L"
             }
           ]
         },
@@ -9056,37 +9091,48 @@
           },
           "position": 16,
           "form": [
-            "W",
             "L",
             "W",
             "L",
+            "W",
             "L"
           ],
           "season": {
-            "played": 13,
+            "played": 14,
             "won": 3,
             "drawn": 1,
-            "lost": 9,
-            "goalsFor": 15,
-            "goalsAgainst": 29,
+            "lost": 10,
+            "goalsFor": 17,
+            "goalsAgainst": 35,
             "points": 10
           },
           "venue": {
             "label": "away",
-            "played": 6,
+            "played": 7,
             "won": 1,
             "drawn": 0,
-            "lost": 5,
-            "goalsFor": 6,
-            "goalsAgainst": 13
+            "lost": 6,
+            "goalsFor": 8,
+            "goalsAgainst": 19
           },
-          "avgGoalsFor": 1.1538,
-          "avgGoalsAgainst": 2.2308,
+          "avgGoalsFor": 1.2143,
+          "avgGoalsAgainst": 2.5,
           "cleanSheets": 2,
           "failedToScore": 4,
-          "goals3PlusRate": 0.6154,
-          "bothScoreRate": 0.5385,
+          "goals3PlusRate": 0.6429,
+          "bothScoreRate": 0.5714,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "besiktas",
+                "name": "Beşiktaş"
+              },
+              "venue": "A",
+              "goalsFor": 2,
+              "goalsAgainst": 6,
+              "result": "L"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -9129,17 +9175,6 @@
               "venue": "A",
               "goalsFor": 2,
               "goalsAgainst": 5,
-              "result": "L"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "amedspor",
-                "name": "Amedspor"
-              },
-              "venue": "H",
-              "goalsFor": 1,
-              "goalsAgainst": 2,
               "result": "L"
             }
           ]
@@ -9251,8 +9286,8 @@
           ]
         },
         "dataQuality": {
-          "homeMatches": 120,
-          "awayMatches": 120,
+          "homeMatches": 121,
+          "awayMatches": 121,
           "note": null
         }
       }
@@ -9275,41 +9310,41 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T14:57:46.703825Z",
+        "publishedAt": "2026-12-07T02:46:46.634304Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.4973,
-          "away": 1.7589
+          "home": 1.5328,
+          "away": 1.7661
         },
         "probabilities": {
-          "home": 0.3297,
-          "draw": 0.23,
-          "away": 0.4403
+          "home": 0.3366,
+          "draw": 0.2287,
+          "away": 0.4347
         },
         "pick": "away",
         "topScores": [
           {
             "home": 1,
             "away": 1,
-            "p": 0.1015
+            "p": 0.1
           },
           {
             "home": 1,
             "away": 2,
-            "p": 0.0893
+            "p": 0.0883
           },
           {
             "home": 2,
             "away": 1,
-            "p": 0.076
+            "p": 0.0766
           }
         ],
-        "goals3Plus": 0.6317,
-        "bothScore": 0.6426,
+        "goals3Plus": 0.6403,
+        "bothScore": 0.65,
         "confidence": "medium",
         "reasons": [
           "Aralarındaki 12 maç: 1 Çaykur Rizespor galibiyeti, 5 beraberlik, 6 Başakşehir galibiyeti.",
-          "Beklenen gol: Çaykur Rizespor 1,50, Başakşehir 1,76.",
+          "Beklenen gol: Çaykur Rizespor 1,53, Başakşehir 1,77.",
           "Çaykur Rizespor: bu sezon 6 iç saha maçında 8 gol attı, 13 gol yedi."
         ]
       },
@@ -9322,19 +9357,19 @@
           },
           "position": 9,
           "form": [
+            "L",
             "W",
             "W",
             "W",
-            "D",
-            "L"
+            "D"
           ],
           "season": {
-            "played": 12,
+            "played": 13,
             "won": 6,
             "drawn": 2,
-            "lost": 4,
-            "goalsFor": 17,
-            "goalsAgainst": 16,
+            "lost": 5,
+            "goalsFor": 19,
+            "goalsAgainst": 19,
             "points": 20
           },
           "venue": {
@@ -9346,13 +9381,24 @@
             "goalsFor": 8,
             "goalsAgainst": 13
           },
-          "avgGoalsFor": 1.4167,
-          "avgGoalsAgainst": 1.3333,
+          "avgGoalsFor": 1.4615,
+          "avgGoalsAgainst": 1.4615,
           "cleanSheets": 4,
           "failedToScore": 4,
-          "goals3PlusRate": 0.5,
-          "bothScoreRate": 0.4167,
+          "goals3PlusRate": 0.5385,
+          "bothScoreRate": 0.4615,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "galatasaray",
+                "name": "Galatasaray"
+              },
+              "venue": "A",
+              "goalsFor": 2,
+              "goalsAgainst": 3,
+              "result": "L"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -9396,17 +9442,6 @@
               "goalsFor": 0,
               "goalsAgainst": 0,
               "result": "D"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "trabzonspor",
-                "name": "Trabzonspor"
-              },
-              "venue": "H",
-              "goalsFor": 3,
-              "goalsAgainst": 4,
-              "result": "L"
             }
           ]
         },
@@ -9417,20 +9452,20 @@
           },
           "position": 5,
           "form": [
+            "D",
             "W",
             "W",
             "W",
-            "W",
-            "L"
+            "W"
           ],
           "season": {
-            "played": 13,
+            "played": 14,
             "won": 7,
-            "drawn": 2,
+            "drawn": 3,
             "lost": 4,
-            "goalsFor": 28,
-            "goalsAgainst": 20,
-            "points": 23
+            "goalsFor": 30,
+            "goalsAgainst": 22,
+            "points": 24
           },
           "venue": {
             "label": "away",
@@ -9441,13 +9476,24 @@
             "goalsFor": 8,
             "goalsAgainst": 11
           },
-          "avgGoalsFor": 2.1538,
-          "avgGoalsAgainst": 1.5385,
+          "avgGoalsFor": 2.1429,
+          "avgGoalsAgainst": 1.5714,
           "cleanSheets": 3,
           "failedToScore": 3,
-          "goals3PlusRate": 0.6923,
-          "bothScoreRate": 0.6154,
+          "goals3PlusRate": 0.7143,
+          "bothScoreRate": 0.6429,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "fenerbahce",
+                "name": "Fenerbahçe"
+              },
+              "venue": "H",
+              "goalsFor": 2,
+              "goalsAgainst": 2,
+              "result": "D"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -9491,17 +9537,6 @@
               "goalsFor": 5,
               "goalsAgainst": 2,
               "result": "W"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "besiktas",
-                "name": "Beşiktaş"
-              },
-              "venue": "A",
-              "goalsFor": 0,
-              "goalsAgainst": 2,
-              "result": "L"
             }
           ]
         },
@@ -9612,8 +9647,8 @@
           ]
         },
         "dataQuality": {
-          "homeMatches": 120,
-          "awayMatches": 121,
+          "homeMatches": 121,
+          "awayMatches": 122,
           "note": null
         }
       }
@@ -9636,42 +9671,42 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T14:57:46.703825Z",
+        "publishedAt": "2026-12-07T02:46:46.634304Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.835,
-          "away": 2.4198
+          "home": 1.7278,
+          "away": 2.2965
         },
         "probabilities": {
-          "home": 0.2949,
-          "draw": 0.1932,
-          "away": 0.5119
+          "home": 0.2921,
+          "draw": 0.1993,
+          "away": 0.5086
         },
         "pick": "away",
         "topScores": [
           {
             "home": 1,
             "away": 2,
-            "p": 0.0763
-          },
-          {
-            "home": 2,
-            "away": 2,
-            "p": 0.07
+            "p": 0.0814
           },
           {
             "home": 1,
             "away": 1,
-            "p": 0.063
+            "p": 0.0709
+          },
+          {
+            "home": 2,
+            "away": 2,
+            "p": 0.0704
           }
         ],
-        "goals3Plus": 0.7969,
-        "bothScore": 0.7656,
+        "goals3Plus": 0.7654,
+        "bothScore": 0.7396,
         "confidence": "medium",
         "reasons": [
-          "Sezon sıralaması: Çorum FK 13, Amedspor 3.",
-          "Beklenen gol: Çorum FK 1,84, Amedspor 2,42.",
-          "Son 5 maç: Çorum FK 3 puan, Amedspor 9 puan."
+          "Sezon sıralaması: Çorum FK 15, Amedspor 4.",
+          "Beklenen gol: Çorum FK 1,73, Amedspor 2,30.",
+          "Çorum FK: bu sezon 5 iç saha maçında 4 gol attı, 9 gol yedi."
         ]
       },
       "outcome": null,
@@ -9681,21 +9716,21 @@
             "id": "corum-fk",
             "name": "Çorum FK"
           },
-          "position": 13,
+          "position": 15,
           "form": [
             "L",
             "L",
             "L",
-            "W",
-            "L"
+            "L",
+            "W"
           ],
           "season": {
-            "played": 12,
+            "played": 13,
             "won": 4,
             "drawn": 1,
-            "lost": 7,
+            "lost": 8,
             "goalsFor": 21,
-            "goalsAgainst": 25,
+            "goalsAgainst": 28,
             "points": 13
           },
           "venue": {
@@ -9707,13 +9742,24 @@
             "goalsFor": 4,
             "goalsAgainst": 9
           },
-          "avgGoalsFor": 1.75,
-          "avgGoalsAgainst": 2.0833,
+          "avgGoalsFor": 1.6154,
+          "avgGoalsAgainst": 2.1538,
           "cleanSheets": 2,
-          "failedToScore": 4,
-          "goals3PlusRate": 0.75,
-          "bothScoreRate": 0.5,
+          "failedToScore": 5,
+          "goals3PlusRate": 0.7692,
+          "bothScoreRate": 0.4615,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "trabzonspor",
+                "name": "Trabzonspor"
+              },
+              "venue": "A",
+              "goalsFor": 0,
+              "goalsAgainst": 3,
+              "result": "L"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -9757,17 +9803,6 @@
               "goalsFor": 3,
               "goalsAgainst": 1,
               "result": "W"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "goztepe",
-                "name": "Göztepe"
-              },
-              "venue": "A",
-              "goalsFor": 0,
-              "goalsAgainst": 2,
-              "result": "L"
             }
           ]
         },
@@ -9776,22 +9811,22 @@
             "id": "amedspor",
             "name": "Amedspor"
           },
-          "position": 3,
+          "position": 4,
           "form": [
+            "D",
             "W",
             "L",
             "L",
-            "W",
             "W"
           ],
           "season": {
-            "played": 13,
+            "played": 14,
             "won": 8,
-            "drawn": 2,
+            "drawn": 3,
             "lost": 3,
-            "goalsFor": 30,
-            "goalsAgainst": 18,
-            "points": 26
+            "goalsFor": 31,
+            "goalsAgainst": 19,
+            "points": 27
           },
           "venue": {
             "label": "away",
@@ -9802,13 +9837,24 @@
             "goalsFor": 11,
             "goalsAgainst": 12
           },
-          "avgGoalsFor": 2.3077,
-          "avgGoalsAgainst": 1.3846,
+          "avgGoalsFor": 2.2143,
+          "avgGoalsAgainst": 1.3571,
           "cleanSheets": 3,
           "failedToScore": 2,
-          "goals3PlusRate": 0.7692,
-          "bothScoreRate": 0.6154,
+          "goals3PlusRate": 0.7143,
+          "bothScoreRate": 0.6429,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "alanyaspor",
+                "name": "Alanyaspor"
+              },
+              "venue": "H",
+              "goalsFor": 1,
+              "goalsAgainst": 1,
+              "result": "D"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -9852,17 +9898,6 @@
               "goalsFor": 5,
               "goalsAgainst": 1,
               "result": "W"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "samsunspor",
-                "name": "Samsunspor"
-              },
-              "venue": "A",
-              "goalsFor": 2,
-              "goalsAgainst": 1,
-              "result": "W"
             }
           ]
         },
@@ -9876,8 +9911,8 @@
           "matches": []
         },
         "dataQuality": {
-          "homeMatches": 12,
-          "awayMatches": 13,
+          "homeMatches": 13,
+          "awayMatches": 14,
           "note": null
         }
       }
@@ -9900,42 +9935,42 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T14:57:46.703825Z",
+        "publishedAt": "2026-12-07T02:46:46.634304Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 0.9551,
-          "away": 1.282
+          "home": 1.0371,
+          "away": 1.3394
         },
         "probabilities": {
-          "home": 0.277,
-          "draw": 0.2834,
-          "away": 0.4396
+          "home": 0.2895,
+          "draw": 0.2742,
+          "away": 0.4363
         },
         "pick": "away",
         "topScores": [
           {
+            "home": 1,
+            "away": 1,
+            "p": 0.129
+          },
+          {
             "home": 0,
             "away": 1,
-            "p": 0.1369
+            "p": 0.1244
           },
           {
             "home": 1,
-            "away": 1,
-            "p": 0.1307
-          },
-          {
-            "home": 0,
             "away": 0,
-            "p": 0.1068
+            "p": 0.0963
           }
         ],
-        "goals3Plus": 0.3872,
-        "bothScore": 0.4445,
+        "goals3Plus": 0.4241,
+        "bothScore": 0.4764,
         "confidence": "medium",
         "reasons": [
-          "Son 5 maç: Erzurumspor FK 3 puan, Kasımpaşa 10 puan.",
-          "Beklenen gol: Erzurumspor FK 0,96, Kasımpaşa 1,28.",
-          "Sezon sıralaması: Erzurumspor FK 12, Kasımpaşa 7."
+          "Son 5 maç: Erzurumspor FK 1 puan, Kasımpaşa 10 puan.",
+          "Beklenen gol: Erzurumspor FK 1,04, Kasımpaşa 1,34.",
+          "Aralarındaki 4 maç: 1 Erzurumspor FK galibiyeti, 1 beraberlik, 2 Kasımpaşa galibiyeti."
         ]
       },
       "outcome": null,
@@ -9947,37 +9982,48 @@
           },
           "position": 12,
           "form": [
+            "D",
             "L",
             "L",
             "L",
-            "L",
-            "W"
+            "L"
           ],
           "season": {
-            "played": 13,
+            "played": 14,
             "won": 4,
-            "drawn": 2,
+            "drawn": 3,
             "lost": 7,
-            "goalsFor": 10,
-            "goalsAgainst": 21,
-            "points": 14
+            "goalsFor": 12,
+            "goalsAgainst": 23,
+            "points": 15
           },
           "venue": {
             "label": "home",
-            "played": 6,
+            "played": 7,
             "won": 3,
-            "drawn": 0,
+            "drawn": 1,
             "lost": 3,
-            "goalsFor": 5,
-            "goalsAgainst": 8
+            "goalsFor": 7,
+            "goalsAgainst": 10
           },
-          "avgGoalsFor": 0.7692,
-          "avgGoalsAgainst": 1.6154,
+          "avgGoalsFor": 0.8571,
+          "avgGoalsAgainst": 1.6429,
           "cleanSheets": 4,
           "failedToScore": 6,
-          "goals3PlusRate": 0.5385,
-          "bothScoreRate": 0.3077,
+          "goals3PlusRate": 0.5714,
+          "bothScoreRate": 0.3571,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "kocaelispor",
+                "name": "Kocaelispor"
+              },
+              "venue": "H",
+              "goalsFor": 2,
+              "goalsAgainst": 2,
+              "result": "D"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -10021,17 +10067,6 @@
               "goalsFor": 1,
               "goalsAgainst": 3,
               "result": "L"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "gaziantep-fk",
-                "name": "Gaziantep FK"
-              },
-              "venue": "A",
-              "goalsFor": 3,
-              "goalsAgainst": 1,
-              "result": "W"
             }
           ]
         },
@@ -10040,7 +10075,7 @@
             "id": "kasimpasa",
             "name": "Kasımpaşa"
           },
-          "position": 7,
+          "position": 8,
           "form": [
             "L",
             "W",
@@ -10205,7 +10240,7 @@
           ]
         },
         "dataQuality": {
-          "homeMatches": 13,
+          "homeMatches": 14,
           "awayMatches": 121,
           "note": null
         }
@@ -10229,42 +10264,42 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T14:57:46.703825Z",
+        "publishedAt": "2026-12-07T02:46:46.634304Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 0.7882,
-          "away": 2.5784
+          "home": 0.7842,
+          "away": 2.4974
         },
         "probabilities": {
-          "home": 0.0916,
-          "draw": 0.1494,
-          "away": 0.759
+          "home": 0.0965,
+          "draw": 0.1561,
+          "away": 0.7474
         },
         "pick": "away",
         "topScores": [
           {
             "home": 0,
             "away": 2,
-            "p": 0.1147
+            "p": 0.1172
           },
           {
             "home": 0,
             "away": 3,
-            "p": 0.0986
+            "p": 0.0975
           },
           {
-            "home": 1,
-            "away": 2,
-            "p": 0.0904
+            "home": 0,
+            "away": 1,
+            "p": 0.0938
           }
         ],
-        "goals3Plus": 0.6537,
-        "bothScore": 0.5039,
+        "goals3Plus": 0.6368,
+        "bothScore": 0.4988,
         "confidence": "high",
         "reasons": [
           "Sezon sıralaması: Eyüpspor 18, Galatasaray 1.",
-          "Son 5 maç: Eyüpspor 0 puan, Galatasaray 13 puan.",
-          "Beklenen gol: Eyüpspor 0,79, Galatasaray 2,58."
+          "Son 5 maç: Eyüpspor 1 puan, Galatasaray 13 puan.",
+          "Beklenen gol: Eyüpspor 0,78, Galatasaray 2,50."
         ]
       },
       "outcome": null,
@@ -10276,20 +10311,20 @@
           },
           "position": 18,
           "form": [
-            "L",
+            "D",
             "L",
             "L",
             "L",
             "L"
           ],
           "season": {
-            "played": 13,
+            "played": 14,
             "won": 1,
-            "drawn": 0,
+            "drawn": 1,
             "lost": 12,
             "goalsFor": 4,
             "goalsAgainst": 36,
-            "points": 3
+            "points": 4
           },
           "venue": {
             "label": "home",
@@ -10300,13 +10335,24 @@
             "goalsFor": 3,
             "goalsAgainst": 16
           },
-          "avgGoalsFor": 0.3077,
-          "avgGoalsAgainst": 2.7692,
-          "cleanSheets": 0,
-          "failedToScore": 10,
-          "goals3PlusRate": 0.4615,
-          "bothScoreRate": 0.2308,
+          "avgGoalsFor": 0.2857,
+          "avgGoalsAgainst": 2.5714,
+          "cleanSheets": 1,
+          "failedToScore": 11,
+          "goals3PlusRate": 0.4286,
+          "bothScoreRate": 0.2143,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "genclerbirligi",
+                "name": "Gençlerbirliği"
+              },
+              "venue": "A",
+              "goalsFor": 0,
+              "goalsAgainst": 0,
+              "result": "D"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -10350,17 +10396,6 @@
               "goalsFor": 1,
               "goalsAgainst": 5,
               "result": "L"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "kasimpasa",
-                "name": "Kasımpaşa"
-              },
-              "venue": "H",
-              "goalsFor": 0,
-              "goalsAgainst": 1,
-              "result": "L"
             }
           ]
         },
@@ -10371,20 +10406,20 @@
           },
           "position": 1,
           "form": [
-            "D",
             "W",
+            "D",
             "W",
             "W",
             "W"
           ],
           "season": {
-            "played": 13,
-            "won": 10,
+            "played": 14,
+            "won": 11,
             "drawn": 2,
             "lost": 1,
-            "goalsFor": 30,
-            "goalsAgainst": 17,
-            "points": 32
+            "goalsFor": 33,
+            "goalsAgainst": 19,
+            "points": 35
           },
           "venue": {
             "label": "away",
@@ -10395,13 +10430,24 @@
             "goalsFor": 13,
             "goalsAgainst": 7
           },
-          "avgGoalsFor": 2.3077,
-          "avgGoalsAgainst": 1.3077,
+          "avgGoalsFor": 2.3571,
+          "avgGoalsAgainst": 1.3571,
           "cleanSheets": 4,
           "failedToScore": 1,
-          "goals3PlusRate": 0.7692,
-          "bothScoreRate": 0.6154,
+          "goals3PlusRate": 0.7857,
+          "bothScoreRate": 0.6429,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "caykur-rizespor",
+                "name": "Çaykur Rizespor"
+              },
+              "venue": "H",
+              "goalsFor": 3,
+              "goalsAgainst": 2,
+              "result": "W"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -10444,17 +10490,6 @@
               "venue": "A",
               "goalsFor": 4,
               "goalsAgainst": 0,
-              "result": "W"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "fenerbahce",
-                "name": "Fenerbahçe"
-              },
-              "venue": "H",
-              "goalsFor": 2,
-              "goalsAgainst": 1,
               "result": "W"
             }
           ]
@@ -10534,8 +10569,8 @@
           ]
         },
         "dataQuality": {
-          "homeMatches": 83,
-          "awayMatches": 121,
+          "homeMatches": 84,
+          "awayMatches": 122,
           "note": null
         }
       }
@@ -10558,42 +10593,42 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T14:57:46.703825Z",
+        "publishedAt": "2026-12-07T02:46:46.634304Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.9171,
-          "away": 1.2999
+          "home": 1.8653,
+          "away": 1.3067
         },
         "probabilities": {
-          "home": 0.5185,
-          "draw": 0.2224,
-          "away": 0.2591
+          "home": 0.5053,
+          "draw": 0.2261,
+          "away": 0.2686
         },
         "pick": "home",
         "topScores": [
           {
             "home": 1,
             "away": 1,
-            "p": 0.0999
+            "p": 0.1022
           },
           {
             "home": 2,
             "away": 1,
-            "p": 0.0957
+            "p": 0.0953
           },
           {
             "home": 1,
             "away": 0,
-            "p": 0.0768
+            "p": 0.0782
           }
         ],
-        "goals3Plus": 0.6236,
-        "bothScore": 0.6205,
+        "goals3Plus": 0.6142,
+        "bothScore": 0.6164,
         "confidence": "medium",
         "reasons": [
           "Fenerbahçe: bu sezon 6 iç saha maçında 20 gol attı, 6 gol yedi.",
-          "Son 5 maç: Fenerbahçe 7 puan, Trabzonspor 15 puan.",
-          "Beklenen gol: Fenerbahçe 1,92, Trabzonspor 1,30."
+          "Beklenen gol: Fenerbahçe 1,87, Trabzonspor 1,31.",
+          "Son 5 maç: Fenerbahçe 8 puan, Trabzonspor 15 puan."
         ]
       },
       "outcome": null,
@@ -10605,20 +10640,20 @@
           },
           "position": 6,
           "form": [
+            "D",
             "W",
             "D",
             "W",
-            "L",
             "L"
           ],
           "season": {
-            "played": 13,
+            "played": 14,
             "won": 7,
-            "drawn": 2,
+            "drawn": 3,
             "lost": 4,
-            "goalsFor": 34,
-            "goalsAgainst": 12,
-            "points": 23
+            "goalsFor": 36,
+            "goalsAgainst": 14,
+            "points": 24
           },
           "venue": {
             "label": "home",
@@ -10629,13 +10664,24 @@
             "goalsFor": 20,
             "goalsAgainst": 6
           },
-          "avgGoalsFor": 2.6154,
-          "avgGoalsAgainst": 0.9231,
+          "avgGoalsFor": 2.5714,
+          "avgGoalsAgainst": 1.0,
           "cleanSheets": 7,
           "failedToScore": 1,
-          "goals3PlusRate": 0.8462,
-          "bothScoreRate": 0.4615,
+          "goals3PlusRate": 0.8571,
+          "bothScoreRate": 0.5,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "basaksehir",
+                "name": "Başakşehir"
+              },
+              "venue": "A",
+              "goalsFor": 2,
+              "goalsAgainst": 2,
+              "result": "D"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -10679,17 +10725,6 @@
               "goalsFor": 1,
               "goalsAgainst": 2,
               "result": "L"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "galatasaray",
-                "name": "Galatasaray"
-              },
-              "venue": "A",
-              "goalsFor": 1,
-              "goalsAgainst": 2,
-              "result": "L"
             }
           ]
         },
@@ -10707,13 +10742,13 @@
             "W"
           ],
           "season": {
-            "played": 13,
-            "won": 10,
+            "played": 14,
+            "won": 11,
             "drawn": 1,
             "lost": 2,
-            "goalsFor": 28,
+            "goalsFor": 31,
             "goalsAgainst": 8,
-            "points": 31
+            "points": 34
           },
           "venue": {
             "label": "away",
@@ -10724,13 +10759,24 @@
             "goalsFor": 12,
             "goalsAgainst": 7
           },
-          "avgGoalsFor": 2.1538,
-          "avgGoalsAgainst": 0.6154,
-          "cleanSheets": 8,
+          "avgGoalsFor": 2.2143,
+          "avgGoalsAgainst": 0.5714,
+          "cleanSheets": 9,
           "failedToScore": 1,
-          "goals3PlusRate": 0.4615,
-          "bothScoreRate": 0.3077,
+          "goals3PlusRate": 0.5,
+          "bothScoreRate": 0.2857,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "corum-fk",
+                "name": "Çorum FK"
+              },
+              "venue": "H",
+              "goalsFor": 3,
+              "goalsAgainst": 0,
+              "result": "W"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -10773,17 +10819,6 @@
               "venue": "H",
               "goalsFor": 2,
               "goalsAgainst": 0,
-              "result": "W"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "caykur-rizespor",
-                "name": "Çaykur Rizespor"
-              },
-              "venue": "A",
-              "goalsFor": 4,
-              "goalsAgainst": 3,
               "result": "W"
             }
           ]
@@ -10895,8 +10930,8 @@
           ]
         },
         "dataQuality": {
-          "homeMatches": 121,
-          "awayMatches": 121,
+          "homeMatches": 122,
+          "awayMatches": 122,
           "note": null
         }
       }
@@ -10919,42 +10954,42 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T14:57:46.703825Z",
+        "publishedAt": "2026-12-07T02:46:46.634304Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 0.9938,
-          "away": 1.813
+          "home": 0.9992,
+          "away": 1.9338
         },
         "probabilities": {
-          "home": 0.2048,
-          "draw": 0.2292,
-          "away": 0.566
+          "home": 0.1905,
+          "draw": 0.2179,
+          "away": 0.5916
         },
         "pick": "away",
         "topScores": [
           {
             "home": 0,
             "away": 1,
-            "p": 0.1095
+            "p": 0.1029
           },
           {
             "home": 1,
             "away": 1,
-            "p": 0.1088
+            "p": 0.1029
           },
           {
             "home": 0,
             "away": 2,
-            "p": 0.0993
+            "p": 0.0995
           }
         ],
-        "goals3Plus": 0.5322,
-        "bothScore": 0.5271,
+        "goals3Plus": 0.5616,
+        "bothScore": 0.5405,
         "confidence": "high",
         "reasons": [
+          "Sezon sıralaması: Gaziantep FK 17, Beşiktaş 3.",
           "Son 5 maç: Gaziantep FK 0 puan, Beşiktaş 11 puan.",
-          "Sezon sıralaması: Gaziantep FK 17, Beşiktaş 4.",
-          "Beklenen gol: Gaziantep FK 0,99, Beşiktaş 1,81."
+          "Beklenen gol: Gaziantep FK 1,00, Beşiktaş 1,93."
         ]
       },
       "outcome": null,
@@ -10973,12 +11008,12 @@
             "L"
           ],
           "season": {
-            "played": 13,
+            "played": 14,
             "won": 2,
             "drawn": 2,
-            "lost": 9,
+            "lost": 10,
             "goalsFor": 10,
-            "goalsAgainst": 22,
+            "goalsAgainst": 24,
             "points": 8
           },
           "venue": {
@@ -10990,13 +11025,24 @@
             "goalsFor": 4,
             "goalsAgainst": 13
           },
-          "avgGoalsFor": 0.7692,
-          "avgGoalsAgainst": 1.6923,
+          "avgGoalsFor": 0.7143,
+          "avgGoalsAgainst": 1.7143,
           "cleanSheets": 2,
-          "failedToScore": 6,
-          "goals3PlusRate": 0.4615,
-          "bothScoreRate": 0.4615,
+          "failedToScore": 7,
+          "goals3PlusRate": 0.4286,
+          "bothScoreRate": 0.4286,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "konyaspor",
+                "name": "Konyaspor"
+              },
+              "venue": "A",
+              "goalsFor": 0,
+              "goalsAgainst": 2,
+              "result": "L"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -11040,17 +11086,6 @@
               "goalsFor": 0,
               "goalsAgainst": 2,
               "result": "L"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "erzurumspor-fk",
-                "name": "Erzurumspor FK"
-              },
-              "venue": "H",
-              "goalsFor": 1,
-              "goalsAgainst": 3,
-              "result": "L"
             }
           ]
         },
@@ -11059,22 +11094,22 @@
             "id": "besiktas",
             "name": "Beşiktaş"
           },
-          "position": 4,
+          "position": 3,
           "form": [
+            "W",
             "D",
             "W",
             "W",
-            "D",
-            "W"
+            "D"
           ],
           "season": {
-            "played": 13,
-            "won": 8,
+            "played": 14,
+            "won": 9,
             "drawn": 2,
             "lost": 3,
-            "goalsFor": 28,
-            "goalsAgainst": 15,
-            "points": 26
+            "goalsFor": 34,
+            "goalsAgainst": 17,
+            "points": 29
           },
           "venue": {
             "label": "away",
@@ -11085,13 +11120,24 @@
             "goalsFor": 10,
             "goalsAgainst": 11
           },
-          "avgGoalsFor": 2.1538,
-          "avgGoalsAgainst": 1.1538,
+          "avgGoalsFor": 2.4286,
+          "avgGoalsAgainst": 1.2143,
           "cleanSheets": 4,
           "failedToScore": 2,
-          "goals3PlusRate": 0.6154,
-          "bothScoreRate": 0.5385,
+          "goals3PlusRate": 0.6429,
+          "bothScoreRate": 0.5714,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "samsunspor",
+                "name": "Samsunspor"
+              },
+              "venue": "H",
+              "goalsFor": 6,
+              "goalsAgainst": 2,
+              "result": "W"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -11135,17 +11181,6 @@
               "goalsFor": 2,
               "goalsAgainst": 2,
               "result": "D"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "basaksehir",
-                "name": "Başakşehir"
-              },
-              "venue": "H",
-              "goalsFor": 2,
-              "goalsAgainst": 0,
-              "result": "W"
             }
           ]
         },
@@ -11256,8 +11291,8 @@
           ]
         },
         "dataQuality": {
-          "homeMatches": 120,
-          "awayMatches": 120,
+          "homeMatches": 121,
+          "awayMatches": 121,
           "note": null
         }
       }
@@ -11280,42 +11315,42 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T14:57:46.703825Z",
+        "publishedAt": "2026-12-07T02:46:46.634304Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.6086,
-          "away": 0.9191
+          "home": 1.5735,
+          "away": 0.9225
         },
         "probabilities": {
-          "home": 0.5355,
-          "draw": 0.2494,
-          "away": 0.2151
+          "home": 0.5259,
+          "draw": 0.2531,
+          "away": 0.221
         },
         "pick": "home",
         "topScores": [
           {
             "home": 1,
             "away": 0,
-            "p": 0.1284
+            "p": 0.1297
           },
           {
             "home": 1,
             "away": 1,
-            "p": 0.118
+            "p": 0.1196
           },
           {
             "home": 2,
             "away": 0,
-            "p": 0.1033
+            "p": 0.102
           }
         ],
-        "goals3Plus": 0.4633,
-        "bothScore": 0.4808,
+        "goals3Plus": 0.4552,
+        "bothScore": 0.4776,
         "confidence": "medium",
         "reasons": [
-          "Beklenen gol: Göztepe 1,61, Konyaspor 0,92.",
+          "Beklenen gol: Göztepe 1,57, Konyaspor 0,92.",
           "Aralarındaki 10 maç: 5 Göztepe galibiyeti, 3 beraberlik, 2 Konyaspor galibiyeti.",
-          "Sezon sıralaması: Göztepe 10, Konyaspor 15."
+          "Konyaspor: bu sezon 6 deplasman maçında 4 gol attı, 8 gol yedi."
         ]
       },
       "outcome": null,
@@ -11420,22 +11455,22 @@
             "id": "konyaspor",
             "name": "Konyaspor"
           },
-          "position": 15,
+          "position": 13,
           "form": [
+            "W",
             "W",
             "L",
             "L",
-            "L",
-            "W"
+            "L"
           ],
           "season": {
-            "played": 13,
-            "won": 3,
+            "played": 14,
+            "won": 4,
             "drawn": 2,
             "lost": 8,
-            "goalsFor": 10,
+            "goalsFor": 12,
             "goalsAgainst": 19,
-            "points": 11
+            "points": 14
           },
           "venue": {
             "label": "away",
@@ -11446,13 +11481,24 @@
             "goalsFor": 4,
             "goalsAgainst": 8
           },
-          "avgGoalsFor": 0.7692,
-          "avgGoalsAgainst": 1.4615,
-          "cleanSheets": 4,
+          "avgGoalsFor": 0.8571,
+          "avgGoalsAgainst": 1.3571,
+          "cleanSheets": 5,
           "failedToScore": 7,
-          "goals3PlusRate": 0.3846,
-          "bothScoreRate": 0.3077,
+          "goals3PlusRate": 0.3571,
+          "bothScoreRate": 0.2857,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "gaziantep-fk",
+                "name": "Gaziantep FK"
+              },
+              "venue": "H",
+              "goalsFor": 2,
+              "goalsAgainst": 0,
+              "result": "W"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -11496,17 +11542,6 @@
               "goalsFor": 0,
               "goalsAgainst": 4,
               "result": "L"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "genclerbirligi",
-                "name": "Gençlerbirliği"
-              },
-              "venue": "H",
-              "goalsFor": 2,
-              "goalsAgainst": 0,
-              "result": "W"
             }
           ]
         },
@@ -11618,7 +11653,7 @@
         },
         "dataQuality": {
           "homeMatches": 83,
-          "awayMatches": 121,
+          "awayMatches": 122,
           "note": null
         }
       }
@@ -11641,23 +11676,23 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T14:57:46.703825Z",
+        "publishedAt": "2026-12-07T02:46:46.634304Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.202,
-          "away": 0.7296
+          "home": 1.2151,
+          "away": 0.7169
         },
         "probabilities": {
-          "home": 0.4728,
-          "draw": 0.3027,
-          "away": 0.2245
+          "home": 0.4801,
+          "draw": 0.3013,
+          "away": 0.2186
         },
         "pick": "home",
         "topScores": [
           {
             "home": 1,
             "away": 0,
-            "p": 0.1742
+            "p": 0.176
           },
           {
             "home": 0,
@@ -11667,16 +11702,16 @@
           {
             "home": 1,
             "away": 1,
-            "p": 0.1271
+            "p": 0.1262
           }
         ],
-        "goals3Plus": 0.3048,
-        "bothScore": 0.3622,
+        "goals3Plus": 0.3049,
+        "bothScore": 0.3599,
         "confidence": "medium",
         "reasons": [
           "Gençlerbirliği: bu sezon 6 deplasman maçında 2 gol attı, 17 gol yedi.",
-          "Beklenen gol: Kocaelispor 1,20, Gençlerbirliği 0,73.",
-          "Son 5 maç: Kocaelispor 11 puan, Gençlerbirliği 6 puan."
+          "Beklenen gol: Kocaelispor 1,22, Gençlerbirliği 0,72.",
+          "Kocaelispor: bu sezon 6 iç saha maçında 8 gol attı, 4 gol yedi."
         ]
       },
       "outcome": null,
@@ -11686,22 +11721,22 @@
             "id": "kocaelispor",
             "name": "Kocaelispor"
           },
-          "position": 8,
+          "position": 7,
           "form": [
-            "W",
             "D",
             "W",
             "D",
-            "W"
+            "W",
+            "D"
           ],
           "season": {
-            "played": 13,
+            "played": 14,
             "won": 7,
-            "drawn": 2,
+            "drawn": 3,
             "lost": 4,
-            "goalsFor": 16,
-            "goalsAgainst": 11,
-            "points": 23
+            "goalsFor": 18,
+            "goalsAgainst": 13,
+            "points": 24
           },
           "venue": {
             "label": "home",
@@ -11712,13 +11747,24 @@
             "goalsFor": 8,
             "goalsAgainst": 4
           },
-          "avgGoalsFor": 1.2308,
-          "avgGoalsAgainst": 0.8462,
+          "avgGoalsFor": 1.2857,
+          "avgGoalsAgainst": 0.9286,
           "cleanSheets": 6,
           "failedToScore": 3,
-          "goals3PlusRate": 0.3846,
-          "bothScoreRate": 0.3846,
+          "goals3PlusRate": 0.4286,
+          "bothScoreRate": 0.4286,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "erzurumspor-fk",
+                "name": "Erzurumspor FK"
+              },
+              "venue": "A",
+              "goalsFor": 2,
+              "goalsAgainst": 2,
+              "result": "D"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -11762,17 +11808,6 @@
               "goalsFor": 0,
               "goalsAgainst": 0,
               "result": "D"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "alanyaspor",
-                "name": "Alanyaspor"
-              },
-              "venue": "A",
-              "goalsFor": 2,
-              "goalsAgainst": 1,
-              "result": "W"
             }
           ]
         },
@@ -11783,20 +11818,20 @@
           },
           "position": 11,
           "form": [
+            "D",
             "L",
             "W",
             "L",
-            "W",
-            "L"
+            "W"
           ],
           "season": {
-            "played": 13,
+            "played": 14,
             "won": 4,
-            "drawn": 2,
+            "drawn": 3,
             "lost": 7,
             "goalsFor": 14,
             "goalsAgainst": 24,
-            "points": 14
+            "points": 15
           },
           "venue": {
             "label": "away",
@@ -11807,13 +11842,24 @@
             "goalsFor": 2,
             "goalsAgainst": 17
           },
-          "avgGoalsFor": 1.0769,
-          "avgGoalsAgainst": 1.8462,
-          "cleanSheets": 3,
-          "failedToScore": 5,
-          "goals3PlusRate": 0.6154,
-          "bothScoreRate": 0.3846,
+          "avgGoalsFor": 1.0,
+          "avgGoalsAgainst": 1.7143,
+          "cleanSheets": 4,
+          "failedToScore": 6,
+          "goals3PlusRate": 0.5714,
+          "bothScoreRate": 0.3571,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "eyupspor",
+                "name": "Eyüpspor"
+              },
+              "venue": "H",
+              "goalsFor": 0,
+              "goalsAgainst": 0,
+              "result": "D"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -11857,17 +11903,6 @@
               "goalsFor": 5,
               "goalsAgainst": 0,
               "result": "W"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "konyaspor",
-                "name": "Konyaspor"
-              },
-              "venue": "A",
-              "goalsFor": 0,
-              "goalsAgainst": 2,
-              "result": "L"
             }
           ]
         },
@@ -11914,8 +11949,8 @@
           ]
         },
         "dataQuality": {
-          "homeMatches": 47,
-          "awayMatches": 47,
+          "homeMatches": 48,
+          "awayMatches": 48,
           "note": null
         }
       }
@@ -11938,42 +11973,42 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T14:57:46.703825Z",
+        "publishedAt": "2026-12-07T02:46:46.634304Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 2.0605,
-          "away": 1.3409
+          "home": 1.9605,
+          "away": 1.3234
         },
         "probabilities": {
-          "home": 0.5406,
-          "draw": 0.2123,
-          "away": 0.2471
+          "home": 0.5229,
+          "draw": 0.2193,
+          "away": 0.2578
         },
         "pick": "home",
         "topScores": [
           {
+            "home": 1,
+            "away": 1,
+            "p": 0.0972
+          },
+          {
             "home": 2,
             "away": 1,
-            "p": 0.0949
+            "p": 0.0953
           },
           {
             "home": 1,
-            "away": 1,
-            "p": 0.0921
-          },
-          {
-            "home": 2,
             "away": 0,
-            "p": 0.0707
+            "p": 0.0735
           }
         ],
-        "goals3Plus": 0.6605,
-        "bothScore": 0.6443,
+        "goals3Plus": 0.6373,
+        "bothScore": 0.6305,
         "confidence": "medium",
         "reasons": [
-          "Amedspor: bu sezon 7 iç saha maçında 19 gol attı, 6 gol yedi.",
-          "Beklenen gol: Amedspor 2,06, Göztepe 1,34.",
-          "Sezon sıralaması: Amedspor 3, Göztepe 10."
+          "Amedspor: bu sezon 8 iç saha maçında 20 gol attı, 7 gol yedi.",
+          "Beklenen gol: Amedspor 1,96, Göztepe 1,32.",
+          "Sezon sıralaması: Amedspor 4, Göztepe 10."
         ]
       },
       "outcome": null,
@@ -11983,39 +12018,50 @@
             "id": "amedspor",
             "name": "Amedspor"
           },
-          "position": 3,
+          "position": 4,
           "form": [
+            "D",
             "W",
             "L",
             "L",
-            "W",
             "W"
           ],
           "season": {
-            "played": 13,
+            "played": 14,
             "won": 8,
-            "drawn": 2,
+            "drawn": 3,
             "lost": 3,
-            "goalsFor": 30,
-            "goalsAgainst": 18,
-            "points": 26
+            "goalsFor": 31,
+            "goalsAgainst": 19,
+            "points": 27
           },
           "venue": {
             "label": "home",
-            "played": 7,
+            "played": 8,
             "won": 6,
-            "drawn": 0,
+            "drawn": 1,
             "lost": 1,
-            "goalsFor": 19,
-            "goalsAgainst": 6
+            "goalsFor": 20,
+            "goalsAgainst": 7
           },
-          "avgGoalsFor": 2.3077,
-          "avgGoalsAgainst": 1.3846,
+          "avgGoalsFor": 2.2143,
+          "avgGoalsAgainst": 1.3571,
           "cleanSheets": 3,
           "failedToScore": 2,
-          "goals3PlusRate": 0.7692,
-          "bothScoreRate": 0.6154,
+          "goals3PlusRate": 0.7143,
+          "bothScoreRate": 0.6429,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "alanyaspor",
+                "name": "Alanyaspor"
+              },
+              "venue": "H",
+              "goalsFor": 1,
+              "goalsAgainst": 1,
+              "result": "D"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -12057,17 +12103,6 @@
               },
               "venue": "H",
               "goalsFor": 5,
-              "goalsAgainst": 1,
-              "result": "W"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "samsunspor",
-                "name": "Samsunspor"
-              },
-              "venue": "A",
-              "goalsFor": 2,
               "goalsAgainst": 1,
               "result": "W"
             }
@@ -12178,7 +12213,7 @@
           "matches": []
         },
         "dataQuality": {
-          "homeMatches": 13,
+          "homeMatches": 14,
           "awayMatches": 83,
           "note": null
         }
@@ -12202,42 +12237,42 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T14:57:46.703825Z",
+        "publishedAt": "2026-12-07T02:46:46.634304Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 2.1337,
-          "away": 0.7266
+          "home": 2.2528,
+          "away": 0.7848
         },
         "probabilities": {
-          "home": 0.6987,
-          "draw": 0.187,
-          "away": 0.1143
+          "home": 0.7065,
+          "draw": 0.1784,
+          "away": 0.1151
         },
         "pick": "home",
         "topScores": [
           {
             "home": 2,
             "away": 0,
-            "p": 0.1303
+            "p": 0.1217
           },
           {
             "home": 1,
             "away": 0,
-            "p": 0.1222
+            "p": 0.108
           },
           {
             "home": 2,
             "away": 1,
-            "p": 0.0947
+            "p": 0.0955
           }
         ],
-        "goals3Plus": 0.5448,
-        "bothScore": 0.4553,
+        "goals3Plus": 0.5852,
+        "bothScore": 0.4866,
         "confidence": "medium",
         "reasons": [
+          "Son 5 maç: Başakşehir 13 puan, Erzurumspor FK 1 puan.",
           "Aralarındaki 4 maç: 3 Başakşehir galibiyeti, 1 beraberlik, 0 Erzurumspor FK galibiyeti.",
-          "Beklenen gol: Başakşehir 2,13, Erzurumspor FK 0,73.",
-          "Son 5 maç: Başakşehir 12 puan, Erzurumspor FK 3 puan."
+          "Beklenen gol: Başakşehir 2,25, Erzurumspor FK 0,78."
         ]
       },
       "outcome": null,
@@ -12249,37 +12284,48 @@
           },
           "position": 5,
           "form": [
+            "D",
             "W",
             "W",
             "W",
-            "W",
-            "L"
+            "W"
           ],
           "season": {
-            "played": 13,
+            "played": 14,
             "won": 7,
-            "drawn": 2,
+            "drawn": 3,
             "lost": 4,
-            "goalsFor": 28,
-            "goalsAgainst": 20,
-            "points": 23
+            "goalsFor": 30,
+            "goalsAgainst": 22,
+            "points": 24
           },
           "venue": {
             "label": "home",
-            "played": 7,
+            "played": 8,
             "won": 5,
-            "drawn": 1,
+            "drawn": 2,
             "lost": 1,
-            "goalsFor": 20,
-            "goalsAgainst": 9
+            "goalsFor": 22,
+            "goalsAgainst": 11
           },
-          "avgGoalsFor": 2.1538,
-          "avgGoalsAgainst": 1.5385,
+          "avgGoalsFor": 2.1429,
+          "avgGoalsAgainst": 1.5714,
           "cleanSheets": 3,
           "failedToScore": 3,
-          "goals3PlusRate": 0.6923,
-          "bothScoreRate": 0.6154,
+          "goals3PlusRate": 0.7143,
+          "bothScoreRate": 0.6429,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "fenerbahce",
+                "name": "Fenerbahçe"
+              },
+              "venue": "H",
+              "goalsFor": 2,
+              "goalsAgainst": 2,
+              "result": "D"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -12323,17 +12369,6 @@
               "goalsFor": 5,
               "goalsAgainst": 2,
               "result": "W"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "besiktas",
-                "name": "Beşiktaş"
-              },
-              "venue": "A",
-              "goalsFor": 0,
-              "goalsAgainst": 2,
-              "result": "L"
             }
           ]
         },
@@ -12344,20 +12379,20 @@
           },
           "position": 12,
           "form": [
+            "D",
             "L",
             "L",
             "L",
-            "L",
-            "W"
+            "L"
           ],
           "season": {
-            "played": 13,
+            "played": 14,
             "won": 4,
-            "drawn": 2,
+            "drawn": 3,
             "lost": 7,
-            "goalsFor": 10,
-            "goalsAgainst": 21,
-            "points": 14
+            "goalsFor": 12,
+            "goalsAgainst": 23,
+            "points": 15
           },
           "venue": {
             "label": "away",
@@ -12368,13 +12403,24 @@
             "goalsFor": 5,
             "goalsAgainst": 13
           },
-          "avgGoalsFor": 0.7692,
-          "avgGoalsAgainst": 1.6154,
+          "avgGoalsFor": 0.8571,
+          "avgGoalsAgainst": 1.6429,
           "cleanSheets": 4,
           "failedToScore": 6,
-          "goals3PlusRate": 0.5385,
-          "bothScoreRate": 0.3077,
+          "goals3PlusRate": 0.5714,
+          "bothScoreRate": 0.3571,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "kocaelispor",
+                "name": "Kocaelispor"
+              },
+              "venue": "H",
+              "goalsFor": 2,
+              "goalsAgainst": 2,
+              "result": "D"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -12418,17 +12464,6 @@
               "goalsFor": 1,
               "goalsAgainst": 3,
               "result": "L"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "gaziantep-fk",
-                "name": "Gaziantep FK"
-              },
-              "venue": "A",
-              "goalsFor": 3,
-              "goalsAgainst": 1,
-              "result": "W"
             }
           ]
         },
@@ -12507,8 +12542,8 @@
           ]
         },
         "dataQuality": {
-          "homeMatches": 121,
-          "awayMatches": 13,
+          "homeMatches": 122,
+          "awayMatches": 14,
           "note": null
         }
       }
@@ -12531,41 +12566,41 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T14:57:46.703825Z",
+        "publishedAt": "2026-12-07T02:46:46.634304Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 2.1184,
-          "away": 1.0624
+          "home": 2.2656,
+          "away": 1.107
         },
         "probabilities": {
-          "home": 0.6155,
-          "draw": 0.2029,
-          "away": 0.1816
+          "home": 0.6344,
+          "draw": 0.1919,
+          "away": 0.1737
         },
         "pick": "home",
         "topScores": [
           {
             "home": 2,
             "away": 1,
-            "p": 0.0991
-          },
-          {
-            "home": 1,
-            "away": 1,
-            "p": 0.0935
+            "p": 0.0975
           },
           {
             "home": 2,
             "away": 0,
-            "p": 0.0932
+            "p": 0.088
+          },
+          {
+            "home": 1,
+            "away": 1,
+            "p": 0.086
           }
         ],
-        "goals3Plus": 0.6161,
-        "bothScore": 0.5757,
+        "goals3Plus": 0.6549,
+        "bothScore": 0.6,
         "confidence": "high",
         "reasons": [
-          "Beşiktaş: bu sezon 7 iç saha maçında 18 gol attı, 4 gol yedi.",
-          "Beklenen gol: Beşiktaş 2,12, Çaykur Rizespor 1,06.",
+          "Beşiktaş: bu sezon 8 iç saha maçında 24 gol attı, 6 gol yedi.",
+          "Beklenen gol: Beşiktaş 2,27, Çaykur Rizespor 1,11.",
           "Aralarındaki 12 maç: 8 Beşiktaş galibiyeti, 3 beraberlik, 1 Çaykur Rizespor galibiyeti."
         ]
       },
@@ -12576,39 +12611,50 @@
             "id": "besiktas",
             "name": "Beşiktaş"
           },
-          "position": 4,
+          "position": 3,
           "form": [
+            "W",
             "D",
             "W",
             "W",
-            "D",
-            "W"
+            "D"
           ],
           "season": {
-            "played": 13,
-            "won": 8,
+            "played": 14,
+            "won": 9,
             "drawn": 2,
             "lost": 3,
-            "goalsFor": 28,
-            "goalsAgainst": 15,
-            "points": 26
+            "goalsFor": 34,
+            "goalsAgainst": 17,
+            "points": 29
           },
           "venue": {
             "label": "home",
-            "played": 7,
-            "won": 6,
+            "played": 8,
+            "won": 7,
             "drawn": 1,
             "lost": 0,
-            "goalsFor": 18,
-            "goalsAgainst": 4
+            "goalsFor": 24,
+            "goalsAgainst": 6
           },
-          "avgGoalsFor": 2.1538,
-          "avgGoalsAgainst": 1.1538,
+          "avgGoalsFor": 2.4286,
+          "avgGoalsAgainst": 1.2143,
           "cleanSheets": 4,
           "failedToScore": 2,
-          "goals3PlusRate": 0.6154,
-          "bothScoreRate": 0.5385,
+          "goals3PlusRate": 0.6429,
+          "bothScoreRate": 0.5714,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "samsunspor",
+                "name": "Samsunspor"
+              },
+              "venue": "H",
+              "goalsFor": 6,
+              "goalsAgainst": 2,
+              "result": "W"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -12652,17 +12698,6 @@
               "goalsFor": 2,
               "goalsAgainst": 2,
               "result": "D"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "basaksehir",
-                "name": "Başakşehir"
-              },
-              "venue": "H",
-              "goalsFor": 2,
-              "goalsAgainst": 0,
-              "result": "W"
             }
           ]
         },
@@ -12673,37 +12708,48 @@
           },
           "position": 9,
           "form": [
+            "L",
             "W",
             "W",
             "W",
-            "D",
-            "L"
+            "D"
           ],
           "season": {
-            "played": 12,
+            "played": 13,
             "won": 6,
             "drawn": 2,
-            "lost": 4,
-            "goalsFor": 17,
-            "goalsAgainst": 16,
+            "lost": 5,
+            "goalsFor": 19,
+            "goalsAgainst": 19,
             "points": 20
           },
           "venue": {
             "label": "away",
-            "played": 6,
+            "played": 7,
             "won": 4,
             "drawn": 2,
-            "lost": 0,
-            "goalsFor": 9,
-            "goalsAgainst": 3
+            "lost": 1,
+            "goalsFor": 11,
+            "goalsAgainst": 6
           },
-          "avgGoalsFor": 1.4167,
-          "avgGoalsAgainst": 1.3333,
+          "avgGoalsFor": 1.4615,
+          "avgGoalsAgainst": 1.4615,
           "cleanSheets": 4,
           "failedToScore": 4,
-          "goals3PlusRate": 0.5,
-          "bothScoreRate": 0.4167,
+          "goals3PlusRate": 0.5385,
+          "bothScoreRate": 0.4615,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "galatasaray",
+                "name": "Galatasaray"
+              },
+              "venue": "A",
+              "goalsFor": 2,
+              "goalsAgainst": 3,
+              "result": "L"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -12747,17 +12793,6 @@
               "goalsFor": 0,
               "goalsAgainst": 0,
               "result": "D"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "trabzonspor",
-                "name": "Trabzonspor"
-              },
-              "venue": "H",
-              "goalsFor": 3,
-              "goalsAgainst": 4,
-              "result": "L"
             }
           ]
         },
@@ -12868,8 +12903,8 @@
           ]
         },
         "dataQuality": {
-          "homeMatches": 120,
-          "awayMatches": 120,
+          "homeMatches": 121,
+          "awayMatches": 121,
           "note": null
         }
       }
@@ -12892,41 +12927,41 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T14:57:46.703825Z",
+        "publishedAt": "2026-12-07T02:46:46.634304Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 2.5896,
-          "away": 0.7813
+          "home": 2.5302,
+          "away": 0.7938
         },
         "probabilities": {
-          "home": 0.7622,
-          "draw": 0.148,
-          "away": 0.0898
+          "home": 0.7504,
+          "draw": 0.1539,
+          "away": 0.0957
         },
         "pick": "home",
         "topScores": [
           {
             "home": 2,
             "away": 0,
-            "p": 0.1152
+            "p": 0.1153
           },
           {
             "home": 3,
             "away": 0,
-            "p": 0.0995
+            "p": 0.0972
           },
           {
             "home": 2,
             "away": 1,
-            "p": 0.09
+            "p": 0.0915
           }
         ],
-        "goals3Plus": 0.6546,
-        "bothScore": 0.5015,
+        "goals3Plus": 0.6453,
+        "bothScore": 0.5042,
         "confidence": "high",
         "reasons": [
-          "Son 5 maç: Galatasaray 13 puan, Alanyaspor 0 puan.",
-          "Beklenen gol: Galatasaray 2,59, Alanyaspor 0,78.",
+          "Son 5 maç: Galatasaray 13 puan, Alanyaspor 1 puan.",
+          "Beklenen gol: Galatasaray 2,53, Alanyaspor 0,79.",
           "Sezon sıralaması: Galatasaray 1, Alanyaspor 14."
         ]
       },
@@ -12939,37 +12974,48 @@
           },
           "position": 1,
           "form": [
-            "D",
             "W",
+            "D",
             "W",
             "W",
             "W"
           ],
           "season": {
-            "played": 13,
-            "won": 10,
+            "played": 14,
+            "won": 11,
             "drawn": 2,
             "lost": 1,
-            "goalsFor": 30,
-            "goalsAgainst": 17,
-            "points": 32
+            "goalsFor": 33,
+            "goalsAgainst": 19,
+            "points": 35
           },
           "venue": {
             "label": "home",
-            "played": 7,
-            "won": 6,
+            "played": 8,
+            "won": 7,
             "drawn": 1,
             "lost": 0,
-            "goalsFor": 17,
-            "goalsAgainst": 10
+            "goalsFor": 20,
+            "goalsAgainst": 12
           },
-          "avgGoalsFor": 2.3077,
-          "avgGoalsAgainst": 1.3077,
+          "avgGoalsFor": 2.3571,
+          "avgGoalsAgainst": 1.3571,
           "cleanSheets": 4,
           "failedToScore": 1,
-          "goals3PlusRate": 0.7692,
-          "bothScoreRate": 0.6154,
+          "goals3PlusRate": 0.7857,
+          "bothScoreRate": 0.6429,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "caykur-rizespor",
+                "name": "Çaykur Rizespor"
+              },
+              "venue": "H",
+              "goalsFor": 3,
+              "goalsAgainst": 2,
+              "result": "W"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -13013,17 +13059,6 @@
               "goalsFor": 4,
               "goalsAgainst": 0,
               "result": "W"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "fenerbahce",
-                "name": "Fenerbahçe"
-              },
-              "venue": "H",
-              "goalsFor": 2,
-              "goalsAgainst": 1,
-              "result": "W"
             }
           ]
         },
@@ -13034,37 +13069,48 @@
           },
           "position": 14,
           "form": [
-            "L",
+            "D",
             "L",
             "L",
             "L",
             "L"
           ],
           "season": {
-            "played": 13,
+            "played": 14,
             "won": 3,
-            "drawn": 3,
+            "drawn": 4,
             "lost": 7,
-            "goalsFor": 11,
-            "goalsAgainst": 22,
-            "points": 12
+            "goalsFor": 12,
+            "goalsAgainst": 23,
+            "points": 13
           },
           "venue": {
             "label": "away",
-            "played": 7,
+            "played": 8,
             "won": 2,
-            "drawn": 1,
+            "drawn": 2,
             "lost": 4,
-            "goalsFor": 6,
-            "goalsAgainst": 14
+            "goalsFor": 7,
+            "goalsAgainst": 15
           },
-          "avgGoalsFor": 0.8462,
-          "avgGoalsAgainst": 1.6923,
+          "avgGoalsFor": 0.8571,
+          "avgGoalsAgainst": 1.6429,
           "cleanSheets": 3,
           "failedToScore": 4,
-          "goals3PlusRate": 0.6154,
-          "bothScoreRate": 0.5385,
+          "goals3PlusRate": 0.5714,
+          "bothScoreRate": 0.5714,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "amedspor",
+                "name": "Amedspor"
+              },
+              "venue": "A",
+              "goalsFor": 1,
+              "goalsAgainst": 1,
+              "result": "D"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -13107,17 +13153,6 @@
               "venue": "A",
               "goalsFor": 0,
               "goalsAgainst": 5,
-              "result": "L"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "kocaelispor",
-                "name": "Kocaelispor"
-              },
-              "venue": "H",
-              "goalsFor": 1,
-              "goalsAgainst": 2,
               "result": "L"
             }
           ]
@@ -13229,8 +13264,8 @@
           ]
         },
         "dataQuality": {
-          "homeMatches": 121,
-          "awayMatches": 120,
+          "homeMatches": 122,
+          "awayMatches": 121,
           "note": null
         }
       }
@@ -13253,42 +13288,42 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T14:57:46.703825Z",
+        "publishedAt": "2026-12-07T02:46:46.634304Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.6873,
-          "away": 1.5281
+          "home": 1.6072,
+          "away": 1.402
         },
         "probabilities": {
-          "home": 0.4174,
-          "draw": 0.2329,
-          "away": 0.3497
+          "home": 0.4244,
+          "draw": 0.2412,
+          "away": 0.3344
         },
         "pick": "home",
         "topScores": [
           {
             "home": 1,
             "away": 1,
-            "p": 0.1035
+            "p": 0.1112
           },
           {
             "home": 2,
             "away": 1,
-            "p": 0.0873
+            "p": 0.0893
           },
           {
             "home": 1,
-            "away": 2,
-            "p": 0.0791
+            "away": 0,
+            "p": 0.0793
           }
         ],
-        "goals3Plus": 0.6233,
-        "bothScore": 0.6382,
-        "confidence": "low",
+        "goals3Plus": 0.5789,
+        "bothScore": 0.6028,
+        "confidence": "medium",
         "reasons": [
-          "Beklenen gol: Gençlerbirliği 1,69, Çorum FK 1,53.",
-          "Gençlerbirliği: bu sezon 7 iç saha maçında 12 gol attı, 7 gol yedi.",
-          "Son 5 maç: Gençlerbirliği 6 puan, Çorum FK 3 puan."
+          "Beklenen gol: Gençlerbirliği 1,61, Çorum FK 1,40.",
+          "Son 5 maç: Gençlerbirliği 7 puan, Çorum FK 3 puan.",
+          "Sezon sıralaması: Gençlerbirliği 11, Çorum FK 15."
         ]
       },
       "outcome": null,
@@ -13300,37 +13335,48 @@
           },
           "position": 11,
           "form": [
+            "D",
             "L",
             "W",
             "L",
-            "W",
-            "L"
+            "W"
           ],
           "season": {
-            "played": 13,
+            "played": 14,
             "won": 4,
-            "drawn": 2,
+            "drawn": 3,
             "lost": 7,
             "goalsFor": 14,
             "goalsAgainst": 24,
-            "points": 14
+            "points": 15
           },
           "venue": {
             "label": "home",
-            "played": 7,
+            "played": 8,
             "won": 3,
-            "drawn": 2,
+            "drawn": 3,
             "lost": 2,
             "goalsFor": 12,
             "goalsAgainst": 7
           },
-          "avgGoalsFor": 1.0769,
-          "avgGoalsAgainst": 1.8462,
-          "cleanSheets": 3,
-          "failedToScore": 5,
-          "goals3PlusRate": 0.6154,
-          "bothScoreRate": 0.3846,
+          "avgGoalsFor": 1.0,
+          "avgGoalsAgainst": 1.7143,
+          "cleanSheets": 4,
+          "failedToScore": 6,
+          "goals3PlusRate": 0.5714,
+          "bothScoreRate": 0.3571,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "eyupspor",
+                "name": "Eyüpspor"
+              },
+              "venue": "H",
+              "goalsFor": 0,
+              "goalsAgainst": 0,
+              "result": "D"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -13374,17 +13420,6 @@
               "goalsFor": 5,
               "goalsAgainst": 0,
               "result": "W"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "konyaspor",
-                "name": "Konyaspor"
-              },
-              "venue": "A",
-              "goalsFor": 0,
-              "goalsAgainst": 2,
-              "result": "L"
             }
           ]
         },
@@ -13393,39 +13428,50 @@
             "id": "corum-fk",
             "name": "Çorum FK"
           },
-          "position": 13,
+          "position": 15,
           "form": [
             "L",
             "L",
             "L",
-            "W",
-            "L"
+            "L",
+            "W"
           ],
           "season": {
-            "played": 12,
+            "played": 13,
             "won": 4,
             "drawn": 1,
-            "lost": 7,
+            "lost": 8,
             "goalsFor": 21,
-            "goalsAgainst": 25,
+            "goalsAgainst": 28,
             "points": 13
           },
           "venue": {
             "label": "away",
-            "played": 7,
+            "played": 8,
             "won": 3,
             "drawn": 1,
-            "lost": 3,
+            "lost": 4,
             "goalsFor": 17,
-            "goalsAgainst": 16
+            "goalsAgainst": 19
           },
-          "avgGoalsFor": 1.75,
-          "avgGoalsAgainst": 2.0833,
+          "avgGoalsFor": 1.6154,
+          "avgGoalsAgainst": 2.1538,
           "cleanSheets": 2,
-          "failedToScore": 4,
-          "goals3PlusRate": 0.75,
-          "bothScoreRate": 0.5,
+          "failedToScore": 5,
+          "goals3PlusRate": 0.7692,
+          "bothScoreRate": 0.4615,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "trabzonspor",
+                "name": "Trabzonspor"
+              },
+              "venue": "A",
+              "goalsFor": 0,
+              "goalsAgainst": 3,
+              "result": "L"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -13469,17 +13515,6 @@
               "goalsFor": 3,
               "goalsAgainst": 1,
               "result": "W"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "goztepe",
-                "name": "Göztepe"
-              },
-              "venue": "A",
-              "goalsFor": 0,
-              "goalsAgainst": 2,
-              "result": "L"
             }
           ]
         },
@@ -13493,8 +13528,8 @@
           "matches": []
         },
         "dataQuality": {
-          "homeMatches": 47,
-          "awayMatches": 12,
+          "homeMatches": 48,
+          "awayMatches": 13,
           "note": null
         }
       }
@@ -13517,42 +13552,42 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T14:57:46.703825Z",
+        "publishedAt": "2026-12-07T02:46:46.634304Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.2347,
-          "away": 2.0471
+          "home": 1.2446,
+          "away": 2.0346
         },
         "probabilities": {
-          "home": 0.2264,
-          "draw": 0.2123,
-          "away": 0.5613
+          "home": 0.2302,
+          "draw": 0.2134,
+          "away": 0.5564
         },
         "pick": "away",
         "topScores": [
           {
             "home": 1,
             "away": 2,
-            "p": 0.0972
+            "p": 0.097
           },
           {
             "home": 1,
             "away": 1,
-            "p": 0.0949
+            "p": 0.0954
           },
           {
             "home": 0,
             "away": 2,
-            "p": 0.0787
+            "p": 0.0779
           }
         ],
-        "goals3Plus": 0.6369,
-        "bothScore": 0.6175,
+        "goals3Plus": 0.6364,
+        "bothScore": 0.6189,
         "confidence": "high",
         "reasons": [
           "Aralarındaki 12 maç: 1 Kasımpaşa galibiyeti, 3 beraberlik, 8 Fenerbahçe galibiyeti.",
-          "Beklenen gol: Kasımpaşa 1,23, Fenerbahçe 2,05.",
-          "Fenerbahçe: bu sezon 7 deplasman maçında 14 gol attı, 6 gol yedi."
+          "Beklenen gol: Kasımpaşa 1,24, Fenerbahçe 2,03.",
+          "Fenerbahçe: bu sezon 8 deplasman maçında 16 gol attı, 8 gol yedi."
         ]
       },
       "outcome": null,
@@ -13562,7 +13597,7 @@
             "id": "kasimpasa",
             "name": "Kasımpaşa"
           },
-          "position": 7,
+          "position": 8,
           "form": [
             "L",
             "W",
@@ -13659,37 +13694,48 @@
           },
           "position": 6,
           "form": [
+            "D",
             "W",
             "D",
             "W",
-            "L",
             "L"
           ],
           "season": {
-            "played": 13,
+            "played": 14,
             "won": 7,
-            "drawn": 2,
+            "drawn": 3,
             "lost": 4,
-            "goalsFor": 34,
-            "goalsAgainst": 12,
-            "points": 23
+            "goalsFor": 36,
+            "goalsAgainst": 14,
+            "points": 24
           },
           "venue": {
             "label": "away",
-            "played": 7,
+            "played": 8,
             "won": 3,
-            "drawn": 2,
+            "drawn": 3,
             "lost": 2,
-            "goalsFor": 14,
-            "goalsAgainst": 6
+            "goalsFor": 16,
+            "goalsAgainst": 8
           },
-          "avgGoalsFor": 2.6154,
-          "avgGoalsAgainst": 0.9231,
+          "avgGoalsFor": 2.5714,
+          "avgGoalsAgainst": 1.0,
           "cleanSheets": 7,
           "failedToScore": 1,
-          "goals3PlusRate": 0.8462,
-          "bothScoreRate": 0.4615,
+          "goals3PlusRate": 0.8571,
+          "bothScoreRate": 0.5,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "basaksehir",
+                "name": "Başakşehir"
+              },
+              "venue": "A",
+              "goalsFor": 2,
+              "goalsAgainst": 2,
+              "result": "D"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -13730,17 +13776,6 @@
                 "name": "Göztepe"
               },
               "venue": "H",
-              "goalsFor": 1,
-              "goalsAgainst": 2,
-              "result": "L"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "galatasaray",
-                "name": "Galatasaray"
-              },
-              "venue": "A",
               "goalsFor": 1,
               "goalsAgainst": 2,
               "result": "L"
@@ -13855,7 +13890,7 @@
         },
         "dataQuality": {
           "homeMatches": 121,
-          "awayMatches": 121,
+          "awayMatches": 122,
           "note": null
         }
       }
@@ -13878,42 +13913,42 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T14:57:46.703825Z",
+        "publishedAt": "2026-12-07T02:46:46.634304Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.6253,
-          "away": 0.8124
+          "home": 1.6001,
+          "away": 0.7669
         },
         "probabilities": {
-          "home": 0.5668,
-          "draw": 0.2469,
-          "away": 0.1863
+          "home": 0.5725,
+          "draw": 0.2493,
+          "away": 0.1782
         },
         "pick": "home",
         "topScores": [
           {
             "home": 1,
             "away": 0,
-            "p": 0.142
+            "p": 0.15
           },
           {
             "home": 2,
             "away": 0,
-            "p": 0.1154
+            "p": 0.12
           },
           {
             "home": 1,
             "away": 1,
-            "p": 0.1153
+            "p": 0.1151
           }
         ],
-        "goals3Plus": 0.4401,
-        "bothScore": 0.4467,
+        "goals3Plus": 0.4216,
+        "bothScore": 0.4274,
         "confidence": "high",
         "reasons": [
-          "Eyüpspor: bu sezon 6 deplasman maçında 1 gol attı, 20 gol yedi.",
-          "Beklenen gol: Konyaspor 1,63, Eyüpspor 0,81.",
-          "Son 5 maç: Konyaspor 6 puan, Eyüpspor 0 puan."
+          "Eyüpspor: bu sezon 7 deplasman maçında 1 gol attı, 20 gol yedi.",
+          "Beklenen gol: Konyaspor 1,60, Eyüpspor 0,77.",
+          "Son 5 maç: Konyaspor 6 puan, Eyüpspor 1 puan."
         ]
       },
       "outcome": null,
@@ -13923,39 +13958,50 @@
             "id": "konyaspor",
             "name": "Konyaspor"
           },
-          "position": 15,
+          "position": 13,
           "form": [
+            "W",
             "W",
             "L",
             "L",
-            "L",
-            "W"
+            "L"
           ],
           "season": {
-            "played": 13,
-            "won": 3,
+            "played": 14,
+            "won": 4,
             "drawn": 2,
             "lost": 8,
-            "goalsFor": 10,
+            "goalsFor": 12,
             "goalsAgainst": 19,
-            "points": 11
+            "points": 14
           },
           "venue": {
             "label": "home",
-            "played": 7,
-            "won": 2,
+            "played": 8,
+            "won": 3,
             "drawn": 1,
             "lost": 4,
-            "goalsFor": 6,
+            "goalsFor": 8,
             "goalsAgainst": 11
           },
-          "avgGoalsFor": 0.7692,
-          "avgGoalsAgainst": 1.4615,
-          "cleanSheets": 4,
+          "avgGoalsFor": 0.8571,
+          "avgGoalsAgainst": 1.3571,
+          "cleanSheets": 5,
           "failedToScore": 7,
-          "goals3PlusRate": 0.3846,
-          "bothScoreRate": 0.3077,
+          "goals3PlusRate": 0.3571,
+          "bothScoreRate": 0.2857,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "gaziantep-fk",
+                "name": "Gaziantep FK"
+              },
+              "venue": "H",
+              "goalsFor": 2,
+              "goalsAgainst": 0,
+              "result": "W"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -13999,17 +14045,6 @@
               "goalsFor": 0,
               "goalsAgainst": 4,
               "result": "L"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "genclerbirligi",
-                "name": "Gençlerbirliği"
-              },
-              "venue": "H",
-              "goalsFor": 2,
-              "goalsAgainst": 0,
-              "result": "W"
             }
           ]
         },
@@ -14020,37 +14055,48 @@
           },
           "position": 18,
           "form": [
-            "L",
+            "D",
             "L",
             "L",
             "L",
             "L"
           ],
           "season": {
-            "played": 13,
+            "played": 14,
             "won": 1,
-            "drawn": 0,
+            "drawn": 1,
             "lost": 12,
             "goalsFor": 4,
             "goalsAgainst": 36,
-            "points": 3
+            "points": 4
           },
           "venue": {
             "label": "away",
-            "played": 6,
+            "played": 7,
             "won": 0,
-            "drawn": 0,
+            "drawn": 1,
             "lost": 6,
             "goalsFor": 1,
             "goalsAgainst": 20
           },
-          "avgGoalsFor": 0.3077,
-          "avgGoalsAgainst": 2.7692,
-          "cleanSheets": 0,
-          "failedToScore": 10,
-          "goals3PlusRate": 0.4615,
-          "bothScoreRate": 0.2308,
+          "avgGoalsFor": 0.2857,
+          "avgGoalsAgainst": 2.5714,
+          "cleanSheets": 1,
+          "failedToScore": 11,
+          "goals3PlusRate": 0.4286,
+          "bothScoreRate": 0.2143,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "genclerbirligi",
+                "name": "Gençlerbirliği"
+              },
+              "venue": "A",
+              "goalsFor": 0,
+              "goalsAgainst": 0,
+              "result": "D"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -14093,17 +14139,6 @@
               "venue": "A",
               "goalsFor": 1,
               "goalsAgainst": 5,
-              "result": "L"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "kasimpasa",
-                "name": "Kasımpaşa"
-              },
-              "venue": "H",
-              "goalsFor": 0,
-              "goalsAgainst": 1,
               "result": "L"
             }
           ]
@@ -14183,8 +14218,8 @@
           ]
         },
         "dataQuality": {
-          "homeMatches": 121,
-          "awayMatches": 83,
+          "homeMatches": 122,
+          "awayMatches": 84,
           "note": null
         }
       }
@@ -14207,40 +14242,40 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T14:57:46.703825Z",
+        "publishedAt": "2026-12-07T02:46:46.634304Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.6923,
-          "away": 1.0824
+          "home": 1.7557,
+          "away": 1.1205
         },
         "probabilities": {
-          "home": 0.5163,
-          "draw": 0.2409,
-          "away": 0.2428
+          "home": 0.5225,
+          "draw": 0.2352,
+          "away": 0.2423
         },
         "pick": "home",
         "topScores": [
           {
             "home": 1,
             "away": 1,
-            "p": 0.1142
+            "p": 0.1109
           },
           {
             "home": 1,
             "away": 0,
-            "p": 0.1055
+            "p": 0.0989
           },
           {
             "home": 2,
             "away": 1,
-            "p": 0.0967
+            "p": 0.0973
           }
         ],
-        "goals3Plus": 0.5245,
-        "bothScore": 0.5395,
+        "goals3Plus": 0.5485,
+        "bothScore": 0.5574,
         "confidence": "medium",
         "reasons": [
-          "Beklenen gol: Samsunspor 1,69, Gaziantep FK 1,08.",
+          "Beklenen gol: Samsunspor 1,76, Gaziantep FK 1,12.",
           "Son 5 maç: Samsunspor 6 puan, Gaziantep FK 0 puan.",
           "Samsunspor: bu sezon 7 iç saha maçında 9 gol attı, 16 gol yedi."
         ]
@@ -14254,19 +14289,19 @@
           },
           "position": 16,
           "form": [
-            "W",
             "L",
             "W",
             "L",
+            "W",
             "L"
           ],
           "season": {
-            "played": 13,
+            "played": 14,
             "won": 3,
             "drawn": 1,
-            "lost": 9,
-            "goalsFor": 15,
-            "goalsAgainst": 29,
+            "lost": 10,
+            "goalsFor": 17,
+            "goalsAgainst": 35,
             "points": 10
           },
           "venue": {
@@ -14278,13 +14313,24 @@
             "goalsFor": 9,
             "goalsAgainst": 16
           },
-          "avgGoalsFor": 1.1538,
-          "avgGoalsAgainst": 2.2308,
+          "avgGoalsFor": 1.2143,
+          "avgGoalsAgainst": 2.5,
           "cleanSheets": 2,
           "failedToScore": 4,
-          "goals3PlusRate": 0.6154,
-          "bothScoreRate": 0.5385,
+          "goals3PlusRate": 0.6429,
+          "bothScoreRate": 0.5714,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "besiktas",
+                "name": "Beşiktaş"
+              },
+              "venue": "A",
+              "goalsFor": 2,
+              "goalsAgainst": 6,
+              "result": "L"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -14328,17 +14374,6 @@
               "goalsFor": 2,
               "goalsAgainst": 5,
               "result": "L"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "amedspor",
-                "name": "Amedspor"
-              },
-              "venue": "H",
-              "goalsFor": 1,
-              "goalsAgainst": 2,
-              "result": "L"
             }
           ]
         },
@@ -14356,30 +14391,41 @@
             "L"
           ],
           "season": {
-            "played": 13,
+            "played": 14,
             "won": 2,
             "drawn": 2,
-            "lost": 9,
+            "lost": 10,
             "goalsFor": 10,
-            "goalsAgainst": 22,
+            "goalsAgainst": 24,
             "points": 8
           },
           "venue": {
             "label": "away",
-            "played": 6,
+            "played": 7,
             "won": 2,
             "drawn": 0,
-            "lost": 4,
+            "lost": 5,
             "goalsFor": 6,
-            "goalsAgainst": 9
+            "goalsAgainst": 11
           },
-          "avgGoalsFor": 0.7692,
-          "avgGoalsAgainst": 1.6923,
+          "avgGoalsFor": 0.7143,
+          "avgGoalsAgainst": 1.7143,
           "cleanSheets": 2,
-          "failedToScore": 6,
-          "goals3PlusRate": 0.4615,
-          "bothScoreRate": 0.4615,
+          "failedToScore": 7,
+          "goals3PlusRate": 0.4286,
+          "bothScoreRate": 0.4286,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "konyaspor",
+                "name": "Konyaspor"
+              },
+              "venue": "A",
+              "goalsFor": 0,
+              "goalsAgainst": 2,
+              "result": "L"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -14422,17 +14468,6 @@
               "venue": "A",
               "goalsFor": 0,
               "goalsAgainst": 2,
-              "result": "L"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "erzurumspor-fk",
-                "name": "Erzurumspor FK"
-              },
-              "venue": "H",
-              "goalsFor": 1,
-              "goalsAgainst": 3,
               "result": "L"
             }
           ]
@@ -14544,8 +14579,8 @@
           ]
         },
         "dataQuality": {
-          "homeMatches": 120,
-          "awayMatches": 120,
+          "homeMatches": 121,
+          "awayMatches": 121,
           "note": null
         }
       }
@@ -14568,42 +14603,42 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-06T14:57:46.703825Z",
+        "publishedAt": "2026-12-07T02:46:46.634304Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.443,
-          "away": 0.6732
+          "home": 1.5138,
+          "away": 0.6731
         },
         "probabilities": {
-          "home": 0.5569,
-          "draw": 0.2692,
-          "away": 0.1739
+          "home": 0.5756,
+          "draw": 0.2593,
+          "away": 0.1651
         },
         "pick": "home",
         "topScores": [
           {
             "home": 1,
             "away": 0,
-            "p": 0.1739
+            "p": 0.17
           },
           {
             "home": 2,
             "away": 0,
-            "p": 0.1254
+            "p": 0.1286
           },
           {
-            "home": 0,
-            "away": 0,
-            "p": 0.1205
+            "home": 1,
+            "away": 1,
+            "p": 0.1144
           }
         ],
-        "goals3Plus": 0.3547,
-        "bothScore": 0.3742,
+        "goals3Plus": 0.3737,
+        "bothScore": 0.382,
         "confidence": "high",
         "reasons": [
-          "Trabzonspor: bu sezon 6 iç saha maçında 16 gol attı, 1 gol yedi.",
-          "Beklenen gol: Trabzonspor 1,44, Kocaelispor 0,67.",
-          "Sezon sıralaması: Trabzonspor 2, Kocaelispor 8."
+          "Trabzonspor: bu sezon 7 iç saha maçında 19 gol attı, 1 gol yedi.",
+          "Beklenen gol: Trabzonspor 1,51, Kocaelispor 0,67.",
+          "Son 5 maç: Trabzonspor 15 puan, Kocaelispor 9 puan."
         ]
       },
       "outcome": null,
@@ -14622,30 +14657,41 @@
             "W"
           ],
           "season": {
-            "played": 13,
-            "won": 10,
+            "played": 14,
+            "won": 11,
             "drawn": 1,
             "lost": 2,
-            "goalsFor": 28,
+            "goalsFor": 31,
             "goalsAgainst": 8,
-            "points": 31
+            "points": 34
           },
           "venue": {
             "label": "home",
-            "played": 6,
-            "won": 6,
+            "played": 7,
+            "won": 7,
             "drawn": 0,
             "lost": 0,
-            "goalsFor": 16,
+            "goalsFor": 19,
             "goalsAgainst": 1
           },
-          "avgGoalsFor": 2.1538,
-          "avgGoalsAgainst": 0.6154,
-          "cleanSheets": 8,
+          "avgGoalsFor": 2.2143,
+          "avgGoalsAgainst": 0.5714,
+          "cleanSheets": 9,
           "failedToScore": 1,
-          "goals3PlusRate": 0.4615,
-          "bothScoreRate": 0.3077,
+          "goals3PlusRate": 0.5,
+          "bothScoreRate": 0.2857,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "corum-fk",
+                "name": "Çorum FK"
+              },
+              "venue": "H",
+              "goalsFor": 3,
+              "goalsAgainst": 0,
+              "result": "W"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -14689,17 +14735,6 @@
               "goalsFor": 2,
               "goalsAgainst": 0,
               "result": "W"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "caykur-rizespor",
-                "name": "Çaykur Rizespor"
-              },
-              "venue": "A",
-              "goalsFor": 4,
-              "goalsAgainst": 3,
-              "result": "W"
             }
           ]
         },
@@ -14708,39 +14743,50 @@
             "id": "kocaelispor",
             "name": "Kocaelispor"
           },
-          "position": 8,
+          "position": 7,
           "form": [
-            "W",
             "D",
             "W",
             "D",
-            "W"
+            "W",
+            "D"
           ],
           "season": {
-            "played": 13,
+            "played": 14,
             "won": 7,
-            "drawn": 2,
+            "drawn": 3,
             "lost": 4,
-            "goalsFor": 16,
-            "goalsAgainst": 11,
-            "points": 23
+            "goalsFor": 18,
+            "goalsAgainst": 13,
+            "points": 24
           },
           "venue": {
             "label": "away",
-            "played": 7,
+            "played": 8,
             "won": 4,
-            "drawn": 0,
+            "drawn": 1,
             "lost": 3,
-            "goalsFor": 8,
-            "goalsAgainst": 7
+            "goalsFor": 10,
+            "goalsAgainst": 9
           },
-          "avgGoalsFor": 1.2308,
-          "avgGoalsAgainst": 0.8462,
+          "avgGoalsFor": 1.2857,
+          "avgGoalsAgainst": 0.9286,
           "cleanSheets": 6,
           "failedToScore": 3,
-          "goals3PlusRate": 0.3846,
-          "bothScoreRate": 0.3846,
+          "goals3PlusRate": 0.4286,
+          "bothScoreRate": 0.4286,
           "recent": [
+            {
+              "date": "2026-12-06",
+              "opponent": {
+                "id": "erzurumspor-fk",
+                "name": "Erzurumspor FK"
+              },
+              "venue": "A",
+              "goalsFor": 2,
+              "goalsAgainst": 2,
+              "result": "D"
+            },
             {
               "date": "2026-11-29",
               "opponent": {
@@ -14784,17 +14830,6 @@
               "goalsFor": 0,
               "goalsAgainst": 0,
               "result": "D"
-            },
-            {
-              "date": "2026-10-25",
-              "opponent": {
-                "id": "alanyaspor",
-                "name": "Alanyaspor"
-              },
-              "venue": "A",
-              "goalsFor": 2,
-              "goalsAgainst": 1,
-              "result": "W"
             }
           ]
         },
@@ -14841,8 +14876,8 @@
           ]
         },
         "dataQuality": {
-          "homeMatches": 121,
-          "awayMatches": 47,
+          "homeMatches": 122,
+          "awayMatches": 48,
           "note": null
         }
       }
