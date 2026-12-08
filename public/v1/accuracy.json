@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-07T18:00:13.286600Z",
+  "generatedAt": "2026-12-08T07:13:46.128856Z",
   "season": {
-    "evaluated": 124,
+    "evaluated": 125,
     "pickHits": 67,
-    "pickRate": 0.5403,
+    "pickRate": 0.536,
     "goals3PlusHits": 79,
-    "bothScoreHits": 65,
-    "brier": 0.5629,
-    "liveEvaluated": 26,
+    "bothScoreHits": 66,
+    "brier": 0.565,
+    "liveEvaluated": 27,
     "livePickHits": 17
   },
   "lastMatchDay": {
     "date": "2026-12-06",
-    "evaluated": 8,
+    "evaluated": 9,
     "pickHits": 4,
     "goals3PlusHits": 6,
-    "bothScoreHits": 6
+    "bothScoreHits": 7
   },
   "byDay": [
     {
       "date": "2026-12-06",
-      "evaluated": 8,
+      "evaluated": 9,
       "pickHits": 4,
       "goals3PlusHits": 6,
-      "bothScoreHits": 6
+      "bothScoreHits": 7
     },
     {
       "date": "2026-11-29",
@@ -239,10 +239,10 @@
   "byRound": [
     {
       "round": 14,
-      "evaluated": 8,
+      "evaluated": 9,
       "pickHits": 4,
       "goals3PlusHits": 6,
-      "bothScoreHits": 6
+      "bothScoreHits": 7
     },
     {
       "round": 13,

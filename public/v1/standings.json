@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T18:00:13.286600Z",
+  "generatedAt": "2026-12-08T07:13:46.128856Z",
   "rows": [
     {
       "team": {
@@ -141,6 +141,29 @@
     },
     {
       "team": {
+        "id": "kasimpasa",
+        "name": "Kasımpaşa"
+      },
+      "played": 14,
+      "won": 6,
+      "drawn": 6,
+      "lost": 2,
+      "goalsFor": 22,
+      "goalsAgainst": 16,
+      "goalDiff": 6,
+      "points": 24,
+      "pointAdjustment": 0,
+      "form": [
+        "D",
+        "L",
+        "W",
+        "W",
+        "D"
+      ],
+      "position": 7
+    },
+    {
+      "team": {
         "id": "kocaelispor",
         "name": "Kocaelispor"
       },
@@ -159,29 +182,6 @@
         "D",
         "W",
         "D"
-      ],
-      "position": 7
-    },
-    {
-      "team": {
-        "id": "kasimpasa",
-        "name": "Kasımpaşa"
-      },
-      "played": 13,
-      "won": 6,
-      "drawn": 5,
-      "lost": 2,
-      "goalsFor": 21,
-      "goalsAgainst": 15,
-      "goalDiff": 6,
-      "points": 23,
-      "pointAdjustment": 0,
-      "form": [
-        "L",
-        "W",
-        "W",
-        "D",
-        "W"
       ],
       "position": 8
     },
@@ -213,20 +213,20 @@
         "id": "goztepe",
         "name": "Göztepe"
       },
-      "played": 13,
+      "played": 14,
       "won": 5,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 5,
-      "goalsFor": 23,
-      "goalsAgainst": 20,
+      "goalsFor": 24,
+      "goalsAgainst": 21,
       "goalDiff": 3,
-      "points": 18,
+      "points": 19,
       "pointAdjustment": 0,
       "form": [
+        "D",
         "L",
         "W",
         "L",
-        "W",
         "W"
       ],
       "position": 10
