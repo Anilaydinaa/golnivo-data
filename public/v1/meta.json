@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T19:47:07.409895Z",
+  "generatedAt": "2026-12-10T09:53:48.004876Z",
   "season": "2026-27",
   "competition": "Süper Lig",
   "modelVersion": "poisson-tw-1",
-  "currentRound": 15,
+  "currentRound": 16,
   "warnings": [
     "2024-25: 4 sonuç eksik; bu maçlar eğitim ve test değerlendirmesine alınmadı.",
     "1 geçmiş tarihli maçın sonucu kaynaklarda yok; tarih/durum elle doğrulanmalı.",
