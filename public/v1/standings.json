@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T11:21:12.384354Z",
+  "generatedAt": "2026-12-12T21:23:07.948981Z",
   "rows": [
     {
       "team": {
@@ -95,6 +95,29 @@
     },
     {
       "team": {
+        "id": "kasimpasa",
+        "name": "Kasımpaşa"
+      },
+      "played": 15,
+      "won": 7,
+      "drawn": 6,
+      "lost": 2,
+      "goalsFor": 23,
+      "goalsAgainst": 16,
+      "goalDiff": 7,
+      "points": 27,
+      "pointAdjustment": 0,
+      "form": [
+        "W",
+        "D",
+        "L",
+        "W",
+        "W"
+      ],
+      "position": 5
+    },
+    {
+      "team": {
         "id": "basaksehir",
         "name": "Başakşehir"
       },
@@ -114,7 +137,7 @@
         "W",
         "W"
       ],
-      "position": 5
+      "position": 6
     },
     {
       "team": {
@@ -136,29 +159,6 @@
         "D",
         "W",
         "L"
-      ],
-      "position": 6
-    },
-    {
-      "team": {
-        "id": "kasimpasa",
-        "name": "Kasımpaşa"
-      },
-      "played": 14,
-      "won": 6,
-      "drawn": 6,
-      "lost": 2,
-      "goalsFor": 22,
-      "goalsAgainst": 16,
-      "goalDiff": 6,
-      "points": 24,
-      "pointAdjustment": 0,
-      "form": [
-        "D",
-        "L",
-        "W",
-        "W",
-        "D"
       ],
       "position": 7
     },
@@ -259,18 +259,18 @@
         "id": "erzurumspor-fk",
         "name": "Erzurumspor FK"
       },
-      "played": 14,
+      "played": 15,
       "won": 4,
       "drawn": 3,
-      "lost": 7,
+      "lost": 8,
       "goalsFor": 12,
-      "goalsAgainst": 23,
-      "goalDiff": -11,
+      "goalsAgainst": 24,
+      "goalDiff": -12,
       "points": 15,
       "pointAdjustment": 0,
       "form": [
-        "D",
         "L",
+        "D",
         "L",
         "L",
         "L"
