@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-13T09:14:59.301559Z",
+  "generatedAt": "2026-12-13T20:42:25.764683Z",
   "rows": [
     {
       "team": {
         "id": "galatasaray",
         "name": "Galatasaray"
       },
-      "played": 14,
-      "won": 11,
+      "played": 15,
+      "won": 12,
       "drawn": 2,
       "lost": 1,
-      "goalsFor": 33,
+      "goalsFor": 37,
       "goalsAgainst": 19,
-      "goalDiff": 14,
-      "points": 35,
+      "goalDiff": 18,
+      "points": 38,
       "pointAdjustment": 0,
       "form": [
         "W",
-        "D",
         "W",
+        "D",
         "W",
         "W"
       ],
@@ -29,17 +29,17 @@
         "id": "trabzonspor",
         "name": "Trabzonspor"
       },
-      "played": 14,
+      "played": 15,
       "won": 11,
       "drawn": 1,
-      "lost": 2,
-      "goalsFor": 31,
-      "goalsAgainst": 8,
-      "goalDiff": 23,
+      "lost": 3,
+      "goalsFor": 32,
+      "goalsAgainst": 11,
+      "goalDiff": 21,
       "points": 34,
       "pointAdjustment": 0,
       "form": [
-        "W",
+        "L",
         "W",
         "W",
         "W",
@@ -72,26 +72,49 @@
     },
     {
       "team": {
-        "id": "amedspor",
-        "name": "Amedspor"
+        "id": "kocaelispor",
+        "name": "Kocaelispor"
       },
-      "played": 14,
+      "played": 15,
       "won": 8,
       "drawn": 3,
-      "lost": 3,
-      "goalsFor": 31,
-      "goalsAgainst": 19,
-      "goalDiff": 12,
+      "lost": 4,
+      "goalsFor": 20,
+      "goalsAgainst": 14,
+      "goalDiff": 6,
       "points": 27,
       "pointAdjustment": 0,
       "form": [
+        "W",
         "D",
         "W",
-        "L",
-        "L",
+        "D",
         "W"
       ],
       "position": 4
+    },
+    {
+      "team": {
+        "id": "fenerbahce",
+        "name": "Fenerbahçe"
+      },
+      "played": 15,
+      "won": 8,
+      "drawn": 3,
+      "lost": 4,
+      "goalsFor": 39,
+      "goalsAgainst": 15,
+      "goalDiff": 24,
+      "points": 27,
+      "pointAdjustment": 0,
+      "form": [
+        "W",
+        "D",
+        "W",
+        "D",
+        "W"
+      ],
+      "position": 5
     },
     {
       "team": {
@@ -114,74 +137,51 @@
         "W",
         "W"
       ],
-      "position": 5
+      "position": 6
+    },
+    {
+      "team": {
+        "id": "amedspor",
+        "name": "Amedspor"
+      },
+      "played": 14,
+      "won": 8,
+      "drawn": 3,
+      "lost": 3,
+      "goalsFor": 31,
+      "goalsAgainst": 19,
+      "goalDiff": 12,
+      "points": 27,
+      "pointAdjustment": 0,
+      "form": [
+        "D",
+        "W",
+        "L",
+        "L",
+        "W"
+      ],
+      "position": 7
     },
     {
       "team": {
         "id": "basaksehir",
         "name": "Başakşehir"
       },
-      "played": 14,
+      "played": 15,
       "won": 7,
       "drawn": 3,
-      "lost": 4,
+      "lost": 5,
       "goalsFor": 30,
-      "goalsAgainst": 22,
-      "goalDiff": 8,
+      "goalsAgainst": 24,
+      "goalDiff": 6,
       "points": 24,
       "pointAdjustment": 0,
       "form": [
+        "L",
         "D",
-        "W",
         "W",
         "W",
         "W"
-      ],
-      "position": 6
-    },
-    {
-      "team": {
-        "id": "fenerbahce",
-        "name": "Fenerbahçe"
-      },
-      "played": 14,
-      "won": 7,
-      "drawn": 3,
-      "lost": 4,
-      "goalsFor": 36,
-      "goalsAgainst": 14,
-      "goalDiff": 22,
-      "points": 24,
-      "pointAdjustment": 0,
-      "form": [
-        "D",
-        "W",
-        "D",
-        "W",
-        "L"
-      ],
-      "position": 7
-    },
-    {
-      "team": {
-        "id": "kocaelispor",
-        "name": "Kocaelispor"
-      },
-      "played": 14,
-      "won": 7,
-      "drawn": 3,
-      "lost": 4,
-      "goalsFor": 18,
-      "goalsAgainst": 13,
-      "goalDiff": 5,
-      "points": 24,
-      "pointAdjustment": 0,
-      "form": [
-        "D",
-        "W",
-        "D",
-        "W",
-        "D"
       ],
       "position": 8
     },
@@ -190,21 +190,21 @@
         "id": "caykur-rizespor",
         "name": "Çaykur Rizespor"
       },
-      "played": 13,
-      "won": 6,
+      "played": 14,
+      "won": 7,
       "drawn": 2,
       "lost": 5,
-      "goalsFor": 19,
+      "goalsFor": 21,
       "goalsAgainst": 19,
-      "goalDiff": 0,
-      "points": 20,
+      "goalDiff": 2,
+      "points": 23,
       "pointAdjustment": 0,
       "form": [
+        "W",
         "L",
         "W",
         "W",
-        "W",
-        "D"
+        "W"
       ],
       "position": 9
     },
@@ -213,21 +213,21 @@
         "id": "goztepe",
         "name": "Göztepe"
       },
-      "played": 14,
-      "won": 5,
+      "played": 15,
+      "won": 6,
       "drawn": 4,
       "lost": 5,
-      "goalsFor": 24,
-      "goalsAgainst": 21,
-      "goalDiff": 3,
-      "points": 19,
+      "goalsFor": 27,
+      "goalsAgainst": 22,
+      "goalDiff": 5,
+      "points": 22,
       "pointAdjustment": 0,
       "form": [
+        "W",
         "D",
         "L",
         "W",
-        "L",
-        "W"
+        "L"
       ],
       "position": 10
     },
@@ -236,21 +236,21 @@
         "id": "genclerbirligi",
         "name": "Gençlerbirliği"
       },
-      "played": 14,
+      "played": 15,
       "won": 4,
       "drawn": 3,
-      "lost": 7,
-      "goalsFor": 14,
-      "goalsAgainst": 24,
-      "goalDiff": -10,
+      "lost": 8,
+      "goalsFor": 15,
+      "goalsAgainst": 26,
+      "goalDiff": -11,
       "points": 15,
       "pointAdjustment": 0,
       "form": [
+        "L",
         "D",
         "L",
         "W",
-        "L",
-        "W"
+        "L"
       ],
       "position": 11
     },
@@ -282,46 +282,23 @@
         "id": "konyaspor",
         "name": "Konyaspor"
       },
-      "played": 14,
+      "played": 15,
       "won": 4,
       "drawn": 2,
-      "lost": 8,
-      "goalsFor": 12,
-      "goalsAgainst": 19,
-      "goalDiff": -7,
+      "lost": 9,
+      "goalsFor": 13,
+      "goalsAgainst": 22,
+      "goalDiff": -9,
       "points": 14,
       "pointAdjustment": 0,
       "form": [
-        "W",
-        "W",
         "L",
+        "W",
+        "W",
         "L",
         "L"
       ],
       "position": 13
-    },
-    {
-      "team": {
-        "id": "alanyaspor",
-        "name": "Alanyaspor"
-      },
-      "played": 14,
-      "won": 3,
-      "drawn": 4,
-      "lost": 7,
-      "goalsFor": 12,
-      "goalsAgainst": 23,
-      "goalDiff": -11,
-      "points": 13,
-      "pointAdjustment": 0,
-      "form": [
-        "D",
-        "L",
-        "L",
-        "L",
-        "L"
-      ],
-      "position": 14
     },
     {
       "team": {
@@ -344,6 +321,29 @@
         "L",
         "W"
       ],
+      "position": 14
+    },
+    {
+      "team": {
+        "id": "alanyaspor",
+        "name": "Alanyaspor"
+      },
+      "played": 15,
+      "won": 3,
+      "drawn": 4,
+      "lost": 8,
+      "goalsFor": 13,
+      "goalsAgainst": 25,
+      "goalDiff": -12,
+      "points": 13,
+      "pointAdjustment": 0,
+      "form": [
+        "L",
+        "D",
+        "L",
+        "L",
+        "L"
+      ],
       "position": 15
     },
     {
@@ -351,21 +351,21 @@
         "id": "samsunspor",
         "name": "Samsunspor"
       },
-      "played": 14,
-      "won": 3,
+      "played": 15,
+      "won": 4,
       "drawn": 1,
       "lost": 10,
-      "goalsFor": 17,
-      "goalsAgainst": 35,
-      "goalDiff": -18,
-      "points": 10,
+      "goalsFor": 19,
+      "goalsAgainst": 36,
+      "goalDiff": -17,
+      "points": 13,
       "pointAdjustment": 0,
       "form": [
-        "L",
         "W",
         "L",
         "W",
-        "L"
+        "L",
+        "W"
       ],
       "position": 16
     },
@@ -397,18 +397,18 @@
         "id": "eyupspor",
         "name": "Eyüpspor"
       },
-      "played": 14,
+      "played": 15,
       "won": 1,
       "drawn": 1,
-      "lost": 12,
+      "lost": 13,
       "goalsFor": 4,
-      "goalsAgainst": 36,
-      "goalDiff": -32,
+      "goalsAgainst": 40,
+      "goalDiff": -36,
       "points": 4,
       "pointAdjustment": 0,
       "form": [
-        "D",
         "L",
+        "D",
         "L",
         "L",
         "L"
