@@ -2,638 +2,228 @@
   "2026-27-amedspor-goztepe": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2026-12-13T20:42:25.764683Z",
+    "publishedAt": "2026-12-14T09:38:14.211367Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 1.9392,
-      "away": 1.3155
+      "home": 1.943,
+      "away": 1.3524
     },
     "probabilities": {
-      "home": 0.5199,
-      "draw": 0.2208,
-      "away": 0.2593
+      "home": 0.5127,
+      "draw": 0.2205,
+      "away": 0.2668
     },
     "pick": "home",
     "topScores": [
       {
         "home": 1,
-        "away": 1,
-        "p": 0.0985
-      },
-      {
-        "home": 2,
-        "away": 1,
-        "p": 0.0955
-      },
-      {
-        "home": 1,
-        "away": 0,
-        "p": 0.0748
-      }
-    ],
-    "goals3Plus": 0.6314,
-    "bothScore": 0.6264,
-    "confidence": "medium",
-    "reasons": [
-      "Amedspor: bu sezon 8 iç saha maçında 20 gol attı, 7 gol yedi.",
-      "Beklenen gol: Amedspor 1,94, Göztepe 1,32.",
-      "Sezon sıralaması: Amedspor 4, Göztepe 10."
-    ]
-  },
-  "2026-27-basaksehir-erzurumspor-fk": {
-    "frozen": false,
-    "backfilled": false,
-    "publishedAt": "2026-12-13T20:42:25.764683Z",
-    "modelVersion": "poisson-tw-1",
-    "expectedGoals": {
-      "home": 2.2525,
-      "away": 0.7864
-    },
-    "probabilities": {
-      "home": 0.706,
-      "draw": 0.1786,
-      "away": 0.1154
-    },
-    "pick": "home",
-    "topScores": [
-      {
-        "home": 2,
-        "away": 0,
-        "p": 0.1215
-      },
-      {
-        "home": 1,
-        "away": 0,
-        "p": 0.1079
-      },
-      {
-        "home": 2,
-        "away": 1,
-        "p": 0.0955
-      }
-    ],
-    "goals3Plus": 0.5855,
-    "bothScore": 0.4873,
-    "confidence": "medium",
-    "reasons": [
-      "Son 5 maç: Başakşehir 13 puan, Erzurumspor FK 1 puan.",
-      "Aralarındaki 4 maç: 3 Başakşehir galibiyeti, 1 beraberlik, 0 Erzurumspor FK galibiyeti.",
-      "Beklenen gol: Başakşehir 2,25, Erzurumspor FK 0,79."
-    ]
-  },
-  "2026-27-besiktas-caykur-rizespor": {
-    "frozen": false,
-    "backfilled": false,
-    "publishedAt": "2026-12-13T20:42:25.764683Z",
-    "modelVersion": "poisson-tw-1",
-    "expectedGoals": {
-      "home": 2.2657,
-      "away": 1.1083
-    },
-    "probabilities": {
-      "home": 0.6342,
-      "draw": 0.1919,
-      "away": 0.1739
-    },
-    "pick": "home",
-    "topScores": [
-      {
-        "home": 2,
         "away": 1,
         "p": 0.0974
       },
       {
         "home": 2,
+        "away": 1,
+        "p": 0.0946
+      },
+      {
+        "home": 1,
         "away": 0,
-        "p": 0.0879
+        "p": 0.072
+      }
+    ],
+    "goals3Plus": 0.6397,
+    "bothScore": 0.6352,
+    "confidence": "medium",
+    "reasons": [
+      "Amedspor: bu sezon 8 iç saha maçında 20 gol attı, 7 gol yedi.",
+      "Beklenen gol: Amedspor 1,94, Göztepe 1,35.",
+      "Göztepe: bu sezon 8 deplasman maçında 17 gol attı, 11 gol yedi."
+    ]
+  },
+  "2026-27-basaksehir-erzurumspor-fk": {
+    "frozen": false,
+    "backfilled": false,
+    "publishedAt": "2026-12-14T09:38:14.211367Z",
+    "modelVersion": "poisson-tw-1",
+    "expectedGoals": {
+      "home": 2.1538,
+      "away": 0.742
+    },
+    "probabilities": {
+      "home": 0.6987,
+      "draw": 0.1858,
+      "away": 0.1155
+    },
+    "pick": "home",
+    "topScores": [
+      {
+        "home": 2,
+        "away": 0,
+        "p": 0.1282
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.119
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.0951
+      }
+    ],
+    "goals3Plus": 0.5531,
+    "bothScore": 0.4631,
+    "confidence": "high",
+    "reasons": [
+      "Aralarındaki 4 maç: 3 Başakşehir galibiyeti, 1 beraberlik, 0 Erzurumspor FK galibiyeti.",
+      "Beklenen gol: Başakşehir 2,15, Erzurumspor FK 0,74.",
+      "Son 5 maç: Başakşehir 10 puan, Erzurumspor FK 1 puan."
+    ]
+  },
+  "2026-27-besiktas-caykur-rizespor": {
+    "frozen": false,
+    "backfilled": false,
+    "publishedAt": "2026-12-14T09:38:14.211367Z",
+    "modelVersion": "poisson-tw-1",
+    "expectedGoals": {
+      "home": 2.187,
+      "away": 1.1136
+    },
+    "probabilities": {
+      "home": 0.6175,
+      "draw": 0.1986,
+      "away": 0.1839
+    },
+    "pick": "home",
+    "topScores": [
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.0982
       },
       {
         "home": 1,
         "away": 1,
-        "p": 0.086
+        "p": 0.0898
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "p": 0.0882
       }
     ],
-    "goals3Plus": 0.6552,
-    "bothScore": 0.6004,
+    "goals3Plus": 0.6407,
+    "bothScore": 0.5962,
     "confidence": "high",
     "reasons": [
       "Beşiktaş: bu sezon 8 iç saha maçında 24 gol attı, 6 gol yedi.",
-      "Beklenen gol: Beşiktaş 2,27, Çaykur Rizespor 1,11.",
+      "Beklenen gol: Beşiktaş 2,19, Çaykur Rizespor 1,11.",
       "Aralarındaki 12 maç: 8 Beşiktaş galibiyeti, 3 beraberlik, 1 Çaykur Rizespor galibiyeti."
     ]
   },
   "2026-27-galatasaray-alanyaspor": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2026-12-13T20:42:25.764683Z",
+    "publishedAt": "2026-12-14T09:38:14.211367Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 2.5311,
-      "away": 0.7955
+      "home": 2.617,
+      "away": 0.7684
     },
     "probabilities": {
-      "home": 0.7502,
-      "draw": 0.1539,
-      "away": 0.0959
+      "home": 0.7689,
+      "draw": 0.1449,
+      "away": 0.0862
     },
     "pick": "home",
     "topScores": [
       {
         "home": 2,
         "away": 0,
-        "p": 0.1151
+        "p": 0.116
       },
       {
         "home": 3,
         "away": 0,
-        "p": 0.0971
+        "p": 0.1012
       },
       {
         "home": 2,
         "away": 1,
-        "p": 0.0915
+        "p": 0.0891
       }
     ],
-    "goals3Plus": 0.6459,
-    "bothScore": 0.505,
+    "goals3Plus": 0.6574,
+    "bothScore": 0.4971,
     "confidence": "high",
     "reasons": [
+      "Beklenen gol: Galatasaray 2,62, Alanyaspor 0,77.",
       "Son 5 maç: Galatasaray 13 puan, Alanyaspor 1 puan.",
-      "Beklenen gol: Galatasaray 2,53, Alanyaspor 0,80.",
-      "Sezon sıralaması: Galatasaray 1, Alanyaspor 14."
+      "Sezon sıralaması: Galatasaray 1, Alanyaspor 15."
     ]
   },
   "2026-27-genclerbirligi-corum-fk": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2026-12-13T20:42:25.764683Z",
+    "publishedAt": "2026-12-14T09:38:14.211367Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 1.6081,
-      "away": 1.4012
+      "home": 1.6235,
+      "away": 1.4219
     },
     "probabilities": {
-      "home": 0.4248,
-      "draw": 0.2412,
-      "away": 0.334
+      "home": 0.4242,
+      "draw": 0.2396,
+      "away": 0.3362
     },
     "pick": "home",
     "topScores": [
       {
         "home": 1,
         "away": 1,
-        "p": 0.1111
+        "p": 0.1098
       },
       {
         "home": 2,
         "away": 1,
-        "p": 0.0894
+        "p": 0.0892
       },
       {
         "home": 1,
-        "away": 0,
-        "p": 0.0793
+        "away": 2,
+        "p": 0.0781
       }
     ],
-    "goals3Plus": 0.5789,
-    "bothScore": 0.6028,
+    "goals3Plus": 0.5869,
+    "bothScore": 0.6091,
     "confidence": "medium",
     "reasons": [
-      "Beklenen gol: Gençlerbirliği 1,61, Çorum FK 1,40.",
-      "Son 5 maç: Gençlerbirliği 7 puan, Çorum FK 3 puan.",
-      "Sezon sıralaması: Gençlerbirliği 11, Çorum FK 15."
+      "Beklenen gol: Gençlerbirliği 1,62, Çorum FK 1,42.",
+      "Gençlerbirliği: bu sezon 8 iç saha maçında 12 gol attı, 7 gol yedi.",
+      "Sezon sıralaması: Gençlerbirliği 11, Çorum FK 14."
     ]
   },
   "2026-27-kasimpasa-fenerbahce": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2026-12-13T20:42:25.764683Z",
+    "publishedAt": "2026-12-14T09:38:14.211367Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 1.2353,
-      "away": 2.0224
+      "home": 1.2167,
+      "away": 1.9996
     },
     "probabilities": {
-      "home": 0.2299,
-      "draw": 0.2142,
-      "away": 0.5559
-    },
-    "pick": "away",
-    "topScores": [
-      {
-        "home": 1,
-        "away": 2,
-        "p": 0.0972
-      },
-      {
-        "home": 1,
-        "away": 1,
-        "p": 0.0961
-      },
-      {
-        "home": 0,
-        "away": 2,
-        "p": 0.0787
-      }
-    ],
-    "goals3Plus": 0.632,
-    "bothScore": 0.6154,
-    "confidence": "high",
-    "reasons": [
-      "Aralarındaki 12 maç: 1 Kasımpaşa galibiyeti, 3 beraberlik, 8 Fenerbahçe galibiyeti.",
-      "Beklenen gol: Kasımpaşa 1,24, Fenerbahçe 2,02.",
-      "Fenerbahçe: bu sezon 8 deplasman maçında 16 gol attı, 8 gol yedi."
-    ]
-  },
-  "2026-27-konyaspor-eyupspor": {
-    "frozen": false,
-    "backfilled": false,
-    "publishedAt": "2026-12-13T20:42:25.764683Z",
-    "modelVersion": "poisson-tw-1",
-    "expectedGoals": {
-      "home": 1.6014,
-      "away": 0.7686
-    },
-    "probabilities": {
-      "home": 0.5723,
-      "draw": 0.2492,
-      "away": 0.1785
-    },
-    "pick": "home",
-    "topScores": [
-      {
-        "home": 1,
-        "away": 0,
-        "p": 0.1497
-      },
-      {
-        "home": 2,
-        "away": 0,
-        "p": 0.1199
-      },
-      {
-        "home": 1,
-        "away": 1,
-        "p": 0.1151
-      }
-    ],
-    "goals3Plus": 0.4224,
-    "bothScore": 0.4282,
-    "confidence": "high",
-    "reasons": [
-      "Eyüpspor: bu sezon 7 deplasman maçında 1 gol attı, 20 gol yedi.",
-      "Beklenen gol: Konyaspor 1,60, Eyüpspor 0,77.",
-      "Son 5 maç: Konyaspor 6 puan, Eyüpspor 1 puan."
-    ]
-  },
-  "2026-27-samsunspor-gaziantep-fk": {
-    "frozen": false,
-    "backfilled": false,
-    "publishedAt": "2026-12-13T20:42:25.764683Z",
-    "modelVersion": "poisson-tw-1",
-    "expectedGoals": {
-      "home": 1.7569,
-      "away": 1.1221
-    },
-    "probabilities": {
-      "home": 0.5224,
-      "draw": 0.2351,
-      "away": 0.2425
-    },
-    "pick": "home",
-    "topScores": [
-      {
-        "home": 1,
-        "away": 1,
-        "p": 0.1108
-      },
-      {
-        "home": 1,
-        "away": 0,
-        "p": 0.0987
-      },
-      {
-        "home": 2,
-        "away": 1,
-        "p": 0.0973
-      }
-    ],
-    "goals3Plus": 0.5492,
-    "bothScore": 0.558,
-    "confidence": "medium",
-    "reasons": [
-      "Beklenen gol: Samsunspor 1,76, Gaziantep FK 1,12.",
-      "Son 5 maç: Samsunspor 6 puan, Gaziantep FK 0 puan.",
-      "Samsunspor: bu sezon 7 iç saha maçında 9 gol attı, 16 gol yedi."
-    ]
-  },
-  "2026-27-trabzonspor-kocaelispor": {
-    "frozen": false,
-    "backfilled": false,
-    "publishedAt": "2026-12-13T20:42:25.764683Z",
-    "modelVersion": "poisson-tw-1",
-    "expectedGoals": {
-      "home": 1.5157,
-      "away": 0.6749
-    },
-    "probabilities": {
-      "home": 0.5756,
-      "draw": 0.2591,
-      "away": 0.1653
-    },
-    "pick": "home",
-    "topScores": [
-      {
-        "home": 1,
-        "away": 0,
-        "p": 0.1695
-      },
-      {
-        "home": 2,
-        "away": 0,
-        "p": 0.1285
-      },
-      {
-        "home": 1,
-        "away": 1,
-        "p": 0.1144
-      }
-    ],
-    "goals3Plus": 0.3748,
-    "bothScore": 0.383,
-    "confidence": "high",
-    "reasons": [
-      "Trabzonspor: bu sezon 7 iç saha maçında 19 gol attı, 1 gol yedi.",
-      "Beklenen gol: Trabzonspor 1,52, Kocaelispor 0,67.",
-      "Son 5 maç: Trabzonspor 15 puan, Kocaelispor 9 puan."
-    ]
-  },
-  "2026-27-alanyaspor-basaksehir": {
-    "frozen": false,
-    "backfilled": false,
-    "publishedAt": "2026-12-13T20:42:25.764683Z",
-    "modelVersion": "poisson-tw-1",
-    "expectedGoals": {
-      "home": 1.1863,
-      "away": 1.6689
-    },
-    "probabilities": {
-      "home": 0.2715,
-      "draw": 0.2419,
-      "away": 0.4866
+      "home": 0.229,
+      "draw": 0.2158,
+      "away": 0.5552
     },
     "pick": "away",
     "topScores": [
       {
         "home": 1,
         "away": 1,
-        "p": 0.1139
-      },
-      {
-        "home": 0,
-        "away": 1,
-        "p": 0.096
-      },
-      {
-        "home": 1,
-        "away": 2,
-        "p": 0.0951
-      }
-    ],
-    "goals3Plus": 0.5436,
-    "bothScore": 0.5637,
-    "confidence": "medium",
-    "reasons": [
-      "Son 5 maç: Alanyaspor 1 puan, Başakşehir 13 puan.",
-      "Sezon sıralaması: Alanyaspor 14, Başakşehir 5.",
-      "Beklenen gol: Alanyaspor 1,19, Başakşehir 1,67."
-    ]
-  },
-  "2026-27-caykur-rizespor-genclerbirligi": {
-    "frozen": false,
-    "backfilled": false,
-    "publishedAt": "2026-12-13T20:42:25.764683Z",
-    "modelVersion": "poisson-tw-1",
-    "expectedGoals": {
-      "home": 1.6993,
-      "away": 1.0324
-    },
-    "probabilities": {
-      "home": 0.53,
-      "draw": 0.2403,
-      "away": 0.2297
-    },
-    "pick": "home",
-    "topScores": [
-      {
-        "home": 1,
-        "away": 1,
-        "p": 0.1142
-      },
-      {
-        "home": 1,
-        "away": 0,
-        "p": 0.1106
-      },
-      {
-        "home": 2,
-        "away": 1,
-        "p": 0.0971
-      }
-    ],
-    "goals3Plus": 0.5141,
-    "bothScore": 0.5261,
-    "confidence": "medium",
-    "reasons": [
-      "Gençlerbirliği: bu sezon 6 deplasman maçında 2 gol attı, 17 gol yedi.",
-      "Beklenen gol: Çaykur Rizespor 1,70, Gençlerbirliği 1,03.",
-      "Aralarındaki 6 maç: 3 Çaykur Rizespor galibiyeti, 2 beraberlik, 1 Gençlerbirliği galibiyeti."
-    ]
-  },
-  "2026-27-corum-fk-konyaspor": {
-    "frozen": false,
-    "backfilled": false,
-    "publishedAt": "2026-12-13T20:42:25.764683Z",
-    "modelVersion": "poisson-tw-1",
-    "expectedGoals": {
-      "home": 1.6364,
-      "away": 1.3558
-    },
-    "probabilities": {
-      "home": 0.4412,
-      "draw": 0.2408,
-      "away": 0.318
-    },
-    "pick": "home",
-    "topScores": [
-      {
-        "home": 1,
-        "away": 1,
-        "p": 0.1113
-      },
-      {
-        "home": 2,
-        "away": 1,
-        "p": 0.0911
-      },
-      {
-        "home": 1,
-        "away": 0,
-        "p": 0.0821
-      }
-    ],
-    "goals3Plus": 0.5751,
-    "bothScore": 0.5978,
-    "confidence": "medium",
-    "reasons": [
-      "Beklenen gol: Çorum FK 1,64, Konyaspor 1,36.",
-      "Çorum FK: bu sezon 5 iç saha maçında 4 gol attı, 9 gol yedi.",
-      "Konyaspor: bu sezon 6 deplasman maçında 4 gol attı, 8 gol yedi."
-    ]
-  },
-  "2026-27-erzurumspor-fk-trabzonspor": {
-    "frozen": false,
-    "backfilled": false,
-    "publishedAt": "2026-12-13T20:42:25.764683Z",
-    "modelVersion": "poisson-tw-1",
-    "expectedGoals": {
-      "home": 0.76,
-      "away": 1.7641
-    },
-    "probabilities": {
-      "home": 0.1571,
-      "draw": 0.2294,
-      "away": 0.6135
-    },
-    "pick": "away",
-    "topScores": [
-      {
-        "home": 0,
-        "away": 1,
-        "p": 0.1414
-      },
-      {
-        "home": 0,
-        "away": 2,
-        "p": 0.1247
-      },
-      {
-        "home": 1,
-        "away": 1,
-        "p": 0.1074
-      }
-    ],
-    "goals3Plus": 0.4624,
-    "bothScore": 0.4411,
-    "confidence": "medium",
-    "reasons": [
-      "Son 5 maç: Erzurumspor FK 1 puan, Trabzonspor 15 puan.",
-      "Beklenen gol: Erzurumspor FK 0,76, Trabzonspor 1,76.",
-      "Sezon sıralaması: Erzurumspor FK 12, Trabzonspor 2."
-    ]
-  },
-  "2026-27-eyupspor-samsunspor": {
-    "frozen": false,
-    "backfilled": false,
-    "publishedAt": "2026-12-13T20:42:25.764683Z",
-    "modelVersion": "poisson-tw-1",
-    "expectedGoals": {
-      "home": 1.1913,
-      "away": 1.5294
-    },
-    "probabilities": {
-      "home": 0.2963,
-      "draw": 0.2528,
-      "away": 0.4509
-    },
-    "pick": "away",
-    "topScores": [
-      {
-        "home": 1,
-        "away": 1,
-        "p": 0.1199
-      },
-      {
-        "home": 0,
-        "away": 1,
-        "p": 0.1007
-      },
-      {
-        "home": 1,
-        "away": 2,
-        "p": 0.0917
-      }
-    ],
-    "goals3Plus": 0.5114,
-    "bothScore": 0.5453,
-    "confidence": "medium",
-    "reasons": [
-      "Eyüpspor: bu sezon 7 iç saha maçında 3 gol attı, 16 gol yedi.",
-      "Samsunspor: bu sezon 7 deplasman maçında 8 gol attı, 19 gol yedi.",
-      "Aralarındaki 4 maç: 1 Eyüpspor galibiyeti, 0 beraberlik, 3 Samsunspor galibiyeti."
-    ]
-  },
-  "2026-27-fenerbahce-amedspor": {
-    "frozen": false,
-    "backfilled": false,
-    "publishedAt": "2026-12-13T20:42:25.764683Z",
-    "modelVersion": "poisson-tw-1",
-    "expectedGoals": {
-      "home": 2.6359,
-      "away": 1.3897
-    },
-    "probabilities": {
-      "home": 0.6412,
-      "draw": 0.174,
-      "away": 0.1848
-    },
-    "pick": "home",
-    "topScores": [
-      {
-        "home": 2,
-        "away": 1,
-        "p": 0.0862
-      },
-      {
-        "home": 3,
-        "away": 1,
-        "p": 0.0757
-      },
-      {
-        "home": 1,
-        "away": 1,
-        "p": 0.0654
-      }
-    ],
-    "goals3Plus": 0.7656,
-    "bothScore": 0.6971,
-    "confidence": "medium",
-    "reasons": [
-      "Fenerbahçe: bu sezon 6 iç saha maçında 20 gol attı, 6 gol yedi.",
-      "Beklenen gol: Fenerbahçe 2,64, Amedspor 1,39.",
-      "Sezon sıralaması: Fenerbahçe 6, Amedspor 4."
-    ]
-  },
-  "2026-27-gaziantep-fk-galatasaray": {
-    "frozen": false,
-    "backfilled": false,
-    "publishedAt": "2026-12-13T20:42:25.764683Z",
-    "modelVersion": "poisson-tw-1",
-    "expectedGoals": {
-      "home": 0.9293,
-      "away": 2.2871
-    },
-    "probabilities": {
-      "home": 0.1382,
-      "draw": 0.1829,
-      "away": 0.6789
-    },
-    "pick": "away",
-    "topScores": [
-      {
-        "home": 0,
-        "away": 2,
-        "p": 0.1049
+        "p": 0.0976
       },
       {
         "home": 1,
@@ -643,11 +233,421 @@
       {
         "home": 0,
         "away": 1,
-        "p": 0.0917
+        "p": 0.0802
       }
     ],
     "goals3Plus": 0.6235,
-    "bothScore": 0.5437,
+    "bothScore": 0.6085,
+    "confidence": "high",
+    "reasons": [
+      "Aralarındaki 12 maç: 1 Kasımpaşa galibiyeti, 3 beraberlik, 8 Fenerbahçe galibiyeti.",
+      "Beklenen gol: Kasımpaşa 1,22, Fenerbahçe 2,00.",
+      "Fenerbahçe: bu sezon 8 deplasman maçında 16 gol attı, 8 gol yedi."
+    ]
+  },
+  "2026-27-konyaspor-eyupspor": {
+    "frozen": false,
+    "backfilled": false,
+    "publishedAt": "2026-12-14T09:38:14.211367Z",
+    "modelVersion": "poisson-tw-1",
+    "expectedGoals": {
+      "home": 1.6462,
+      "away": 0.7697
+    },
+    "probabilities": {
+      "home": 0.5831,
+      "draw": 0.2437,
+      "away": 0.1732
+    },
+    "pick": "home",
+    "topScores": [
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.147
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "p": 0.121
+      },
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.1131
+      }
+    ],
+    "goals3Plus": 0.4344,
+    "bothScore": 0.4334,
+    "confidence": "high",
+    "reasons": [
+      "Eyüpspor: bu sezon 7 deplasman maçında 1 gol attı, 20 gol yedi.",
+      "Beklenen gol: Konyaspor 1,65, Eyüpspor 0,77.",
+      "Son 5 maç: Konyaspor 6 puan, Eyüpspor 1 puan."
+    ]
+  },
+  "2026-27-samsunspor-gaziantep-fk": {
+    "frozen": false,
+    "backfilled": false,
+    "publishedAt": "2026-12-14T09:38:14.211367Z",
+    "modelVersion": "poisson-tw-1",
+    "expectedGoals": {
+      "home": 1.7859,
+      "away": 1.1091
+    },
+    "probabilities": {
+      "home": 0.5322,
+      "draw": 0.2326,
+      "away": 0.2352
+    },
+    "pick": "home",
+    "topScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.1095
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.0988
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.0978
+      }
+    ],
+    "goals3Plus": 0.5529,
+    "bothScore": 0.5578,
+    "confidence": "medium",
+    "reasons": [
+      "Son 5 maç: Samsunspor 9 puan, Gaziantep FK 0 puan.",
+      "Beklenen gol: Samsunspor 1,79, Gaziantep FK 1,11.",
+      "Samsunspor: bu sezon 7 iç saha maçında 9 gol attı, 16 gol yedi."
+    ]
+  },
+  "2026-27-trabzonspor-kocaelispor": {
+    "frozen": false,
+    "backfilled": false,
+    "publishedAt": "2026-12-14T09:38:14.211367Z",
+    "modelVersion": "poisson-tw-1",
+    "expectedGoals": {
+      "home": 1.5229,
+      "away": 0.7093
+    },
+    "probabilities": {
+      "home": 0.5681,
+      "draw": 0.2585,
+      "away": 0.1734
+    },
+    "pick": "home",
+    "topScores": [
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.1634
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "p": 0.1244
+      },
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.1159
+      }
+    ],
+    "goals3Plus": 0.3859,
+    "bothScore": 0.3972,
+    "confidence": "high",
+    "reasons": [
+      "Trabzonspor: bu sezon 7 iç saha maçında 19 gol attı, 1 gol yedi.",
+      "Beklenen gol: Trabzonspor 1,52, Kocaelispor 0,71.",
+      "Sezon sıralaması: Trabzonspor 2, Kocaelispor 4."
+    ]
+  },
+  "2026-27-alanyaspor-basaksehir": {
+    "frozen": false,
+    "backfilled": false,
+    "publishedAt": "2026-12-14T09:38:14.211367Z",
+    "modelVersion": "poisson-tw-1",
+    "expectedGoals": {
+      "home": 1.1787,
+      "away": 1.6407
+    },
+    "probabilities": {
+      "home": 0.2743,
+      "draw": 0.2443,
+      "away": 0.4814
+    },
+    "pick": "away",
+    "topScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.1153
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "p": 0.0979
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.0946
+      }
+    ],
+    "goals3Plus": 0.5351,
+    "bothScore": 0.5581,
+    "confidence": "medium",
+    "reasons": [
+      "Son 5 maç: Alanyaspor 1 puan, Başakşehir 10 puan.",
+      "Beklenen gol: Alanyaspor 1,18, Başakşehir 1,64.",
+      "Sezon sıralaması: Alanyaspor 15, Başakşehir 8."
+    ]
+  },
+  "2026-27-caykur-rizespor-genclerbirligi": {
+    "frozen": false,
+    "backfilled": false,
+    "publishedAt": "2026-12-14T09:38:14.211367Z",
+    "modelVersion": "poisson-tw-1",
+    "expectedGoals": {
+      "home": 1.7439,
+      "away": 1.0024
+    },
+    "probabilities": {
+      "home": 0.5478,
+      "draw": 0.236,
+      "away": 0.2162
+    },
+    "pick": "home",
+    "topScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.1122
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.1119
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.0978
+      }
+    ],
+    "goals3Plus": 0.5176,
+    "bothScore": 0.5223,
+    "confidence": "medium",
+    "reasons": [
+      "Gençlerbirliği: bu sezon 7 deplasman maçında 3 gol attı, 19 gol yedi.",
+      "Beklenen gol: Çaykur Rizespor 1,74, Gençlerbirliği 1,00.",
+      "Son 5 maç: Çaykur Rizespor 12 puan, Gençlerbirliği 4 puan."
+    ]
+  },
+  "2026-27-corum-fk-konyaspor": {
+    "frozen": false,
+    "backfilled": false,
+    "publishedAt": "2026-12-14T09:38:14.211367Z",
+    "modelVersion": "poisson-tw-1",
+    "expectedGoals": {
+      "home": 1.6823,
+      "away": 1.3589
+    },
+    "probabilities": {
+      "home": 0.4515,
+      "draw": 0.2378,
+      "away": 0.3107
+    },
+    "pick": "home",
+    "topScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.1092
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.0919
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.0804
+      }
+    ],
+    "goals3Plus": 0.586,
+    "bothScore": 0.6049,
+    "confidence": "medium",
+    "reasons": [
+      "Beklenen gol: Çorum FK 1,68, Konyaspor 1,36.",
+      "Çorum FK: bu sezon 5 iç saha maçında 4 gol attı, 9 gol yedi.",
+      "Konyaspor: bu sezon 7 deplasman maçında 5 gol attı, 11 gol yedi."
+    ]
+  },
+  "2026-27-erzurumspor-fk-trabzonspor": {
+    "frozen": false,
+    "backfilled": false,
+    "publishedAt": "2026-12-14T09:38:14.211367Z",
+    "modelVersion": "poisson-tw-1",
+    "expectedGoals": {
+      "home": 0.7352,
+      "away": 1.7213
+    },
+    "probabilities": {
+      "home": 0.1562,
+      "draw": 0.2338,
+      "away": 0.61
+    },
+    "pick": "away",
+    "topScores": [
+      {
+        "home": 0,
+        "away": 1,
+        "p": 0.1476
+      },
+      {
+        "home": 0,
+        "away": 2,
+        "p": 0.127
+      },
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.1085
+      }
+    ],
+    "goals3Plus": 0.445,
+    "bothScore": 0.4275,
+    "confidence": "high",
+    "reasons": [
+      "Son 5 maç: Erzurumspor FK 1 puan, Trabzonspor 12 puan.",
+      "Beklenen gol: Erzurumspor FK 0,74, Trabzonspor 1,72.",
+      "Sezon sıralaması: Erzurumspor FK 12, Trabzonspor 2."
+    ]
+  },
+  "2026-27-eyupspor-samsunspor": {
+    "frozen": false,
+    "backfilled": false,
+    "publishedAt": "2026-12-14T09:38:14.211367Z",
+    "modelVersion": "poisson-tw-1",
+    "expectedGoals": {
+      "home": 1.154,
+      "away": 1.5859
+    },
+    "probabilities": {
+      "home": 0.2773,
+      "draw": 0.2492,
+      "away": 0.4735
+    },
+    "pick": "away",
+    "topScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.1182
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "p": 0.1024
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.0937
+      }
+    ],
+    "goals3Plus": 0.5161,
+    "bothScore": 0.5444,
+    "confidence": "medium",
+    "reasons": [
+      "Eyüpspor: bu sezon 8 iç saha maçında 3 gol attı, 20 gol yedi.",
+      "Son 5 maç: Eyüpspor 1 puan, Samsunspor 9 puan.",
+      "Aralarındaki 4 maç: 1 Eyüpspor galibiyeti, 0 beraberlik, 3 Samsunspor galibiyeti."
+    ]
+  },
+  "2026-27-fenerbahce-amedspor": {
+    "frozen": false,
+    "backfilled": false,
+    "publishedAt": "2026-12-14T09:38:14.211367Z",
+    "modelVersion": "poisson-tw-1",
+    "expectedGoals": {
+      "home": 2.6751,
+      "away": 1.3742
+    },
+    "probabilities": {
+      "home": 0.6511,
+      "draw": 0.1709,
+      "away": 0.178
+    },
+    "pick": "home",
+    "topScores": [
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.0857
+      },
+      {
+        "home": 3,
+        "away": 1,
+        "p": 0.0765
+      },
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.0641
+      }
+    ],
+    "goals3Plus": 0.769,
+    "bothScore": 0.6955,
+    "confidence": "medium",
+    "reasons": [
+      "Fenerbahçe: bu sezon 7 iç saha maçında 23 gol attı, 7 gol yedi.",
+      "Beklenen gol: Fenerbahçe 2,68, Amedspor 1,37.",
+      "Son 5 maç: Fenerbahçe 11 puan, Amedspor 7 puan."
+    ]
+  },
+  "2026-27-gaziantep-fk-galatasaray": {
+    "frozen": false,
+    "backfilled": false,
+    "publishedAt": "2026-12-14T09:38:14.211367Z",
+    "modelVersion": "poisson-tw-1",
+    "expectedGoals": {
+      "home": 0.9115,
+      "away": 2.3268
+    },
+    "probabilities": {
+      "home": 0.1313,
+      "draw": 0.1785,
+      "away": 0.6902
+    },
+    "pick": "away",
+    "topScores": [
+      {
+        "home": 0,
+        "away": 2,
+        "p": 0.1062
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.0968
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "p": 0.0913
+      }
+    ],
+    "goals3Plus": 0.628,
+    "bothScore": 0.5397,
     "confidence": "high",
     "reasons": [
       "Sezon sıralaması: Gaziantep FK 17, Galatasaray 1.",
@@ -658,83 +658,83 @@
   "2026-27-goztepe-besiktas": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2026-12-13T20:42:25.764683Z",
+    "publishedAt": "2026-12-14T09:38:14.211367Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 1.375,
-      "away": 1.5136
+      "home": 1.4153,
+      "away": 1.5129
     },
     "probabilities": {
-      "home": 0.3452,
-      "draw": 0.2477,
-      "away": 0.4071
+      "home": 0.3553,
+      "draw": 0.2461,
+      "away": 0.3986
     },
     "pick": "away",
     "topScores": [
       {
         "home": 1,
         "away": 1,
-        "p": 0.1158
+        "p": 0.1145
       },
       {
         "home": 1,
         "away": 2,
-        "p": 0.0877
+        "p": 0.0866
       },
       {
-        "home": 0,
+        "home": 2,
         "away": 1,
-        "p": 0.0842
+        "p": 0.0811
       }
     ],
-    "goals3Plus": 0.5514,
-    "bothScore": 0.5827,
+    "goals3Plus": 0.5605,
+    "bothScore": 0.5904,
     "confidence": "low",
     "reasons": [
       "Sezon sıralaması: Göztepe 10, Beşiktaş 3.",
-      "Beklenen gol: Göztepe 1,37, Beşiktaş 1,51.",
+      "Beklenen gol: Göztepe 1,42, Beşiktaş 1,51.",
       "Son 5 maç: Göztepe 7 puan, Beşiktaş 11 puan."
     ]
   },
   "2026-27-kocaelispor-kasimpasa": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2026-12-13T20:42:25.764683Z",
+    "publishedAt": "2026-12-14T09:38:14.211367Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 1.1502,
-      "away": 0.9099
+      "home": 1.154,
+      "away": 0.9083
     },
     "probabilities": {
-      "home": 0.412,
-      "draw": 0.3,
-      "away": 0.288
+      "home": 0.4135,
+      "draw": 0.2997,
+      "away": 0.2868
     },
     "pick": "home",
     "topScores": [
       {
         "home": 1,
         "away": 0,
-        "p": 0.1466
+        "p": 0.1467
       },
       {
         "home": 1,
         "away": 1,
-        "p": 0.1334
+        "p": 0.1333
       },
       {
         "home": 0,
         "away": 0,
-        "p": 0.1274
+        "p": 0.1272
       }
     ],
-    "goals3Plus": 0.3396,
-    "bothScore": 0.4083,
+    "goals3Plus": 0.3402,
+    "bothScore": 0.4086,
     "confidence": "low",
     "reasons": [
       "Beklenen gol: Kocaelispor 1,15, Kasımpaşa 0,91.",
-      "Kocaelispor: bu sezon 6 iç saha maçında 8 gol attı, 4 gol yedi.",
-      "Kasımpaşa: bu sezon 7 deplasman maçında 10 gol attı, 8 gol yedi."
+      "Kocaelispor: bu sezon 7 iç saha maçında 10 gol attı, 5 gol yedi.",
+      "Kasımpaşa: bu sezon 8 deplasman maçında 11 gol attı, 8 gol yedi."
     ]
   }
 }
