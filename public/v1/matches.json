@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T00:02:45.304524Z",
+  "generatedAt": "2026-12-15T15:35:40.060841Z",
   "matches": [
     {
       "id": "2026-27-alanyaspor-konyaspor",
@@ -9046,16 +9046,16 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-15T00:02:45.304524Z",
+        "publishedAt": "2026-12-15T15:35:40.060841Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.9387,
+          "home": 1.9384,
           "away": 1.3525
         },
         "probabilities": {
-          "home": 0.5117,
+          "home": 0.5116,
           "draw": 0.2208,
-          "away": 0.2675
+          "away": 0.2676
         },
         "pick": "home",
         "topScores": [
@@ -9075,7 +9075,7 @@
             "p": 0.0721
           }
         ],
-        "goals3Plus": 0.6388,
+        "goals3Plus": 0.6387,
         "bothScore": 0.6347,
         "confidence": "medium",
         "reasons": [
@@ -9310,11 +9310,11 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-15T00:02:45.304524Z",
+        "publishedAt": "2026-12-15T15:35:40.060841Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 2.1477,
-          "away": 0.7425
+          "home": 2.1476,
+          "away": 0.7427
         },
         "probabilities": {
           "home": 0.6975,
@@ -9639,10 +9639,10 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-15T00:02:45.304524Z",
+        "publishedAt": "2026-12-15T15:35:40.060841Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 2.2181,
+          "home": 2.218,
           "away": 1.1152
         },
         "probabilities": {
@@ -9660,7 +9660,7 @@
           {
             "home": 1,
             "away": 1,
-            "p": 0.0882
+            "p": 0.0883
           },
           {
             "home": 2,
@@ -10000,16 +10000,16 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-15T00:02:45.304524Z",
+        "publishedAt": "2026-12-15T15:35:40.060841Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 2.612,
-          "away": 0.7686
+          "home": 2.6118,
+          "away": 0.7687
         },
         "probabilities": {
-          "home": 0.7682,
+          "home": 0.7681,
           "draw": 0.1453,
-          "away": 0.0865
+          "away": 0.0866
         },
         "pick": "home",
         "topScores": [
@@ -10361,11 +10361,11 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-15T00:02:45.304524Z",
+        "publishedAt": "2026-12-15T15:35:40.060841Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.6195,
-          "away": 1.4214
+          "home": 1.6194,
+          "away": 1.4212
         },
         "probabilities": {
           "home": 0.4233,
@@ -10390,7 +10390,7 @@
             "p": 0.0782
           }
         ],
-        "goals3Plus": 0.5859,
+        "goals3Plus": 0.5858,
         "bothScore": 0.6084,
         "confidence": "medium",
         "reasons": [
@@ -10625,11 +10625,11 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-15T00:02:45.304524Z",
+        "publishedAt": "2026-12-15T15:35:40.060841Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 1.2136,
-          "away": 2.0
+          "away": 1.9999
         },
         "probabilities": {
           "home": 0.2283,
@@ -10640,22 +10640,22 @@
         "topScores": [
           {
             "home": 1,
-            "away": 2,
-            "p": 0.0976
-          },
-          {
-            "home": 1,
             "away": 1,
             "p": 0.0976
           },
           {
-            "home": 0,
+            "home": 1,
             "away": 2,
+            "p": 0.0976
+          },
+          {
+            "home": 0,
+            "away": 1,
             "p": 0.0804
           }
         ],
         "goals3Plus": 0.6229,
-        "bothScore": 0.6077,
+        "bothScore": 0.6078,
         "confidence": "high",
         "reasons": [
           "Aralarındaki 12 maç: 1 Kasımpaşa galibiyeti, 3 beraberlik, 8 Fenerbahçe galibiyeti.",
@@ -10986,16 +10986,16 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-15T00:02:45.304524Z",
+        "publishedAt": "2026-12-15T15:35:40.060841Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 1.6419,
-          "away": 0.7701
+          "away": 0.7702
         },
         "probabilities": {
-          "home": 0.5819,
+          "home": 0.5818,
           "draw": 0.2443,
-          "away": 0.1738
+          "away": 0.1739
         },
         "pick": "home",
         "topScores": [
@@ -11016,7 +11016,7 @@
           }
         ],
         "goals3Plus": 0.4334,
-        "bothScore": 0.433,
+        "bothScore": 0.4331,
         "confidence": "high",
         "reasons": [
           "Eyüpspor: bu sezon 7 deplasman maçında 1 gol attı, 20 gol yedi.",
@@ -11315,10 +11315,10 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-15T00:02:45.304524Z",
+        "publishedAt": "2026-12-15T15:35:40.060841Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.8157,
+          "home": 1.8156,
           "away": 1.1107
         },
         "probabilities": {
@@ -11676,23 +11676,23 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-15T00:02:45.304524Z",
+        "publishedAt": "2026-12-15T15:35:40.060841Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.5188,
-          "away": 0.7096
+          "home": 1.5189,
+          "away": 0.7097
         },
         "probabilities": {
           "home": 0.567,
-          "draw": 0.2591,
-          "away": 0.1739
+          "draw": 0.259,
+          "away": 0.174
         },
         "pick": "home",
         "topScores": [
           {
             "home": 1,
             "away": 0,
-            "p": 0.1636
+            "p": 0.1635
           },
           {
             "home": 2,
@@ -11705,7 +11705,7 @@
             "p": 0.1161
           }
         ],
-        "goals3Plus": 0.3849,
+        "goals3Plus": 0.385,
         "bothScore": 0.3969,
         "confidence": "high",
         "reasons": [
@@ -11973,10 +11973,10 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-15T00:02:45.304524Z",
+        "publishedAt": "2026-12-15T15:35:40.060841Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.1756,
+          "home": 1.1757,
           "away": 1.6411
         },
         "probabilities": {
@@ -12334,16 +12334,16 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-15T00:02:45.304524Z",
+        "publishedAt": "2026-12-15T15:35:40.060841Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 1.7389,
-          "away": 1.003
+          "away": 1.0031
         },
         "probabilities": {
-          "home": 0.5465,
+          "home": 0.5464,
           "draw": 0.2365,
-          "away": 0.217
+          "away": 0.2171
         },
         "pick": "home",
         "topScores": [
@@ -12695,10 +12695,10 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-15T00:02:45.304524Z",
+        "publishedAt": "2026-12-15T15:35:40.060841Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.677,
+          "home": 1.6767,
           "away": 1.3594
         },
         "probabilities": {
@@ -12711,7 +12711,7 @@
           {
             "home": 1,
             "away": 1,
-            "p": 0.1094
+            "p": 0.1095
           },
           {
             "home": 2,
@@ -12724,8 +12724,8 @@
             "p": 0.0805
           }
         ],
-        "goals3Plus": 0.5849,
-        "bothScore": 0.6043,
+        "goals3Plus": 0.5848,
+        "bothScore": 0.6042,
         "confidence": "medium",
         "reasons": [
           "Beklenen gol: Çorum FK 1,68, Konyaspor 1,36.",
@@ -12959,11 +12959,11 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-15T00:02:45.304524Z",
+        "publishedAt": "2026-12-15T15:35:40.060841Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 0.7337,
-          "away": 1.7216
+          "home": 0.7338,
+          "away": 1.7215
         },
         "probabilities": {
           "home": 0.1558,
@@ -12989,7 +12989,7 @@
           }
         ],
         "goals3Plus": 0.4447,
-        "bothScore": 0.4269,
+        "bothScore": 0.427,
         "confidence": "high",
         "reasons": [
           "Son 5 maç: Erzurumspor FK 1 puan, Trabzonspor 12 puan.",
@@ -13288,11 +13288,11 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-15T00:02:45.304524Z",
+        "publishedAt": "2026-12-15T15:35:40.060841Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.1509,
-          "away": 1.5873
+          "home": 1.1511,
+          "away": 1.5872
         },
         "probabilities": {
           "home": 0.2763,
@@ -13617,11 +13617,11 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-15T00:02:45.304524Z",
+        "publishedAt": "2026-12-15T15:35:40.060841Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 2.6675,
-          "away": 1.3746
+          "home": 2.6673,
+          "away": 1.3744
         },
         "probabilities": {
           "home": 0.6497,
@@ -13646,8 +13646,8 @@
             "p": 0.0644
           }
         ],
-        "goals3Plus": 0.768,
-        "bothScore": 0.6952,
+        "goals3Plus": 0.7679,
+        "bothScore": 0.6951,
         "confidence": "medium",
         "reasons": [
           "Fenerbahçe: bu sezon 7 iç saha maçında 23 gol attı, 7 gol yedi.",
@@ -13881,16 +13881,16 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-15T00:02:45.304524Z",
+        "publishedAt": "2026-12-15T15:35:40.060841Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 0.9101,
-          "away": 2.3728
+          "home": 0.9102,
+          "away": 2.3726
         },
         "probabilities": {
           "home": 0.127,
-          "draw": 0.1743,
-          "away": 0.6987
+          "draw": 0.1744,
+          "away": 0.6986
         },
         "pick": "away",
         "topScores": [
@@ -14242,7 +14242,7 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-15T00:02:45.304524Z",
+        "publishedAt": "2026-12-15T15:35:40.060841Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 1.413,
@@ -14603,11 +14603,11 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-15T00:02:45.304524Z",
+        "publishedAt": "2026-12-15T15:35:40.060841Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.1509,
-          "away": 0.9087
+          "home": 1.151,
+          "away": 0.9088
         },
         "probabilities": {
           "home": 0.4125,
