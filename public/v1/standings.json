@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T09:38:14.211367Z",
+  "generatedAt": "2026-12-15T00:02:45.304524Z",
   "rows": [
     {
       "team": {
@@ -52,21 +52,21 @@
         "id": "besiktas",
         "name": "Beşiktaş"
       },
-      "played": 14,
-      "won": 9,
+      "played": 15,
+      "won": 10,
       "drawn": 2,
       "lost": 3,
-      "goalsFor": 34,
-      "goalsAgainst": 17,
-      "goalDiff": 17,
-      "points": 29,
+      "goalsFor": 37,
+      "goalsAgainst": 18,
+      "goalDiff": 19,
+      "points": 32,
       "pointAdjustment": 0,
       "form": [
         "W",
+        "W",
         "D",
         "W",
-        "W",
-        "D"
+        "W"
       ],
       "position": 3
     },
@@ -374,13 +374,13 @@
         "id": "gaziantep-fk",
         "name": "Gaziantep FK"
       },
-      "played": 14,
+      "played": 15,
       "won": 2,
       "drawn": 2,
-      "lost": 10,
-      "goalsFor": 10,
-      "goalsAgainst": 24,
-      "goalDiff": -14,
+      "lost": 11,
+      "goalsFor": 11,
+      "goalsAgainst": 27,
+      "goalDiff": -16,
       "points": 8,
       "pointAdjustment": 0,
       "form": [
