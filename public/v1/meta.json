@@ -1,12 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T01:33:13.248027Z",
+  "generatedAt": "2026-12-25T12:53:38.554141Z",
   "season": "2026-27",
   "competition": "Süper Lig",
   "modelVersion": "poisson-tw-1",
   "currentRound": 17,
   "warnings": [
+    "İndirme başarısız (openfootball-2018-19.txt); son başarılı önbellek kullanıldı: HttpException: HTTP 503, uri = https://raw.githubusercontent.com/openfootball/europe/master/turkey/2018-19_tr1.txt",
+    "İndirme başarısız (openfootball-2019-20.txt); son başarılı önbellek kullanıldı: HttpException: HTTP 503, uri = https://raw.githubusercontent.com/openfootball/europe/master/turkey/2019-20_tr1.txt",
+    "İndirme başarısız (openfootball-2020-21.txt); son başarılı önbellek kullanıldı: HttpException: HTTP 503, uri = https://raw.githubusercontent.com/openfootball/europe/master/turkey/2020-21_tr1.txt",
+    "İndirme başarısız (openfootball-2024-25.txt); son başarılı önbellek kullanıldı: HttpException: HTTP 503, uri = https://raw.githubusercontent.com/openfootball/europe/master/turkey/2024-25_tr1.txt",
     "2024-25: 4 sonuç eksik; bu maçlar eğitim ve test değerlendirmesine alınmadı.",
+    "İndirme başarısız (openfootball-2026-27.txt); son başarılı önbellek kullanıldı: HttpException: HTTP 503, uri = https://raw.githubusercontent.com/openfootball/europe/master/turkey/2026-27_tr1.txt",
     "kaynak tarihi gerçek tarihten geç olabilir: 2026-27-basaksehir-eyupspor",
     "7 geçmiş tarihli maçın sonucu kaynaklarda yok; tarih/durum elle doğrulanmalı.",
     "openfootball 2021-22 ve 2022-23 eğitim sezonları veri setinde yok."
