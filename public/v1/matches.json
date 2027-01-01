@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:44:21.365692Z",
+  "generatedAt": "2027-01-01T01:59:29.576306Z",
   "matches": [
     {
       "id": "2026-27-amedspor-alanyaspor",
@@ -9011,11 +9011,11 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-31T13:44:21.365692Z",
+        "publishedAt": "2027-01-01T01:59:29.576306Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.1942,
-          "away": 1.5954
+          "home": 1.1943,
+          "away": 1.5953
         },
         "probabilities": {
           "home": 0.2857,
@@ -9372,16 +9372,16 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-31T13:44:21.365692Z",
+        "publishedAt": "2027-01-01T01:59:29.576306Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.7552,
+          "home": 1.7551,
           "away": 1.0106
         },
         "probabilities": {
-          "home": 0.5485,
+          "home": 0.5484,
           "draw": 0.235,
-          "away": 0.2165
+          "away": 0.2166
         },
         "pick": "home",
         "topScores": [
@@ -9393,7 +9393,7 @@
           {
             "home": 1,
             "away": 0,
-            "p": 0.1105
+            "p": 0.1104
           },
           {
             "home": 2,
@@ -9402,7 +9402,7 @@
           }
         ],
         "goals3Plus": 0.5223,
-        "bothScore": 0.526,
+        "bothScore": 0.5261,
         "confidence": "medium",
         "reasons": [
           "Gençlerbirliği: bu sezon 7 deplasman maçında 3 gol attı, 19 gol yedi.",
@@ -9733,16 +9733,16 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-31T13:44:21.365692Z",
+        "publishedAt": "2027-01-01T01:59:29.576306Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.659,
+          "home": 1.6588,
           "away": 1.3412
         },
         "probabilities": {
-          "home": 0.4498,
+          "home": 0.4497,
           "draw": 0.2397,
-          "away": 0.3105
+          "away": 0.3106
         },
         "pick": "home",
         "topScores": [
@@ -9762,7 +9762,7 @@
             "p": 0.0826
           }
         ],
-        "goals3Plus": 0.5769,
+        "goals3Plus": 0.5768,
         "bothScore": 0.5979,
         "confidence": "medium",
         "reasons": [
@@ -9997,23 +9997,23 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-31T13:44:21.365692Z",
+        "publishedAt": "2027-01-01T01:59:29.576306Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 0.7454,
-          "away": 1.7249
+          "home": 0.7456,
+          "away": 1.7248
         },
         "probabilities": {
           "home": 0.1582,
-          "draw": 0.2336,
-          "away": 0.6082
+          "draw": 0.2337,
+          "away": 0.6081
         },
         "pick": "away",
         "topScores": [
           {
             "home": 0,
             "away": 1,
-            "p": 0.1459
+            "p": 0.1458
           },
           {
             "home": 0,
@@ -10026,8 +10026,8 @@
             "p": 0.1087
           }
         ],
-        "goals3Plus": 0.4485,
-        "bothScore": 0.4318,
+        "goals3Plus": 0.4486,
+        "bothScore": 0.4319,
         "confidence": "medium",
         "reasons": [
           "Son 5 maç: Erzurumspor FK 1 puan, Trabzonspor 12 puan.",
@@ -10326,16 +10326,16 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-31T13:44:21.365692Z",
+        "publishedAt": "2027-01-01T01:59:29.576306Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.1347,
-          "away": 1.5765
+          "home": 1.1349,
+          "away": 1.5764
         },
         "probabilities": {
-          "home": 0.274,
+          "home": 0.2741,
           "draw": 0.2503,
-          "away": 0.4757
+          "away": 0.4756
         },
         "pick": "away",
         "topScores": [
@@ -10356,7 +10356,7 @@
           }
         ],
         "goals3Plus": 0.5091,
-        "bothScore": 0.5382,
+        "bothScore": 0.5383,
         "confidence": "medium",
         "reasons": [
           "Eyüpspor: bu sezon 8 iç saha maçında 3 gol attı, 20 gol yedi.",
@@ -10655,11 +10655,11 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-31T13:44:21.365692Z",
+        "publishedAt": "2027-01-01T01:59:29.576306Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 2.4539,
-          "away": 1.3782
+          "away": 1.378
         },
         "probabilities": {
           "home": 0.6109,
@@ -10685,7 +10685,7 @@
           }
         ],
         "goals3Plus": 0.7362,
-        "bothScore": 0.6837,
+        "bothScore": 0.6836,
         "confidence": "medium",
         "reasons": [
           "Fenerbahçe: bu sezon 7 iç saha maçında 23 gol attı, 7 gol yedi.",
@@ -10919,11 +10919,11 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-31T13:44:21.365692Z",
+        "publishedAt": "2027-01-01T01:59:29.576306Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 0.9266,
-          "away": 2.3313
+          "home": 0.9267,
+          "away": 2.3312
         },
         "probabilities": {
           "home": 0.1336,
@@ -11280,7 +11280,7 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-31T13:44:21.365692Z",
+        "publishedAt": "2027-01-01T01:59:29.576306Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 1.3899,
@@ -11641,16 +11641,16 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-31T13:44:21.365692Z",
+        "publishedAt": "2027-01-01T01:59:29.576306Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.1146,
-          "away": 0.8899
+          "home": 1.1147,
+          "away": 0.89
         },
         "probabilities": {
-          "home": 0.406,
+          "home": 0.4059,
           "draw": 0.3054,
-          "away": 0.2886
+          "away": 0.2887
         },
         "pick": "home",
         "topScores": [
@@ -11938,7 +11938,7 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-31T13:44:21.365692Z",
+        "publishedAt": "2027-01-01T01:59:29.576306Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 1.4854,
@@ -12299,7 +12299,7 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-31T13:44:21.365692Z",
+        "publishedAt": "2027-01-01T01:59:29.576306Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 1.6251,
@@ -12660,11 +12660,11 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-31T13:44:21.365692Z",
+        "publishedAt": "2027-01-01T01:59:29.576306Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.32,
-          "away": 2.6519
+          "home": 1.3199,
+          "away": 2.6516
         },
         "probabilities": {
           "home": 0.1711,
@@ -12676,7 +12676,7 @@
           {
             "home": 1,
             "away": 2,
-            "p": 0.0874
+            "p": 0.0875
           },
           {
             "home": 1,
@@ -12686,11 +12686,11 @@
           {
             "home": 0,
             "away": 2,
-            "p": 0.0662
+            "p": 0.0663
           }
         ],
         "goals3Plus": 0.7577,
-        "bothScore": 0.6812,
+        "bothScore": 0.6811,
         "confidence": "medium",
         "reasons": [
           "Sezon sıralaması: Çorum FK 15, Galatasaray 1.",
@@ -12941,16 +12941,16 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-31T13:44:21.365692Z",
+        "publishedAt": "2027-01-01T01:59:29.576306Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 0.9596,
-          "away": 1.8949
+          "home": 0.9598,
+          "away": 1.8946
         },
         "probabilities": {
-          "home": 0.1866,
+          "home": 0.1867,
           "draw": 0.2207,
-          "away": 0.5927
+          "away": 0.5926
         },
         "pick": "away",
         "topScores": [
@@ -12970,7 +12970,7 @@
             "p": 0.1034
           }
         ],
-        "goals3Plus": 0.5435,
+        "goals3Plus": 0.5434,
         "bothScore": 0.5242,
         "confidence": "medium",
         "reasons": [
@@ -13222,23 +13222,23 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-31T13:44:21.365692Z",
+        "publishedAt": "2027-01-01T01:59:29.576306Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 0.8159,
-          "away": 2.173
+          "home": 0.8161,
+          "away": 2.1729
         },
         "probabilities": {
-          "home": 0.1276,
+          "home": 0.1277,
           "draw": 0.1879,
-          "away": 0.6845
+          "away": 0.6844
         },
         "pick": "away",
         "topScores": [
           {
             "home": 0,
             "away": 2,
-            "p": 0.1189
+            "p": 0.1188
           },
           {
             "home": 0,
@@ -13567,10 +13567,10 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-31T13:44:21.365692Z",
+        "publishedAt": "2027-01-01T01:59:29.576306Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 2.705,
+          "home": 2.7049,
           "away": 0.759
         },
         "probabilities": {
@@ -13600,7 +13600,7 @@
         "bothScore": 0.4963,
         "confidence": "high",
         "reasons": [
-          "Beklenen gol: Fenerbahçe 2,71, Gençlerbirliği 0,76.",
+          "Beklenen gol: Fenerbahçe 2,70, Gençlerbirliği 0,76.",
           "Fenerbahçe: bu sezon 7 iç saha maçında 23 gol attı, 7 gol yedi.",
           "Gençlerbirliği: bu sezon 7 deplasman maçında 3 gol attı, 19 gol yedi."
         ]
@@ -13928,10 +13928,10 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-31T13:44:21.365692Z",
+        "publishedAt": "2027-01-01T01:59:29.576306Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.9329,
+          "home": 1.9328,
           "away": 1.1467
         },
         "probabilities": {
@@ -14273,10 +14273,10 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-31T13:44:21.365692Z",
+        "publishedAt": "2027-01-01T01:59:29.576306Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
-          "home": 1.143,
+          "home": 1.1431,
           "away": 1.2099
         },
         "probabilities": {
@@ -14302,7 +14302,7 @@
             "p": 0.1087
           }
         ],
-        "goals3Plus": 0.4179,
+        "goals3Plus": 0.418,
         "bothScore": 0.478,
         "confidence": "low",
         "reasons": [
@@ -14586,7 +14586,7 @@
       "prediction": {
         "frozen": false,
         "backfilled": false,
-        "publishedAt": "2026-12-31T13:44:21.365692Z",
+        "publishedAt": "2027-01-01T01:59:29.576306Z",
         "modelVersion": "poisson-tw-1",
         "expectedGoals": {
           "home": 1.8625,
