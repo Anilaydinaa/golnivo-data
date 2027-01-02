@@ -2,16 +2,16 @@
   "2026-27-alanyaspor-basaksehir": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2027-01-01T14:16:43.317101Z",
+    "publishedAt": "2027-01-02T02:07:59.116142Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
       "home": 1.1944,
-      "away": 1.5953
+      "away": 1.5952
     },
     "probabilities": {
-      "home": 0.2857,
+      "home": 0.2858,
       "draw": 0.2476,
-      "away": 0.4667
+      "away": 0.4666
     },
     "pick": "away",
     "topScores": [
@@ -43,7 +43,7 @@
   "2026-27-caykur-rizespor-genclerbirligi": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2027-01-01T14:16:43.317101Z",
+    "publishedAt": "2027-01-02T02:07:59.116142Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
       "home": 1.7551,
@@ -84,10 +84,10 @@
   "2026-27-corum-fk-konyaspor": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2027-01-01T14:16:43.317101Z",
+    "publishedAt": "2027-01-02T02:07:59.116142Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 1.6586,
+      "home": 1.6585,
       "away": 1.3411
     },
     "probabilities": {
@@ -113,7 +113,7 @@
         "p": 0.0826
       }
     ],
-    "goals3Plus": 0.5768,
+    "goals3Plus": 0.5767,
     "bothScore": 0.5978,
     "confidence": "medium",
     "reasons": [
@@ -125,16 +125,16 @@
   "2026-27-erzurumspor-fk-trabzonspor": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2027-01-01T14:16:43.317101Z",
+    "publishedAt": "2027-01-02T02:07:59.116142Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 0.7457,
-      "away": 1.7248
+      "home": 0.7458,
+      "away": 1.7247
     },
     "probabilities": {
-      "home": 0.1582,
+      "home": 0.1583,
       "draw": 0.2337,
-      "away": 0.6081
+      "away": 0.608
     },
     "pick": "away",
     "topScores": [
@@ -146,7 +146,7 @@
       {
         "home": 0,
         "away": 2,
-        "p": 0.1258
+        "p": 0.1257
       },
       {
         "home": 1,
@@ -155,7 +155,7 @@
       }
     ],
     "goals3Plus": 0.4486,
-    "bothScore": 0.4319,
+    "bothScore": 0.432,
     "confidence": "medium",
     "reasons": [
       "Son 5 maç: Erzurumspor FK 1 puan, Trabzonspor 12 puan.",
@@ -166,11 +166,11 @@
   "2026-27-eyupspor-samsunspor": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2027-01-01T14:16:43.317101Z",
+    "publishedAt": "2027-01-02T02:07:59.116142Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 1.135,
-      "away": 1.5764
+      "home": 1.1351,
+      "away": 1.5763
     },
     "probabilities": {
       "home": 0.2741,
@@ -207,11 +207,11 @@
   "2026-27-fenerbahce-amedspor": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2027-01-01T14:16:43.317101Z",
+    "publishedAt": "2027-01-02T02:07:59.116142Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 2.4538,
-      "away": 1.3779
+      "home": 2.4537,
+      "away": 1.3777
     },
     "probabilities": {
       "home": 0.6109,
@@ -236,7 +236,7 @@
         "p": 0.0733
       }
     ],
-    "goals3Plus": 0.7362,
+    "goals3Plus": 0.7361,
     "bothScore": 0.6836,
     "confidence": "medium",
     "reasons": [
@@ -248,16 +248,16 @@
   "2026-27-gaziantep-fk-galatasaray": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2027-01-01T14:16:43.317101Z",
+    "publishedAt": "2027-01-02T02:07:59.116142Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 0.9268,
-      "away": 2.331
+      "home": 0.9269,
+      "away": 2.3309
     },
     "probabilities": {
       "home": 0.1337,
-      "draw": 0.1788,
-      "away": 0.6875
+      "draw": 0.1789,
+      "away": 0.6874
     },
     "pick": "away",
     "topScores": [
@@ -289,11 +289,11 @@
   "2026-27-goztepe-besiktas": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2027-01-01T14:16:43.317101Z",
+    "publishedAt": "2027-01-02T02:07:59.116142Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 1.3899,
-      "away": 1.5805
+      "home": 1.39,
+      "away": 1.5804
     },
     "probabilities": {
       "home": 0.3364,
@@ -315,7 +315,7 @@
       {
         "home": 0,
         "away": 1,
-        "p": 0.0811
+        "p": 0.081
       }
     ],
     "goals3Plus": 0.5701,
@@ -330,15 +330,15 @@
   "2026-27-kocaelispor-kasimpasa": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2027-01-01T14:16:43.317101Z",
+    "publishedAt": "2027-01-02T02:07:59.116142Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 1.1148,
-      "away": 0.89
+      "home": 1.1149,
+      "away": 0.8901
     },
     "probabilities": {
-      "home": 0.4059,
-      "draw": 0.3054,
+      "home": 0.406,
+      "draw": 0.3053,
       "away": 0.2887
     },
     "pick": "home",
@@ -359,7 +359,7 @@
         "p": 0.1336
       }
     ],
-    "goals3Plus": 0.3246,
+    "goals3Plus": 0.3247,
     "bothScore": 0.3961,
     "confidence": "low",
     "reasons": [
@@ -371,7 +371,7 @@
   "2026-27-alanyaspor-gaziantep-fk": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2027-01-01T14:16:43.317101Z",
+    "publishedAt": "2027-01-02T02:07:59.116142Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
       "home": 1.4854,
@@ -400,7 +400,7 @@
         "p": 0.0972
       }
     ],
-    "goals3Plus": 0.438,
+    "goals3Plus": 0.4381,
     "bothScore": 0.4727,
     "confidence": "medium",
     "reasons": [
@@ -412,11 +412,11 @@
   "2026-27-caykur-rizespor-konyaspor": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2027-01-01T14:16:43.317101Z",
+    "publishedAt": "2027-01-02T02:07:59.116142Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
       "home": 1.625,
-      "away": 1.0448
+      "away": 1.0449
     },
     "probabilities": {
       "home": 0.5088,
@@ -433,7 +433,7 @@
       {
         "home": 1,
         "away": 0,
-        "p": 0.1126
+        "p": 0.1125
       },
       {
         "home": 2,
@@ -453,11 +453,11 @@
   "2026-27-corum-fk-galatasaray": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2027-01-01T14:16:43.317101Z",
+    "publishedAt": "2027-01-02T02:07:59.116142Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 1.3198,
-      "away": 2.6512
+      "home": 1.3197,
+      "away": 2.6509
     },
     "probabilities": {
       "home": 0.1712,
@@ -482,7 +482,7 @@
         "p": 0.0663
       }
     ],
-    "goals3Plus": 0.7576,
+    "goals3Plus": 0.7575,
     "bothScore": 0.6811,
     "confidence": "medium",
     "reasons": [
@@ -494,16 +494,16 @@
   "2026-27-erzurumspor-fk-amedspor": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2027-01-01T14:16:43.317101Z",
+    "publishedAt": "2027-01-02T02:07:59.116142Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 0.9599,
-      "away": 1.8943
+      "home": 0.96,
+      "away": 1.894
     },
     "probabilities": {
-      "home": 0.1867,
-      "draw": 0.2207,
-      "away": 0.5926
+      "home": 0.1868,
+      "draw": 0.2208,
+      "away": 0.5924
     },
     "pick": "away",
     "topScores": [
@@ -515,7 +515,7 @@
       {
         "home": 1,
         "away": 1,
-        "p": 0.1047
+        "p": 0.1048
       },
       {
         "home": 0,
@@ -523,8 +523,8 @@
         "p": 0.1033
       }
     ],
-    "goals3Plus": 0.5434,
-    "bothScore": 0.5242,
+    "goals3Plus": 0.5433,
+    "bothScore": 0.5243,
     "confidence": "medium",
     "reasons": [
       "Beklenen gol: Erzurumspor FK 0,96, Amedspor 1,89.",
@@ -535,16 +535,16 @@
   "2026-27-eyupspor-besiktas": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2027-01-01T14:16:43.317101Z",
+    "publishedAt": "2027-01-02T02:07:59.116142Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 0.8162,
-      "away": 2.1727
+      "home": 0.8163,
+      "away": 2.1726
     },
     "probabilities": {
-      "home": 0.1277,
+      "home": 0.1278,
       "draw": 0.1879,
-      "away": 0.6844
+      "away": 0.6843
     },
     "pick": "away",
     "topScores": [
@@ -576,11 +576,11 @@
   "2026-27-fenerbahce-genclerbirligi": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2027-01-01T14:16:43.317101Z",
+    "publishedAt": "2027-01-02T02:07:59.116142Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 2.7047,
-      "away": 0.7591
+      "home": 2.7045,
+      "away": 0.7592
     },
     "probabilities": {
       "home": 0.7832,
@@ -602,11 +602,11 @@
       {
         "home": 2,
         "away": 1,
-        "p": 0.0869
+        "p": 0.087
       }
     ],
     "goals3Plus": 0.6724,
-    "bothScore": 0.4963,
+    "bothScore": 0.4964,
     "confidence": "high",
     "reasons": [
       "Beklenen gol: Fenerbahçe 2,70, Gençlerbirliği 0,76.",
@@ -617,10 +617,10 @@
   "2026-27-goztepe-samsunspor": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2027-01-01T14:16:43.317101Z",
+    "publishedAt": "2027-01-02T02:07:59.116142Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 1.9328,
+      "home": 1.9327,
       "away": 1.1467
     },
     "probabilities": {
@@ -658,16 +658,16 @@
   "2026-27-kocaelispor-basaksehir": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2027-01-01T14:16:43.317101Z",
+    "publishedAt": "2027-01-02T02:07:59.116142Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 1.1432,
+      "home": 1.1433,
       "away": 1.21
     },
     "probabilities": {
-      "home": 0.3438,
+      "home": 0.3439,
       "draw": 0.2797,
-      "away": 0.3765
+      "away": 0.3764
     },
     "pick": "away",
     "topScores": [
@@ -699,10 +699,10 @@
   "2026-27-trabzonspor-kasimpasa": {
     "frozen": false,
     "backfilled": false,
-    "publishedAt": "2027-01-01T14:16:43.317101Z",
+    "publishedAt": "2027-01-02T02:07:59.116142Z",
     "modelVersion": "poisson-tw-1",
     "expectedGoals": {
-      "home": 1.8625,
+      "home": 1.8624,
       "away": 0.8743
     },
     "probabilities": {
@@ -715,12 +715,12 @@
       {
         "home": 1,
         "away": 0,
-        "p": 0.1207
+        "p": 0.1206
       },
       {
         "home": 2,
         "away": 0,
-        "p": 0.1124
+        "p": 0.1123
       },
       {
         "home": 1,
